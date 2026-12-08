@@ -1,0 +1,237 @@
+{
+  "id": "20261127-004219_sweep1d_E2-off_S1-T",
+  "kind": "sweep1d",
+  "label": "E2-off S1-T",
+  "spec": {
+    "scenario": "ring",
+    "base": {
+      "IDM_v0": 108.0,
+      "IDM_T": 1.4,
+      "IDM_s0": 2.0,
+      "IDM_a": 0.3,
+      "IDM_b": 3.0,
+      "density": 30.0,
+      "fracTruck": 0.1,
+      "MOBIL_p": 0.1,
+      "MOBIL_bThr": 0.2,
+      "MOBIL_bBiasRight_car": 0.05,
+      "MOBIL_bBiasRight_truck": 0.2,
+      "obstacle_on": false,
+      "obstacle_u_m": 400.0,
+      "speed_limit_on": false,
+      "speed_limit_u_m": 200.0,
+      "speed_limit_kmh": 60.0,
+      "perturb_on": false,
+      "perturb_at_s": 50.0,
+      "perturb_u_m": 300.0,
+      "perturb_lane": 0,
+      "perturb_factor": 0.5
+    },
+    "axes": [
+      [
+        "IDM_v0",
+        [
+          20.0,
+          90.0,
+          160.0
+        ]
+      ]
+    ],
+    "metrics": [
+      "flow_veh_per_h",
+      "mean_density_veh_per_km",
+      "mean_speed_kmh",
+      "spatial_flow_veh_per_h_per_lane",
+      "spatial_density_veh_per_km_per_lane",
+      "spatial_speed_kmh",
+      "n_vehicles",
+      "n_lanes",
+      "n_detectors",
+      "metric_source",
+      "road_length_m",
+      "sim_time_s"
+    ],
+    "run_length": 60.0,
+    "repeats": 1,
+    "seeds": [
+      1
+    ],
+    "choice_labels": {}
+  },
+  "created": "2026-11-27T00:42:19",
+  "status": "done",
+  "rows": [
+    {
+      "label": "base",
+      "parameters": {
+        "IDM_v0": 108.0,
+        "IDM_T": 1.4,
+        "IDM_s0": 2.0,
+        "IDM_a": 0.3,
+        "IDM_b": 3.0,
+        "density": 30.0,
+        "fracTruck": 0.1,
+        "MOBIL_p": 0.1,
+        "MOBIL_bThr": 0.2,
+        "MOBIL_bBiasRight_car": 0.05,
+        "MOBIL_bBiasRight_truck": 0.2,
+        "obstacle_on": false,
+        "obstacle_u_m": 400.0,
+        "speed_limit_on": false,
+        "speed_limit_u_m": 200.0,
+        "speed_limit_kmh": 60.0,
+        "perturb_on": false,
+        "perturb_at_s": 50.0,
+        "perturb_u_m": 300.0,
+        "perturb_lane": 0,
+        "perturb_factor": 0.5
+      },
+      "status": "OK",
+      "run_id": "5c9b904daa0b",
+      "outputs": {
+        "n_vehicles": 71,
+        "n_lanes": 3,
+        "road_length_m": 791.6813487046279,
+        "sim_time_s": 100.60000000000089,
+        "flow_veh_per_h": 4380.0,
+        "mean_density_veh_per_km": 84.11803720603149,
+        "mean_speed_kmh": 52.890894961517404,
+        "n_detectors": 4,
+        "spatial_flow_veh_per_h_per_lane": 1449.3592081534396,
+        "spatial_density_veh_per_km_per_lane": 29.89418243260468,
+        "spatial_speed_kmh": 48.48298532401633
+      }
+    },
+    {
+      "label": "IDM_v0=20.0",
+      "parameters": {
+        "IDM_v0": 20.0,
+        "IDM_T": 1.4,
+        "IDM_s0": 2.0,
+        "IDM_a": 0.3,
+        "IDM_b": 3.0,
+        "density": 30.0,
+        "fracTruck": 0.1,
+        "MOBIL_p": 0.1,
+        "MOBIL_bThr": 0.2,
+        "MOBIL_bBiasRight_car": 0.05,
+        "MOBIL_bBiasRight_truck": 0.2,
+        "obstacle_on": false,
+        "obstacle_u_m": 400.0,
+        "speed_limit_on": false,
+        "speed_limit_u_m": 200.0,
+        "speed_limit_kmh": 60.0,
+        "perturb_on": false,
+        "perturb_at_s": 50.0,
+        "perturb_u_m": 300.0,
+        "perturb_lane": 0,
+        "perturb_factor": 0.5
+      },
+      "status": "OK",
+      "run_id": "66b43cbb8489",
+      "outputs": {
+        "n_vehicles": 71,
+        "n_lanes": 3,
+        "road_length_m": 791.6813487046279,
+        "sim_time_s": 100.60000000000089,
+        "flow_veh_per_h": 1710.0,
+        "mean_density_veh_per_km": 91.6113949476824,
+        "mean_speed_kmh": 18.69735830465453,
+        "n_detectors": 4,
+        "spatial_flow_veh_per_h_per_lane": 539.6621704647793,
+        "spatial_density_veh_per_km_per_lane": 29.89418243260468,
+        "spatial_speed_kmh": 18.052414434862953
+      }
+    },
+    {
+      "label": "IDM_v0=90.0",
+      "parameters": {
+        "IDM_v0": 90.0,
+        "IDM_T": 1.4,
+        "IDM_s0": 2.0,
+        "IDM_a": 0.3,
+        "IDM_b": 3.0,
+        "density": 30.0,
+        "fracTruck": 0.1,
+        "MOBIL_p": 0.1,
+        "MOBIL_bThr": 0.2,
+        "MOBIL_bBiasRight_car": 0.05,
+        "MOBIL_bBiasRight_truck": 0.2,
+        "obstacle_on": false,
+        "obstacle_u_m": 400.0,
+        "speed_limit_on": false,
+        "speed_limit_u_m": 200.0,
+        "speed_limit_kmh": 60.0,
+        "perturb_on": false,
+        "perturb_at_s": 50.0,
+        "perturb_u_m": 300.0,
+        "perturb_lane": 0,
+        "perturb_factor": 0.5
+      },
+      "status": "OK",
+      "run_id": "3069b12f0885",
+      "outputs": {
+        "n_vehicles": 71,
+        "n_lanes": 3,
+        "road_length_m": 791.6813487046279,
+        "sim_time_s": 100.60000000000089,
+        "flow_veh_per_h": 3870.0,
+        "mean_density_veh_per_km": 86.12096321447345,
+        "mean_speed_kmh": 47.15901834325875,
+        "n_detectors": 4,
+        "spatial_flow_veh_per_h_per_lane": 800.4905304064088,
+        "spatial_density_veh_per_km_per_lane": 29.89418243260468,
+        "spatial_speed_kmh": 26.777468566370224
+      }
+    },
+    {
+      "label": "IDM_v0=160.0",
+      "parameters": {
+        "IDM_v0": 160.0,
+        "IDM_T": 1.4,
+        "IDM_s0": 2.0,
+        "IDM_a": 0.3,
+        "IDM_b": 3.0,
+        "density": 30.0,
+        "fracTruck": 0.1,
+        "MOBIL_p": 0.1,
+        "MOBIL_bThr": 0.2,
+        "MOBIL_bBiasRight_car": 0.05,
+        "MOBIL_bBiasRight_truck": 0.2,
+        "obstacle_on": false,
+        "obstacle_u_m": 400.0,
+        "speed_limit_on": false,
+        "speed_limit_u_m": 200.0,
+        "speed_limit_kmh": 60.0,
+        "perturb_on": false,
+        "perturb_at_s": 50.0,
+        "perturb_u_m": 300.0,
+        "perturb_lane": 0,
+        "perturb_factor": 0.5
+      },
+      "status": "OK",
+      "run_id": "36c2ff098231",
+      "outputs": {
+        "n_vehicles": 71,
+        "n_lanes": 3,
+        "road_length_m": 791.6813487046279,
+        "sim_time_s": 100.60000000000089,
+        "flow_veh_per_h": 4200.0,
+        "mean_density_veh_per_km": 81.6276014909324,
+        "mean_speed_kmh": 52.595564205438016,
+        "n_detectors": 4,
+        "spatial_flow_veh_per_h_per_lane": 1367.9071602906583,
+        "spatial_density_veh_per_km_per_lane": 29.89418243260468,
+        "spatial_speed_kmh": 45.75830643218138
+      }
+    }
+  ],
+  "failed": 0,
+  "cache": {
+    "hits": null,
+    "misses": null
+  },
+  "restored": {
+    "applicable": false
+  }
+}

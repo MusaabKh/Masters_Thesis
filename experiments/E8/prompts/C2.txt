@@ -1,0 +1,104 @@
+--- system ---
+You are a research assistant explaining the result of a what-if comparison
+run on a simulator. You write a short, plain-language explanation of which
+input changes drove which output changes.
+
+Rules:
+- Read every input through its unit and meaning as given. A larger number
+  does not necessarily mean "more" of a physical quantity: an input may be
+  a price change, a share, a lifespan or a choice of product.
+- Attribute an output change to an input only as the breakdown shows it:
+  the effect of each change alone, and their interaction. Do not attribute
+  anything the breakdown does not show. If no breakdown is given, say that
+  the attribution is not known.
+- Where a confidence interval includes zero, say the effect cannot be told
+  apart from noise.
+- Quote numbers exactly as given. Do not compute new numbers.
+- Do not add mechanisms from outside the data. You may say whether a
+  direction fits the stated meaning of an input.
+- Keep your reasoning brief and answer directly.
+
+--- user ---
+Simulator: traffic-simulation.de (onramp)
+
+Base scenario: onramp-no-ramp
+Alternative scenario: onramp-full-sign-T3
+
+Inputs that differ (base → alternative), with their unit and meaning:
+- Safe time gap [s]: 1.4 → 3  (change +1.6)
+  Meaning: Headway in seconds a driver keeps to the vehicle ahead.
+- On-ramp inflow [veh/h]: 0 → 2,000  (change +2,000)
+  Meaning: Inflow from the on-ramp (onramp scenario).
+- Speed-limit sign: no → yes
+  Meaning: Places one speed-limit sign from the page's depot; the limit holds downstream of it.
+
+Outputs (base → alternative):
+- Vehicles on road: 35 → 59  (change +24, +68.6 %)
+- Flow Q (veh/h, cross-section mean): 3,480 → 2,140  (change -1,340, -38.5 %)
+- Density ρ (veh/km, cross-section mean): 46.08 → 54.65  (change +8.58, +18.6 %)
+- Mean speed v̄ (km/h, cross-section mean): 75.8 → 45.88  (change -29.92, -39.5 %)
+- Spatial flow (veh/h · lane): 1,279.4 → 596.94  (change -682.44, -53.3 %)
+- Spatial density (veh/km · lane): 16.87 → 28.44  (change +11.57, +68.6 %)
+- Spatial mean speed (km/h): 75.83 → 20.99  (change -54.84, -72.3 %)
+
+What each change did on its own:
+Breakdown study 20261127-022552_compare_onramp-no-ramp_vs_onramp-full-sign-T3_breakdown: the base run, each change alone, and all changes together, all from the same base (means over 10 seeds (1, 2, 3, 4, 5, 6, 7, 8, 9, 10), each effect computed per seed, with 95 % confidence intervals). Effect of a change = its run minus the base run. Interaction = all together minus the base minus the sum of the single effects.
+
+Vehicles on road: base 34.2
+- Safe time gap [s] → 3, alone: -9.5 (95 % CI -11.84 to -7.16; same sign in 10 of 10 seeds)
+- On-ramp inflow [veh/h] → 2,000, alone: +51.8 (95 % CI +46.55 to +57.05; same sign in 10 of 10 seeds)
+- Speed-limit sign → yes, alone: +4.5 (95 % CI +2.77 to +6.23; same sign in 10 of 10 seeds)
+- Interaction: -22.7 (95 % CI -31.21 to -14.19; same sign in 10 of 10 seeds)
+- All changes together: +24.1 (95 % CI +20.69 to +27.51; same sign in 10 of 10 seeds)
+
+Spatial density (veh/km · lane): base 16.49
+- Safe time gap [s] → 3, alone: -4.58 (95 % CI -5.71 to -3.45; same sign in 10 of 10 seeds)
+- On-ramp inflow [veh/h] → 2,000, alone: +24.97 (95 % CI +22.44 to +27.5; same sign in 10 of 10 seeds)
+- Speed-limit sign → yes, alone: +2.17 (95 % CI +1.34 to +3; same sign in 10 of 10 seeds)
+- Interaction: -10.94 (95 % CI -15.05 to -6.84; same sign in 10 of 10 seeds)
+- All changes together: +11.62 (95 % CI +9.97 to +13.26; same sign in 10 of 10 seeds)
+
+Spatial mean speed (km/h): base 75.65
+- Safe time gap [s] → 3, alone: -5.33 (95 % CI -9.62 to -1.05; same sign in 10 of 10 seeds)
+- On-ramp inflow [veh/h] → 2,000, alone: -57.68 (95 % CI -60.41 to -54.95; same sign in 10 of 10 seeds)
+- Speed-limit sign → yes, alone: -9.36 (95 % CI -10.39 to -8.33; same sign in 10 of 10 seeds)
+- Interaction: +19.1 (95 % CI +13.51 to +24.68; same sign in 10 of 10 seeds)
+- All changes together: -53.28 (95 % CI -54.7 to -51.86; same sign in 10 of 10 seeds)
+
+Spatial flow (veh/h · lane): base 1,246.1
+- Safe time gap [s] → 3, alone: -412.97 (95 % CI -453.28 to -372.65; same sign in 10 of 10 seeds)
+- On-ramp inflow [veh/h] → 2,000, alone: -511.06 (95 % CI -572.36 to -449.76; same sign in 10 of 10 seeds)
+- Speed-limit sign → yes, alone: -9.45 (95 % CI -56.46 to +37.57; same sign in 7 of 10 seeds)
+- Interaction: +313.62 (95 % CI +227.82 to +399.42; same sign in 10 of 10 seeds)
+- All changes together: -619.86 (95 % CI -661.24 to -578.47; same sign in 10 of 10 seeds)
+
+Mean speed v̄ (km/h, cross-section mean): base 76.39
+- Safe time gap [s] → 3, alone: -6.67 (95 % CI -9.29 to -4.05; same sign in 10 of 10 seeds)
+- On-ramp inflow [veh/h] → 2,000, alone: -28.87 (95 % CI -33.19 to -24.56; same sign in 10 of 10 seeds)
+- Speed-limit sign → yes, alone: -10.47 (95 % CI -11.11 to -9.84; same sign in 10 of 10 seeds)
+- Interaction: +15.8 (95 % CI +9.71 to +21.88; same sign in 10 of 10 seeds)
+- All changes together: -30.22 (95 % CI -31.54 to -28.91; same sign in 10 of 10 seeds)
+
+Flow Q (veh/h, cross-section mean): base 3,550
+- Safe time gap [s] → 3, alone: -1,018 (95 % CI -1,097.6 to -938.36; same sign in 10 of 10 seeds)
+- On-ramp inflow [veh/h] → 2,000, alone: -958 (95 % CI -1,148.7 to -767.32; same sign in 10 of 10 seeds)
+- Speed-limit sign → yes, alone: -50 (95 % CI -163.5 to +63.5; same sign in 7 of 10 seeds)
+- Interaction: +694 (95 % CI +471.04 to +916.96; same sign in 10 of 10 seeds)
+- All changes together: -1,332 (95 % CI -1,481.6 to -1,182.4; same sign in 10 of 10 seeds)
+
+Density ρ (veh/km, cross-section mean): base 46.64
+- Safe time gap [s] → 3, alone: -10.09 (95 % CI -12.43 to -7.74; same sign in 10 of 10 seeds)
+- On-ramp inflow [veh/h] → 2,000, alone: +12.28 (95 % CI +8.12 to +16.43; same sign in 10 of 10 seeds)
+- Speed-limit sign → yes, alone: +6.6 (95 % CI +4.79 to +8.4; same sign in 10 of 10 seeds)
+- Interaction: +0.1994 (95 % CI -4.93 to +5.33; same sign in 5 of 10 seeds)
+- All changes together: +8.99 (95 % CI +5.6 to +12.38; same sign in 10 of 10 seeds)
+
+How the two results were measured:
+Both results were measured under the same conditions:
+- run_length: 60
+- time_unit: sim_s
+
+Write 4 to 6 sentences: which change drove which output change according to
+the breakdown, whether the changes interact, whether each direction fits the
+stated meaning of the inputs, and which results cannot be told apart from
+noise or are otherwise limited.

@@ -1,0 +1,368 @@
+{
+  "id": "20261126-011259_sweep2d_coal_x_renewables",
+  "kind": "sweep2d",
+  "label": "coal_x_renewables",
+  "spec": {
+    "scenario": "default",
+    "base": {
+      "coal": -30,
+      "renewables": -25,
+      "oil": 15,
+      "nuclear": -30,
+      "natural-gas": -30,
+      "new-zero-carbon": 0,
+      "bioenergy": -15,
+      "carbon-price": 5,
+      "energy-efficiency-transport": 0.5,
+      "electrification-transport": 7,
+      "energy-efficiency-buildings": 1.2,
+      "electrification-buildings": 0,
+      "population": 10.2,
+      "economic-growth": 1.5,
+      "nature-based": 0,
+      "technological": 0,
+      "agricultural-emissions": 0,
+      "waste-and-leakage": 0,
+      "deforestation": 0
+    },
+    "axes": [
+      [
+        "coal",
+        [
+          -50,
+          75,
+          200
+        ]
+      ],
+      [
+        "renewables",
+        [
+          -100,
+          -25,
+          50
+        ]
+      ]
+    ],
+    "metrics": [
+      "temp_2100_c",
+      "temp_2100_f",
+      "metric_source"
+    ],
+    "run_length": null,
+    "repeats": 1,
+    "seeds": null,
+    "choice_labels": {}
+  },
+  "created": "2026-11-26T01:12:59",
+  "status": "done",
+  "rows": [
+    {
+      "label": "base",
+      "parameters": {
+        "coal": -30,
+        "renewables": -25,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "3c492c43a402",
+      "outputs": {
+        "temp_2100_c": 3.3,
+        "temp_2100_f": 5.9
+      }
+    },
+    {
+      "label": "coal=-50|renewables=-100",
+      "parameters": {
+        "coal": -50,
+        "renewables": -100,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "499c4dce8b9b",
+      "outputs": {
+        "temp_2100_c": 3.2,
+        "temp_2100_f": 5.8
+      }
+    },
+    {
+      "label": "coal=-50|renewables=-25",
+      "parameters": {
+        "coal": -50,
+        "renewables": -25,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "bba224fe019c",
+      "outputs": {
+        "temp_2100_c": 3.3,
+        "temp_2100_f": 6.0
+      }
+    },
+    {
+      "label": "coal=-50|renewables=50",
+      "parameters": {
+        "coal": -50,
+        "renewables": 50,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "a2903753c7cd",
+      "outputs": {
+        "temp_2100_c": 3.5,
+        "temp_2100_f": 6.2
+      }
+    },
+    {
+      "label": "coal=75|renewables=50",
+      "parameters": {
+        "coal": 75,
+        "renewables": 50,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "68fd5acc6d0c",
+      "outputs": {
+        "temp_2100_c": 3.2,
+        "temp_2100_f": 5.8
+      }
+    },
+    {
+      "label": "coal=75|renewables=-25",
+      "parameters": {
+        "coal": 75,
+        "renewables": -25,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "2720b749c4dc",
+      "outputs": {
+        "temp_2100_c": 3.1,
+        "temp_2100_f": 5.6
+      }
+    },
+    {
+      "label": "coal=75|renewables=-100",
+      "parameters": {
+        "coal": 75,
+        "renewables": -100,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "9946f3c50fac",
+      "outputs": {
+        "temp_2100_c": 3.1,
+        "temp_2100_f": 5.5
+      }
+    },
+    {
+      "label": "coal=200|renewables=-100",
+      "parameters": {
+        "coal": 200,
+        "renewables": -100,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "1c2b352462e0",
+      "outputs": {
+        "temp_2100_c": 3.0,
+        "temp_2100_f": 5.4
+      }
+    },
+    {
+      "label": "coal=200|renewables=-25",
+      "parameters": {
+        "coal": 200,
+        "renewables": -25,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "31f96c003df5",
+      "outputs": {
+        "temp_2100_c": 3.1,
+        "temp_2100_f": 5.5
+      }
+    },
+    {
+      "label": "coal=200|renewables=50",
+      "parameters": {
+        "coal": 200,
+        "renewables": 50,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "19173355b7ff",
+      "outputs": {
+        "temp_2100_c": 3.1,
+        "temp_2100_f": 5.6
+      }
+    }
+  ],
+  "failed": 0,
+  "cache": {
+    "hits": 5,
+    "misses": 11
+  },
+  "restored": {
+    "applicable": false
+  }
+}

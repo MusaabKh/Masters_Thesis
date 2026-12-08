@@ -1,0 +1,242 @@
+{
+  "id": "20261127-004814_sweep1d_E2-on_S1-E",
+  "kind": "sweep1d",
+  "label": "E2-on S1-E",
+  "spec": {
+    "scenario": "default",
+    "base": {
+      "coal": -30,
+      "renewables": -25,
+      "oil": 15,
+      "nuclear": -30,
+      "natural-gas": -30,
+      "new-zero-carbon": 0,
+      "bioenergy": -15,
+      "carbon-price": 5,
+      "energy-efficiency-transport": 0.5,
+      "electrification-transport": 7,
+      "energy-efficiency-buildings": 1.2,
+      "electrification-buildings": 0,
+      "population": 10.2,
+      "economic-growth": 1.5,
+      "nature-based": 0,
+      "technological": 0,
+      "agricultural-emissions": 0,
+      "waste-and-leakage": 0,
+      "deforestation": 0
+    },
+    "axes": [
+      [
+        "coal",
+        [
+          -50,
+          12,
+          75,
+          138,
+          200
+        ]
+      ]
+    ],
+    "metrics": [
+      "temp_2100_c",
+      "temp_2100_f",
+      "metric_source"
+    ],
+    "run_length": null,
+    "repeats": 1,
+    "seeds": null,
+    "choice_labels": {}
+  },
+  "created": "2026-11-27T00:48:14",
+  "status": "done",
+  "rows": [
+    {
+      "label": "base",
+      "parameters": {
+        "coal": -30,
+        "renewables": -25,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "3f4ff7f8f996",
+      "outputs": {
+        "temp_2100_c": 3.3,
+        "temp_2100_f": 5.9
+      }
+    },
+    {
+      "label": "coal=-50",
+      "parameters": {
+        "coal": -50,
+        "renewables": -25,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "e13891f1f913",
+      "outputs": {
+        "temp_2100_c": 3.3,
+        "temp_2100_f": 6.0
+      }
+    },
+    {
+      "label": "coal=12",
+      "parameters": {
+        "coal": 12,
+        "renewables": -25,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "b1bd92a1c940",
+      "outputs": {
+        "temp_2100_c": 3.2,
+        "temp_2100_f": 5.8
+      }
+    },
+    {
+      "label": "coal=75",
+      "parameters": {
+        "coal": 75,
+        "renewables": -25,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "afba26fb26e0",
+      "outputs": {
+        "temp_2100_c": 3.1,
+        "temp_2100_f": 5.6
+      }
+    },
+    {
+      "label": "coal=138",
+      "parameters": {
+        "coal": 138,
+        "renewables": -25,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "4370c80b946c",
+      "outputs": {
+        "temp_2100_c": 3.1,
+        "temp_2100_f": 5.6
+      }
+    },
+    {
+      "label": "coal=200",
+      "parameters": {
+        "coal": 200,
+        "renewables": -25,
+        "oil": 15,
+        "nuclear": -30,
+        "natural-gas": -30,
+        "new-zero-carbon": 0,
+        "bioenergy": -15,
+        "carbon-price": 5,
+        "energy-efficiency-transport": 0.5,
+        "electrification-transport": 7,
+        "energy-efficiency-buildings": 1.2,
+        "electrification-buildings": 0,
+        "population": 10.2,
+        "economic-growth": 1.5,
+        "nature-based": 0,
+        "technological": 0,
+        "agricultural-emissions": 0,
+        "waste-and-leakage": 0,
+        "deforestation": 0
+      },
+      "status": "OK",
+      "run_id": "23bc00da7e86",
+      "outputs": {
+        "temp_2100_c": 3.1,
+        "temp_2100_f": 5.5
+      }
+    }
+  ],
+  "failed": 0,
+  "cache": {
+    "hits": 6,
+    "misses": 0
+  },
+  "restored": {
+    "applicable": false
+  }
+}

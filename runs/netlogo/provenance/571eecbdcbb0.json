@@ -1,0 +1,61 @@
+{
+  "run_id": "571eecbdcbb0",
+  "adapter_name": "netlogoweb.org",
+  "adapter_version": "0.2.0",
+  "scenario": "https://www.netlogoweb.org/assets/modelslib/Curricular%20Models/BEAGLE%20Evolution/EACH/Cooperation.nlogox",
+  "seed": 1,
+  "started_at": "2026-12-08T11:15:24+00:00",
+  "finished_at": "2026-12-08T11:15:41+00:00",
+  "duration_s": 17.40987919998588,
+  "requested_parameters": {
+    "cooperative-probability": 1.0,
+    "initial-cows": 20,
+    "metabolism": 6.0,
+    "stride-length": 0.08,
+    "reproduction-cost": 54.0,
+    "reproduction-threshold": 102.0,
+    "grass-energy": 51.0,
+    "max-grass-height": 10,
+    "low-high-threshold": 5.0,
+    "low-growth-chance": 30.0,
+    "high-growth-chance": 77.0
+  },
+  "observed_parameters": {
+    "cooperative-probability": 1,
+    "initial-cows": 20,
+    "metabolism": 6,
+    "stride-length": 0.08,
+    "reproduction-cost": 54,
+    "reproduction-threshold": 102,
+    "grass-energy": 51,
+    "max-grass-height": 10,
+    "low-high-threshold": 5,
+    "low-growth-chance": 30,
+    "high-growth-chance": 77
+  },
+  "outputs": {
+    "ticks": 500.0,
+    "monitors": {
+      "# greedy cows": 0,
+      "# cooperative cows": 3198
+    },
+    "metric_source": "netlogo-monitor-dom",
+    "n_greedy_cows": 0,
+    "n_cooperative_cows": 3198,
+    "n_cows": 3198,
+    "cooperator_share": 1.0
+  },
+  "status": "OK",
+  "notes": [],
+  "run_length": 500.0,
+  "warmup": 0.0,
+  "run_info": {
+    "model_url": "https://www.netlogoweb.org/assets/modelslib/Curricular%20Models/BEAGLE%20Evolution/EACH/Cooperation.nlogox",
+    "browser": "156.0.8078.4",
+    "headless": false,
+    "stopped_early_at_tick": null
+  },
+  "framework_version": "0.2.0",
+  "cache_hit": false,
+  "source_run_id": null
+}

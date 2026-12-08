@@ -1,0 +1,112 @@
+{"run_id": "fcfc0e1eef55", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:13:31+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "65683c43b148", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:22:23+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "e35f857f8ca4", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:24:00+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "4693eafdd2a4", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:25:44+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "0893a9216711", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:27:35+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "e05f5777379d", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:30:08+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "35f918663d02", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:33:36+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "406a40ec38b1", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:36:49+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "1cd07d7a5625", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:40:01+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "2ce7b59ed2af", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:43:14+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "4182ab75895d", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:46:29+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "3255c3e1c7ce", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:49:55+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "c32d62a11918", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:53:21+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "193d8142a097", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:56:40+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "54b1548e01eb", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T12:59:51+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "3593b3664422", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T13:03:11+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "df29b31e38b6", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:01:51+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "baf70f772855", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:03:51+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "44bed20ad8c7", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:06:19+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "fd54bb7b8f6c", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:08:43+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "b16eed2a413b", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:10:59+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "e99094e7276e", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:12:44+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "b25212e69635", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:14:25+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "73ebf347a176", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:16:32+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "10cb3f05524a", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:18:56+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "ec9e6d71c189", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:24:55+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "e7d7524218b8", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:28:55+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "e71738253e2e", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:33:47+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "7f60cc212793", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:39:21+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "5043064ccffa", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:44:42+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "31a11f5a073e", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T14:51:27+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "1c42246cd681", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T15:06:15+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "2fa93d92491e", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T15:08:44+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "c642f0a20c7a", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T15:11:18+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "03f6973a17e2", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T15:14:41+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "a1664994a993", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T15:18:09+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "1c583d962c44", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T15:27:33+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "db2f3d79529a", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T15:29:51+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "95cf094c616b", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T15:32:30+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "4e950e225441", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T15:35:27+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "87dd47e72a08", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:37:53+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "0a07357b509d", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:38:26+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "db1dd03a72dd", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:39:29+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "a3330f59b03c", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:40:41+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "c441ef56cf28", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:41:50+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "9855bb2e0013", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:43:40+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "730fe6506c41", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:44:53+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "bdd03e53c945", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:45:54+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "5d88190d55a7", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:47:00+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "6326c3346a5f", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:48:52+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "d16fb5a36aa5", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:49:55+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "2181444b499e", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:51:04+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "346b47f56443", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:52:14+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "aefa8b827bc7", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:53:57+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "e0527ad905b5", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:55:05+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "a254a19313b7", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:56:15+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "ee746ed93412", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T16:59:46+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "a08bbdfcf489", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:01:48+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "ad43afae3745", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:02:54+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "27116cf64457", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:04:06+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "c9e494262756", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:05:37+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "400c727dd884", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:06:43+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "e09a89711c69", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:07:48+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "cbb2c09239b8", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:09:15+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "c238499206da", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:10:21+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "2f1095e41f39", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:14:34+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "e83831306342", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:17:44+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "973d88d5fd44", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:19:05+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "f755a798081b", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:20:39+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "2fecc94ab189", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:22:09+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "cebca3f92ec9", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:23:43+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "5a30fab84987", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:31:03+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "76e5edf373e5", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:32:49+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "faa9343e6da4", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:34:34+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "213f31963ebf", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:36:22+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "023bc2f4e388", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:38:10+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "0277fa3cfd5d", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:44:15+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "b3ee9a8126dc", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:46:10+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "bd50c9fb15de", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:47:32+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "cc831a554761", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-09T17:48:47+00:00", "adapter": "platform.madaster.com"}
+{"run_id": "b006fb76f996", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:42:36+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "6a80ecca070e", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:43:28+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "3fdd862152bd", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:49:46+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "0730fa879e78", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:49:46+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "0be853528179", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:51:11+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "f0b73542f39e", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:51:11+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "5821cf1967e1", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:53:49+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "e2253f112d55", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:53:49+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "2f4ca5c164f7", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:53:49+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "e675bcabf523", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:53:49+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "c7fa309ac9ef", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T20:55:12+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "6d30d5c996aa", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:04:58+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "0b22df9c7bc3", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:07:24+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "711861ea358e", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:09:54+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "c008d3e17e5e", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:10:51+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "c779068293e6", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:14:27+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "85b10310f68b", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:14:27+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "7a37fa2949fe", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:39:07+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "3da19b18387c", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:39:07+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "8281c537ae52", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:39:07+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "3143fa9f84bf", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:39:07+00:00", "adapter": "platform.madaster.com", "cache_hit": true}
+{"run_id": "c52a9df3a6b7", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-25T23:50:27+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "38a7a5ac49f6", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-26T23:06:58+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "57e348149b52", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-26T23:09:32+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "bd8078c5c6f5", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-26T23:11:57+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "5e05fce6516e", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-26T23:14:18+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "426a85ff8d56", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-26T23:18:59+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "0c47b86f18a3", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-26T23:21:32+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "bbf57fa20b1f", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-26T23:23:45+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "38af8b0f512a", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-26T23:26:13+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "80a2b994bdd1", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-26T23:28:37+00:00", "adapter": "platform.madaster.com", "cache_hit": false}
+{"run_id": "74d125c0597a", "scenario": "S0_sandbox", "status": "OK", "started_at": "2026-11-26T23:31:11+00:00", "adapter": "platform.madaster.com", "cache_hit": false}

@@ -1,0 +1,313 @@
+# Parameter schema for traffic-simulation.de
+#
+# Source of truth: slider IDs and global variables in
+#   https://github.com/movsim/traffic-simulation-de/blob/master/js/control_gui.js
+# Bounds mirror the slider min/max attributes in the scenario HTML pages.
+# `label` / `symbol` follow the on-screen labels of the live GUI.
+# `parameters` is the catalog; `scenarios` (at the end) says which inputs each page's model uses, with
+# that page's own start values and slider ranges (ParameterSchema.for_scenario).
+
+parameters:
+  # --- Intelligent Driver Model (longitudinal car-following) -----------
+  - name: IDM_v0
+    label: Desired speed
+    symbol: v₀
+    dtype: float
+    unit: km/h
+    minimum: 20.0
+    maximum: 160.0
+    default: 100.0
+    tolerance: 0.01
+    description: Target speed drivers aim for when the road ahead is free.
+  - name: IDM_T
+    label: Safe time gap
+    symbol: T
+    dtype: float
+    unit: s
+    minimum: 0.6
+    maximum: 3.0
+    default: 1.2
+    tolerance: 0.01
+    description: Headway in seconds a driver keeps to the vehicle ahead.
+  - name: IDM_s0
+    label: Minimum spacing
+    symbol: s₀
+    dtype: float
+    unit: m
+    minimum: 0.5
+    maximum: 5.0
+    default: 2.0
+    tolerance: 0.01
+    description: Bumper-to-bumper gap kept when fully stopped.
+  - name: IDM_a
+    label: Max acceleration
+    symbol: a
+    dtype: float
+    unit: m/s²
+    minimum: 0.3
+    maximum: 4.0
+    default: 1.0
+    tolerance: 0.01
+    description: Comfortable maximum acceleration.
+  - name: IDM_b
+    label: Comfort deceleration
+    symbol: b
+    dtype: float
+    unit: m/s²
+    minimum: 0.5
+    maximum: 5.0
+    default: 1.5
+    tolerance: 0.01
+    description: Deceleration drivers aim for in routine braking.
+
+  # --- Demand / density ------------------------------------------------
+  - name: density
+    label: Density
+    symbol: ρ
+    dtype: float
+    unit: veh/km · lane
+    minimum: 0.0
+    maximum: 100.0
+    default: 30.0
+    tolerance: 0.5
+    description: >
+      Vehicles per km per lane (lane-normalised). Used by closed
+      scenarios (ring road) where there is no inflow. A 3-lane ring at
+      30 veh/km·lane holds ≈ 71 vehicles on an 800-m loop.
+  - name: qIn
+    label: Main inflow
+    symbol: Q_in
+    dtype: float
+    unit: veh/h
+    minimum: 0.0
+    maximum: 6000.0
+    default: 1500.0
+    tolerance: 1.0
+    description: >
+      Main upstream inflow. Used by open scenarios (onramp, offramp, roadworks, roundabout).
+  - name: qOn
+    label: On-ramp inflow
+    symbol: Q_on
+    dtype: float
+    unit: veh/h
+    minimum: 0.0
+    maximum: 2000.0
+    default: 1200.0
+    tolerance: 1.0
+    description: Inflow from the on-ramp (onramp scenario).
+  - name: fracOff
+    label: Exiting share
+    dtype: float
+    unit: fraction
+    minimum: 0.0
+    maximum: 0.5
+    default: 0.4
+    tolerance: 0.001
+    description: Share of the main inflow that leaves at the off-ramp (offramp scenario).
+  - name: mainFrac
+    label: Main-direction share
+    dtype: float
+    unit: fraction
+    minimum: 0.0
+    maximum: 1.0
+    default: 0.6
+    tolerance: 0.001
+    description: >
+      Share of the inflow entering on the two main arms (roundabout; 0.5 = all arms equal,
+      1 = only the two opposite main arms).
+
+  # --- Fleet composition ----------------------------------------------
+  - name: fracTruck
+    label: Truck share
+    dtype: float
+    unit: fraction
+    minimum: 0.0
+    maximum: 0.5
+    default: 0.1
+    tolerance: 0.001
+    description: Fraction of trucks in the fleet (0.0 = cars only, 0.5 = half trucks).
+
+  # --- MOBIL (lane change) --------------------------------------------
+  - name: MOBIL_p
+    label: Lane-change politeness
+    dtype: float
+    unit: ''
+    minimum: -0.2
+    maximum: 1.0
+    default: 0.2
+    tolerance: 0.01
+    description: >
+      How much a driver weighs the inconvenience caused to others
+      when choosing to change lanes (0 = selfish, 1 = altruistic).
+  - name: MOBIL_bThr
+    label: Lane-change threshold
+    dtype: float
+    unit: m/s²
+    minimum: -0.1
+    maximum: 1.0
+    default: 0.3
+    tolerance: 0.01
+    description: >
+      Minimum acceleration gain required before a driver changes lanes.
+  - name: MOBIL_bBiasRight_car
+    label: Right-lane bias (cars)
+    dtype: float
+    unit: m/s²
+    minimum: -1.0
+    maximum: 2.0
+    default: 0.05
+    tolerance: 0.01
+    description: Extra acceleration advantage cars require to stay left (keep-right rule; 0 = none).
+  - name: MOBIL_bBiasRight_truck
+    label: Right-lane bias (trucks)
+    dtype: float
+    unit: m/s²
+    minimum: -1.0
+    maximum: 2.0
+    default: 0.2
+    tolerance: 0.01
+    description: Extra acceleration advantage trucks require to stay left (keep-right rule; 0 = none).
+
+  # --- Road objects and a vehicle perturbation (placed after the reset) ---
+  # The adapter places and checks these itself (`observable: false`: a switched-off object has no
+  # position to read back): an object that does not land where requested fails the run (FAILED_APPLY),
+  # a perturbation that finds no vehicle near its position fails it (FAILED_RUN); both are recorded in
+  # the run's run_info. Positions are along the main road (the roundabout: its circle).
+  - name: obstacle_on
+    label: Obstacle on the road
+    dtype: bool
+    default: false
+    observable: false
+    description: Places one obstacle from the page's depot on the main road (blocks its lane).
+  - name: obstacle_u_m
+    label: Obstacle position
+    dtype: float
+    unit: m
+    minimum: 0.0
+    maximum: 790.0
+    default: 400.0
+    observable: false
+    description: Position of the obstacle along the main road (used when it is on).
+  - name: speed_limit_on
+    label: Speed-limit sign
+    dtype: bool
+    default: false
+    observable: false
+    description: Places one speed-limit sign from the page's depot; the limit holds downstream of it.
+  - name: speed_limit_u_m
+    label: Speed-limit position
+    dtype: float
+    unit: m
+    minimum: 0.0
+    maximum: 790.0
+    default: 200.0
+    observable: false
+    description: Position of the sign along the main road (used when it is on).
+  - name: speed_limit_kmh
+    label: Speed limit
+    dtype: float
+    unit: km/h
+    minimum: 20.0
+    maximum: 130.0
+    default: 60.0
+    observable: false
+    description: The sign's limit (the page has sign images for multiples of 10 km/h).
+  - name: perturb_on
+    label: Perturb a vehicle
+    dtype: bool
+    default: false
+    observable: false
+    description: Slows the vehicle nearest to a position at a given time (as a click on it does).
+  - name: perturb_at_s
+    label: Perturbation time
+    dtype: float
+    unit: s
+    minimum: 0.0
+    maximum: 3600.0
+    default: 50.0
+    observable: false
+    description: >
+      Simulated seconds after the measurement restart, so warm-up included; it must fall inside the
+      run (warm-up + run length), else the run fails.
+  - name: perturb_u_m
+    label: Perturbation position
+    dtype: float
+    unit: m
+    minimum: 0.0
+    maximum: 790.0
+    default: 300.0
+    observable: false
+    description: The vehicle nearest to this position on the given lane is slowed (it must be within 50 m).
+  - name: perturb_lane
+    label: Perturbation lane
+    dtype: int
+    minimum: 0
+    maximum: 2
+    default: 0
+    tolerance: 0.5
+    observable: false
+    description: Lane of the perturbed vehicle (the page numbers lanes from the left; 0 = left-most).
+  - name: perturb_factor
+    label: Perturbation speed factor
+    dtype: float
+    minimum: 0.0
+    maximum: 1.0
+    default: 0.5
+    observable: false
+    description: The vehicle's speed is multiplied by this (0.5 halves it, 0 stops it).
+
+# --- Per scenario (read from the live pages on 2026-11-25) ------------------
+# inputs: the page's sliders plus the car-model inputs its model also uses without a slider (IDM_s0 and
+#   IDM_b on most pages, IDM_v0 on roadworks, the MOBIL inputs on the multi-lane pages); the single-lane
+#   roundabout has no lane changes, so no MOBIL inputs. Every page has the road-object inputs (its depot
+#   holds at least one obstacle and one sign). defaults: the page's own start values.
+#   bounds: the page's slider range where it differs from the catalog; positions within the main
+#   road's length and lanes within its lanes.
+# Not an input: the roadworks speed limit (its slider drives the page's own sign object, not a global);
+#   the speed-sign inputs of the road-object section cover speed limits on every page.
+scenarios:
+  ring:
+    inputs: [IDM_v0, IDM_T, IDM_s0, IDM_a, IDM_b, density, fracTruck, MOBIL_p, MOBIL_bThr,
+             MOBIL_bBiasRight_car, MOBIL_bBiasRight_truck,
+             obstacle_on, obstacle_u_m, speed_limit_on, speed_limit_u_m, speed_limit_kmh,
+             perturb_on, perturb_at_s, perturb_u_m, perturb_lane, perturb_factor]
+    defaults: {IDM_v0: 108.0, IDM_T: 1.4, IDM_s0: 2.0, IDM_a: 0.3, IDM_b: 3.0, density: 30.0, fracTruck: 0.1,
+               MOBIL_p: 0.1, MOBIL_bThr: 0.2, MOBIL_bBiasRight_car: 0.05, MOBIL_bBiasRight_truck: 0.2}
+    bounds: {obstacle_u_m: [0.0, 790.0], speed_limit_u_m: [0.0, 790.0], perturb_u_m: [0.0, 790.0], perturb_lane: [0, 2]}
+  onramp:
+    inputs: [IDM_v0, IDM_T, IDM_s0, IDM_a, IDM_b, qIn, qOn, fracTruck, MOBIL_p, MOBIL_bThr,
+             MOBIL_bBiasRight_car, MOBIL_bBiasRight_truck,
+             obstacle_on, obstacle_u_m, speed_limit_on, speed_limit_u_m, speed_limit_kmh,
+             perturb_on, perturb_at_s, perturb_u_m, perturb_lane, perturb_factor]
+    defaults: {IDM_v0: 108.0, IDM_T: 1.4, IDM_s0: 2.0, IDM_a: 0.3, IDM_b: 3.0, qIn: 4500.0, qOn: 1200.0,
+               fracTruck: 0.1, MOBIL_p: 0.1, MOBIL_bThr: 0.2, MOBIL_bBiasRight_car: 0.05,
+               MOBIL_bBiasRight_truck: 0.2}
+    bounds: {obstacle_u_m: [0.0, 690.0], speed_limit_u_m: [0.0, 690.0], perturb_u_m: [0.0, 690.0], perturb_lane: [0, 2]}
+  offramp:
+    inputs: [IDM_v0, IDM_T, IDM_s0, IDM_a, IDM_b, qIn, fracOff, fracTruck, MOBIL_p, MOBIL_bThr,
+             MOBIL_bBiasRight_car, MOBIL_bBiasRight_truck,
+             obstacle_on, obstacle_u_m, speed_limit_on, speed_limit_u_m, speed_limit_kmh,
+             perturb_on, perturb_at_s, perturb_u_m, perturb_lane, perturb_factor]
+    defaults: {IDM_v0: 108.0, IDM_T: 1.4, IDM_s0: 2.0, IDM_a: 0.7, IDM_b: 3.0, qIn: 4000.0, fracOff: 0.4,
+               fracTruck: 0.15, MOBIL_p: 0.1, MOBIL_bThr: 0.2, MOBIL_bBiasRight_car: 0.05,
+               MOBIL_bBiasRight_truck: 0.2}
+    bounds: {obstacle_u_m: [0.0, 690.0], speed_limit_u_m: [0.0, 690.0], perturb_u_m: [0.0, 690.0], perturb_lane: [0, 2],
+             qIn: [0.0, 5400.0]}
+  roadworks:
+    inputs: [IDM_v0, IDM_T, IDM_s0, IDM_a, IDM_b, qIn, fracTruck, MOBIL_p, MOBIL_bThr,
+             MOBIL_bBiasRight_car, MOBIL_bBiasRight_truck,
+             obstacle_on, obstacle_u_m, speed_limit_on, speed_limit_u_m, speed_limit_kmh,
+             perturb_on, perturb_at_s, perturb_u_m, perturb_lane, perturb_factor]
+    defaults: {IDM_v0: 108.0, IDM_T: 1.4, IDM_s0: 2.0, IDM_a: 1.2, IDM_b: 3.0, qIn: 1850.0, fracTruck: 0.25,
+               MOBIL_p: 0.1, MOBIL_bThr: 0.2, MOBIL_bBiasRight_car: 0.05, MOBIL_bBiasRight_truck: 0.2}
+    bounds: {obstacle_u_m: [0.0, 690.0], speed_limit_u_m: [0.0, 690.0], perturb_u_m: [0.0, 690.0], perturb_lane: [0, 1],
+             qIn: [0.0, 2400.0]}
+  roundabout:
+    inputs: [IDM_v0, IDM_T, IDM_s0, IDM_a, IDM_b, qIn, mainFrac, fracTruck,
+             obstacle_on, obstacle_u_m, speed_limit_on, speed_limit_u_m, speed_limit_kmh,
+             perturb_on, perturb_at_s, perturb_u_m, perturb_lane, perturb_factor]
+    defaults: {IDM_v0: 50.0, IDM_T: 1.4, IDM_s0: 2.0, IDM_a: 1.5, IDM_b: 1.0, qIn: 2600.0, mainFrac: 0.6,
+               fracTruck: 0.2,
+               obstacle_u_m: 50.0, speed_limit_u_m: 25.0, perturb_u_m: 75.0}
+    bounds: {obstacle_u_m: [0.0, 100.0], speed_limit_u_m: [0.0, 100.0], perturb_u_m: [0.0, 100.0], perturb_lane: [0, 0],
+             IDM_v0: [20.0, 70.0], qIn: [0.0, 3600.0]}

@@ -1,0 +1,238 @@
+# Parameter schema for En-ROADS (https://en-roads.climateinteractive.org).
+#
+# Units and descriptions follow each slider's own detail panel on the page (opened by clicking the
+# slider's title; checked on model v26.11, 2026-12-06). Bounds and defaults mirror the live
+# `aria-valuemin` / `aria-valuemax` / `aria-valuenow`; the default is the page's "status quo".
+ 
+# "Energy Efficiency" and "Electrification" each appear twice on the page, under Transport and under
+# Buildings and Industry. Their labels name the section in brackets; the adapter matches label and
+# section (never the order on the page).
+
+parameters:
+  # ---- Energy Supply ------------------------------------------------
+  - name: coal
+    label: Coal
+    dtype: int
+    unit: "% of price at source"
+    minimum: -50
+    maximum: 200
+    default: -30
+    tolerance: 0.5
+    description: >
+      Coal price adjustment, taxes minus subsidies (0 = no tax or subsidy; status quo -30, a net
+      subsidy; positive = a tax). Discourages or encourages mining and burning coal.
+
+  - name: renewables
+    label: Renewables
+    dtype: int
+    unit: "% of levelized cost"
+    minimum: -100
+    maximum: 50
+    default: -25
+    tolerance: 0.5
+    description: >
+      Renewables price adjustment, taxes minus subsidies (0 = no tax or subsidy; status quo -25, a net
+      subsidy; positive = a tax). Encourages or discourages building solar, wind and geothermal.
+
+  - name: oil
+    label: Oil
+    dtype: int
+    unit: "% of price at source"
+    minimum: -50
+    maximum: 200
+    default: 15
+    tolerance: 0.5
+    description: >
+      Oil price adjustment, taxes minus subsidies (0 = no tax or subsidy; status quo +15, a net tax;
+      negative = a subsidy). Discourages or encourages drilling, refining and consuming oil.
+
+  - name: nuclear
+    label: Nuclear
+    dtype: int
+    unit: "% of levelized cost"
+    minimum: -100
+    maximum: 50
+    default: -30
+    tolerance: 0.5
+    description: >
+      Nuclear price adjustment, taxes minus subsidies (0 = no tax or subsidy; status quo -30, a net
+      subsidy; positive = a tax). Encourages or discourages building nuclear power plants.
+
+  - name: natural-gas
+    label: Natural Gas
+    dtype: int
+    unit: "% of price at source"
+    minimum: -50
+    maximum: 200
+    default: -30
+    tolerance: 0.5
+    description: >
+      Natural gas price adjustment, taxes minus subsidies (0 = no tax or subsidy; status quo -30, a net
+      subsidy; positive = a tax). Discourages or encourages drilling and burning natural gas.
+
+  - name: new-zero-carbon
+    label: New Zero-Carbon
+    dtype: int
+    unit: ""
+    minimum: 0
+    maximum: 2
+    default: 0
+    tolerance: 0.1
+    description: >
+      New zero-carbon breakthrough: 0 = status quo (none), 1 = breakthrough, 2 = huge breakthrough.
+      A brand-new cheap source of electricity that emits no greenhouse gases.
+
+  - name: bioenergy
+    label: Bioenergy
+    dtype: int
+    unit: "% of price at source"
+    minimum: -50
+    maximum: 200
+    default: -15
+    tolerance: 0.5
+    description: >
+      Bioenergy price adjustment, taxes minus subsidies (0 = no tax or subsidy; status quo -15, a net
+      subsidy; positive = a tax). Discourages or encourages energy from trees, waste and crops.
+
+  - name: carbon-price
+    label: Carbon Price
+    dtype: int
+    unit: USD/t CO₂
+    minimum: 0
+    maximum: 250
+    default: 5
+    tolerance: 1.0
+    description: >
+      Global carbon price: energy sources become more expensive in proportion to the carbon dioxide
+      they release.
+
+  # ---- Transport -----------------------------------------------------
+  - name: energy-efficiency-transport
+    label: Energy Efficiency (Transport)
+    dtype: float
+    unit: "%/year"
+    minimum: 0.0
+    maximum: 3.0
+    default: 0.5
+    tolerance: 0.05
+    description: >
+      Energy efficiency of new transport, % improvement per year (vehicles, shipping, air travel,
+      transport systems).
+
+  - name: electrification-transport
+    label: Electrification (Transport)
+    dtype: int
+    unit: "% of purchase cost"
+    minimum: 0
+    maximum: 50
+    default: 7
+    tolerance: 0.5
+    description: >
+      Electric transport subsidy and charging infrastructure, % of purchase cost (electric cars,
+      trucks, buses and trains; hydrogen ships and aircraft).
+
+  # ---- Buildings and Industry ----------------------------------------
+  - name: energy-efficiency-buildings
+    label: Energy Efficiency (Buildings & Industry)
+    dtype: float
+    unit: "%/year"
+    minimum: 0.0
+    maximum: 3.0
+    default: 1.2
+    tolerance: 0.05
+    description: >
+      Energy efficiency of new buildings and industry, % improvement per year (buildings,
+      appliances, machines).
+
+  - name: electrification-buildings
+    label: Electrification (Buildings & Industry)
+    dtype: int
+    unit: "% of purchase cost"
+    minimum: 0
+    maximum: 50
+    default: 0
+    tolerance: 0.5
+    description: >
+      Electric equipment subsidy, % of purchase cost (electricity or hydrogen instead of oil or gas
+      in buildings, heating and machines).
+
+  # ---- Growth --------------------------------------------------------
+  - name: population
+    label: Population
+    dtype: float
+    unit: billions in 2100
+    minimum: 9.0
+    maximum: 11.4
+    default: 10.2
+    tolerance: 0.05
+    description: Global population in 2100, within the UN scenario range.
+
+  - name: economic-growth
+    label: Economic Growth
+    dtype: float
+    unit: "%/yr"
+    minimum: 0.5
+    maximum: 2.5
+    default: 1.5
+    tolerance: 0.05
+    description: Long-term economic growth, GDP per person, % per year.
+
+  # ---- Carbon Dioxide Removal ----------------------------------------
+  - name: nature-based
+    label: Nature-Based
+    dtype: int
+    unit: "% of potential"
+    minimum: 0
+    maximum: 100
+    default: 0
+    tolerance: 0.5
+    description: >
+      Nature-based carbon removal, % of its potential (afforestation, reforestation, carbon-capturing
+      agriculture, biochar).
+
+  - name: technological
+    label: Technological
+    dtype: int
+    unit: "% of potential"
+    minimum: 0
+    maximum: 100
+    default: 0
+    tolerance: 0.5
+    description: >
+      Technological carbon removal, % of its potential (direct air capture and storage, ocean
+      alkalinity enhancement, enhanced mineralization).
+
+  # ---- Other Sources of Greenhouse Gases -----------------------------
+  - name: agricultural-emissions
+    label: Agricultural Emissions
+    dtype: int
+    unit: "% of potential reduction"
+    minimum: 0
+    maximum: 100
+    default: 0
+    tolerance: 0.5
+    description: Methane and nitrous oxide from agriculture, % of the potential reduction.
+
+  - name: waste-and-leakage
+    label: Waste and Leakage
+    dtype: int
+    unit: "% of potential reduction"
+    minimum: 0
+    maximum: 100
+    default: 0
+    tolerance: 0.5
+    description: >
+      Methane and other gases from waste and leakage, % of the potential reduction (the full
+      potential is an 80 % reduction from the baseline).
+
+  - name: deforestation
+    label: Deforestation
+    dtype: int
+    unit: "%/year"
+    minimum: -10
+    maximum: 1
+    default: 0
+    tolerance: 0.5
+    description: >
+      Deforestation and mature forest degradation, %/year change from the current trend (negative =
+      reduce, positive = increase).

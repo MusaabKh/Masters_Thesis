@@ -1,0 +1,68 @@
+{
+  "name": "S0_sandbox",
+  "created": "2026-10-19T09:26:05",
+  "object": {
+    "id": "98466ba9-b976-46ed-a0d2-f3d07347d639",
+    "name": "test - sandbox",
+    "parent": "bc1744f4-ce1f-466c-ba60-eecba16664d9",
+    "version_type": "Design (6)"
+  },
+  "files": {
+    "TGA": "a634f4f0-5064-4fc8-9da7-a143718f4b34",
+    "IFC": "5bed3b22-6339-43b0-876f-7170b0dfdd5c"
+  },
+  "building_settings": {
+    "materialClassificationType": "BBSR",
+    "buildingUsageName": "Education",
+    "grossFloorArea": 7767.0,
+    "calculationArea": 7767.0,
+    "expectedLifespanBuilding": 80,
+    "detachabilitySystem": 0
+  },
+  "fingerprint_sha256": "6dbbdfc8d355a268060f1e5ff3ad01d3ded6423b7338829e42b99975e9c8fa4c",
+  "fingerprint_fields": [
+    "commodityId",
+    "classificationRefId",
+    "isExcluded",
+    "isIgnored",
+    "phase",
+    "volume",
+    "area",
+    "length",
+    "weight",
+    "quantity",
+    "lifeSpan",
+    "inputPercentageReuse",
+    "outputPercentageReuse",
+    "detachabilityConnectionType",
+    "detachabilityConnectionTypeDetail",
+    "detachabilityAccessibility",
+    "detachabilityIntersection",
+    "detachabilityProductEdge",
+    "dgnbDetachability",
+    "dgnbMaterialSeparability"
+  ],
+  "n_elements": 2882,
+  "n_layers": 729,
+  "reference_kpis": {
+    "Mass": 13203.3467,
+    "Circularity (MCI)": 51.2022,
+    "Detachability": 57.5762,
+    "GWP-total A1-A3": 1782.481,
+    "GWP-total A4-A5": 95.4536,
+    "GWP-total B1-B5": 7142.6406,
+    "GWP-total C1-C4": 1681.3732,
+    "GWP-total A-C": 10713.5783,
+    "GWP-total D": -3108.5197,
+    "GWP-total A-D": 7605.0586,
+    "GWP-total A-C (module sum)": 10701.9484
+  },
+  "reference_run": "output/test_sandbox_98466ba9__S0_sandbox",
+  "fidelity": "identical to test (bc1744f4) in every field of 2,882 elements and 729 layers; KPIs identical to S0_full; only benchmark fields differ (comparison set)",
+  "snapshot_data": "runs/madaster/baselines/test_vs_sandbox_before_recalc.json.gz (key 'B' = sandbox)",
+  "known_deviations_vs_neubau": [
+    "D-1 GWP -1.4 % (screws/solar substitutes)",
+    "D-2 intersection 0 vs empty (924)",
+    "D-3 slab layers under Unknown Code in breakdowns"
+  ]
+}

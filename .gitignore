@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Browser profile with Madaster login (never commit)
+.ui_browser_profile/
+
+# macOS
+.DS_Store

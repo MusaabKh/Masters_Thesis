@@ -1,0 +1,112 @@
+# Generic lever templates Building-agnostic: no product, element or building ids.
+# `python -m sim_framework.adapters.madaster.generate <baseline>` applies them to a baseline snapshot and writes
+# runs/madaster/baselines/<baseline>.levers.yaml + .schema.yaml (reviewable, editable).
+# A per-baseline <baseline>.levers.custom.yaml is merged on top (overrides, extra levers, enabled: false).
+
+groups:
+  # A group = elements (or layers) that carry the same product at baseline, at the level where the link sits.
+  # Significance by share of the building's linked quantity of the same unit type.
+  min_share: 0.01            # of total volume (volume products) / area (area products) / count (others)
+  min_items: 1
+
+templates:
+  product_swap:
+    section: Product swaps
+    action: relink
+    levels: [element, layer]
+    max_levers: 6
+    max_choices: 3            # validated alternatives offered per group (plus "baseline")
+    prefer_same_database: true
+    # Generic substitution families: if the baseline product's name contains the key, search these
+    # categories (in order of preference); an alternative's name must contain one of `must` words.
+    # Products whose name matches no family fall back to words from their own name.
+    families:
+      insulation: {search: [insulation wood fibre, insulation mineral wool, insulation cellulose, foam glass],
+                   must: [insulation, fibre, wool, cellulose, foam glass, cork]}
+      window:     {search: [window wood aluminium, window wood, window pvc], must: [window]}
+      facade:     {search: [mullion transom system, curtain wall], must: [mullion, curtain, facade, façade]}
+      carpet:     {search: [linoleum, parquet solid wood, flooring rubber natural], must: [linoleum, parquet, rubber, flooring]}
+      screed:     {search: [calcium sulphate screed, screed], must: [screed]}
+      concrete:   {search: [recycling concrete, reinforced concrete C30/37, reinforced concrete C20/25],
+                   must: [concrete]}
+      cross-laminated: {search: [cross laminated timber, glued laminated timber], must: [laminated, clt, glulam]}
+      glued laminated: {search: [glued laminated timber, laminated veneer lumber], must: [laminated, lvl, veneer]}
+      steel:      {search: [structural steel beams sections, steel recycled], must: [steel]}
+      gravel:     {search: [gravel recycled, recycled aggregate, crushed stone], must: [gravel, aggregate, stone],
+                   must_not: [concret, masonry, block, brick]}
+    exclude_words: [admixture, plasticiz, additive, adhesive, coating, primer, sealant, mortar, filled with, etics]
+
+  quantity:
+    section: Quantities
+    action: scale
+    levels: [element, layer]  # layer edits tested
+    unit_fields: {Volume: volume, Area: area, Length: length}
+    max_levers: 5
+    range: [0.8, 1.2]
+
+  removal:
+    section: Removal
+    action: exclude
+    levels: [element]
+    # generic words for components that can be left out of a design (matched in the product's name)
+    keywords: [photovoltaic, solar, green roof, vegetation, cladding, canopy]
+    max_levers: 3
+
+  input_reuse:
+    section: Circularity
+    action: edit
+    field: inputPercentageReuse
+    levels: [element]
+    keywords: [steel, timber, wood, glulam, concrete, aluminium, aluminum, brick, profile, sheet]
+    max_levers: 4
+    range: [0, 100]
+    unit: "%"
+
+  eol_reuse:
+    section: Circularity
+    action: edit
+    field: outputPercentageReuse
+    levels: [element]
+    keywords: [steel, timber, wood, glulam, concrete, aluminium, aluminum, brick, profile, sheet, window, facade]
+    max_levers: 4
+    range: [0, 100]
+    unit: "%"
+
+  lifespan:
+    section: Lifespans
+    action: edit
+    field: lifeSpan
+    cast: int
+    levels: [element, layer]
+    only_below_building_lifespan: true   # product lifespan < the building's expected lifespan (replacements happen)
+    cap_at_building_lifespan: true       # upper bound <= the building's lifespan (beyond it nothing is replaced)
+    max_levers: 6
+    range_factor: [0.5, 2.0]             # of the product's own functional lifespan (the baseline value)
+    unit: a
+
+  detachability:
+    section: Detachability
+    action: edit_pattern
+    levels: [element]
+    requires_ratings: true               # only groups that already carry detachability ratings
+    max_levers: 3
+    # patterns in platform enum names (platform_enums.json)
+    patterns:
+      dry_accessible_open:
+        connection_type: DryConnection
+        connection_detail: Click
+        accessibility: Accessible
+        intersection: Score100
+        product_edge: Open
+      bolted_partly_accessible:
+        connection_type: AddedConnectionConnection
+        connection_detail: BoltAndNut
+        accessibility: PartialNoDamage
+        intersection: Score40
+        product_edge: Overlapping
+      glued_closed:
+        connection_type: SoftChemicalConnection
+        connection_detail: Glue
+        accessibility: PartialWithDamage
+        intersection: Score40
+        product_edge: Closed

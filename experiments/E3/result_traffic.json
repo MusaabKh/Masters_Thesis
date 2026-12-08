@@ -1,0 +1,441 @@
+[
+ {
+  "run_id": "561e0990d9c2",
+  "label": "base",
+  "scenario": "onramp",
+  "second_channel": {
+   "slider_labels": {
+    "qOn": "0 veh/h"
+   },
+   "already_at_request": {
+    "IDM_v0": 108.0,
+    "IDM_T": 1.4,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "qIn": 4500.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2
+   },
+   "no_slider_on_page": [],
+   "objects": [],
+   "reached_s": 102.40000000000092,
+   "detector_files": [
+    "00_561e0990d9c2_Detector0_road1_x69_tstart0_tend102.txt",
+    "00_561e0990d9c2_Detector1_road1_x415_tstart0_tend102.txt",
+    "00_561e0990d9c2_Detector2_road1_x622_tstart0_tend102.txt"
+   ],
+   "flow_per_detector": [
+    3660.0,
+    3420.0,
+    3360.0
+   ],
+   "flow_veh_per_h": 3480.0
+  },
+  "record": {
+   "flow_veh_per_h": 3480.0
+  },
+  "agree": true
+ },
+ {
+  "run_id": "edc7ed43fc97",
+  "label": "Safe time gap \u2192 3",
+  "scenario": "onramp",
+  "second_channel": {
+   "slider_labels": {
+    "IDM_T": "3 s",
+    "qOn": "0 veh/h"
+   },
+   "already_at_request": {
+    "IDM_v0": 108.0,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "qIn": 4500.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2
+   },
+   "no_slider_on_page": [],
+   "objects": [],
+   "reached_s": 102.80000000000092,
+   "detector_files": [
+    "01_edc7ed43fc97_Detector0_road1_x69_tstart0_tend103.txt",
+    "01_edc7ed43fc97_Detector1_road1_x415_tstart0_tend103.txt",
+    "01_edc7ed43fc97_Detector2_road1_x622_tstart0_tend103.txt"
+   ],
+   "flow_per_detector": [
+    2400.0,
+    2580.0,
+    2760.0
+   ],
+   "flow_veh_per_h": 2580.0
+  },
+  "record": {
+   "flow_veh_per_h": 2580.0
+  },
+  "agree": true
+ },
+ {
+  "run_id": "25954eea059e",
+  "label": "On-ramp inflow \u2192 2000",
+  "scenario": "onramp",
+  "second_channel": {
+   "slider_labels": {
+    "qOn": "2000 veh/h"
+   },
+   "already_at_request": {
+    "IDM_v0": 108.0,
+    "IDM_T": 1.4,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "qIn": 4500.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2
+   },
+   "no_slider_on_page": [],
+   "objects": [],
+   "reached_s": 102.60000000000092,
+   "detector_files": [
+    "02_25954eea059e_Detector0_road1_x69_tstart0_tend103.txt",
+    "02_25954eea059e_Detector1_road1_x415_tstart0_tend103.txt",
+    "02_25954eea059e_Detector2_road1_x622_tstart0_tend103.txt"
+   ],
+   "flow_per_detector": [
+    3720.0,
+    1800.0,
+    1860.0
+   ],
+   "flow_veh_per_h": 2460.0
+  },
+  "record": {
+   "flow_veh_per_h": 2460.0000000000005
+  },
+  "agree": true
+ },
+ {
+  "run_id": "26b54a021f2d",
+  "label": "Speed-limit sign \u2192 True",
+  "scenario": "onramp",
+  "second_channel": {
+   "slider_labels": {
+    "qOn": "0 veh/h"
+   },
+   "already_at_request": {
+    "IDM_v0": 108.0,
+    "IDM_T": 1.4,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "qIn": 4500.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2
+   },
+   "no_slider_on_page": [],
+   "objects": [
+    {
+     "type": "speedLimit",
+     "u": 200,
+     "value": 60
+    }
+   ],
+   "reached_s": 102.40000000000092,
+   "detector_files": [
+    "03_26b54a021f2d_Detector0_road1_x69_tstart0_tend102.txt",
+    "03_26b54a021f2d_Detector1_road1_x415_tstart0_tend102.txt",
+    "03_26b54a021f2d_Detector2_road1_x622_tstart0_tend102.txt"
+   ],
+   "flow_per_detector": [
+    3720.0,
+    3360.0,
+    3300.0
+   ],
+   "flow_veh_per_h": 3460.0
+  },
+  "record": {
+   "flow_veh_per_h": 3460.0
+  },
+  "agree": true
+ },
+ {
+  "run_id": "ec27ed2f09b3",
+  "label": "all changes together",
+  "scenario": "onramp",
+  "second_channel": {
+   "slider_labels": {
+    "IDM_T": "3 s",
+    "qOn": "2000 veh/h"
+   },
+   "already_at_request": {
+    "IDM_v0": 108.0,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "qIn": 4500.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2
+   },
+   "no_slider_on_page": [],
+   "objects": [
+    {
+     "type": "speedLimit",
+     "u": 200,
+     "value": 60
+    }
+   ],
+   "reached_s": 102.40000000000092,
+   "detector_files": [
+    "04_ec27ed2f09b3_Detector0_road1_x69_tstart0_tend102.txt",
+    "04_ec27ed2f09b3_Detector1_road1_x415_tstart0_tend102.txt",
+    "04_ec27ed2f09b3_Detector2_road1_x622_tstart0_tend102.txt"
+   ],
+   "flow_per_detector": [
+    2340.0,
+    1980.0,
+    2100.0
+   ],
+   "flow_veh_per_h": 2140.0
+  },
+  "record": {
+   "flow_veh_per_h": 2140.0
+  },
+  "agree": true
+ },
+ {
+  "run_id": "eae4cf5c6309",
+  "label": "IDM_v0=20.0",
+  "scenario": "ring",
+  "second_channel": {
+   "slider_labels": {
+    "IDM_v0": "20 km/h"
+   },
+   "already_at_request": {
+    "IDM_T": 1.4,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2,
+    "density": 30.0
+   },
+   "no_slider_on_page": [],
+   "objects": [],
+   "reached_s": 102.40000000000092,
+   "detector_files": [
+    "05_eae4cf5c6309_Detector0_road1_x99_tstart0_tend102.txt",
+    "05_eae4cf5c6309_Detector1_road1_x297_tstart0_tend102.txt",
+    "05_eae4cf5c6309_Detector2_road1_x495_tstart0_tend102.txt",
+    "05_eae4cf5c6309_Detector3_road1_x693_tstart0_tend102.txt"
+   ],
+   "flow_per_detector": [
+    1560.0,
+    1740.0,
+    1860.0,
+    1680.0
+   ],
+   "flow_veh_per_h": 1710.0
+  },
+  "record": {
+   "flow_veh_per_h": 1710.0
+  },
+  "agree": true
+ },
+ {
+  "run_id": "d9ee1eff8e88",
+  "label": "IDM_v0=90.0",
+  "scenario": "ring",
+  "second_channel": {
+   "slider_labels": {
+    "IDM_v0": "90 km/h"
+   },
+   "already_at_request": {
+    "IDM_T": 1.4,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2,
+    "density": 30.0
+   },
+   "no_slider_on_page": [],
+   "objects": [],
+   "reached_s": 102.20000000000091,
+   "detector_files": [
+    "06_d9ee1eff8e88_Detector0_road1_x99_tstart0_tend102.txt",
+    "06_d9ee1eff8e88_Detector1_road1_x297_tstart0_tend102.txt",
+    "06_d9ee1eff8e88_Detector2_road1_x495_tstart0_tend102.txt",
+    "06_d9ee1eff8e88_Detector3_road1_x693_tstart0_tend102.txt"
+   ],
+   "flow_per_detector": [
+    3660.0,
+    3840.0,
+    3900.0,
+    4080.0
+   ],
+   "flow_veh_per_h": 3870.0
+  },
+  "record": {
+   "flow_veh_per_h": 3870.0
+  },
+  "agree": true
+ },
+ {
+  "run_id": "28198d477905",
+  "label": "IDM_v0=20.0|obstacle_on=True",
+  "scenario": "ring",
+  "second_channel": {
+   "slider_labels": {
+    "IDM_v0": "20 km/h"
+   },
+   "already_at_request": {
+    "IDM_T": 1.4,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2,
+    "density": 30.0
+   },
+   "no_slider_on_page": [],
+   "objects": [
+    {
+     "type": "obstacle",
+     "u": 400,
+     "value": "null"
+    }
+   ],
+   "reached_s": 102.20000000000091,
+   "detector_files": [
+    "07_28198d477905_Detector0_road1_x99_tstart0_tend102.txt",
+    "07_28198d477905_Detector1_road1_x297_tstart0_tend102.txt",
+    "07_28198d477905_Detector2_road1_x495_tstart0_tend102.txt",
+    "07_28198d477905_Detector3_road1_x693_tstart0_tend102.txt"
+   ],
+   "flow_per_detector": [
+    1620.0,
+    1800.0,
+    1140.0,
+    1320.0
+   ],
+   "flow_veh_per_h": 1470.0
+  },
+  "record": {
+   "flow_veh_per_h": 1470.0
+  },
+  "agree": true
+ },
+ {
+  "run_id": "aa284834873d",
+  "label": "IDM_v0=160.0|obstacle_on=True",
+  "scenario": "ring",
+  "second_channel": {
+   "slider_labels": {
+    "IDM_v0": "160 km/h"
+   },
+   "already_at_request": {
+    "IDM_T": 1.4,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2,
+    "density": 30.0
+   },
+   "no_slider_on_page": [],
+   "objects": [
+    {
+     "type": "obstacle",
+     "u": 400,
+     "value": "null"
+    }
+   ],
+   "reached_s": 102.20000000000091,
+   "detector_files": [
+    "08_aa284834873d_Detector0_road1_x99_tstart0_tend102.txt",
+    "08_aa284834873d_Detector1_road1_x297_tstart0_tend102.txt",
+    "08_aa284834873d_Detector2_road1_x495_tstart0_tend102.txt",
+    "08_aa284834873d_Detector3_road1_x693_tstart0_tend102.txt"
+   ],
+   "flow_per_detector": [
+    1020.0,
+    1560.0,
+    1080.0,
+    1080.0
+   ],
+   "flow_veh_per_h": 1185.0
+  },
+  "record": {
+   "flow_veh_per_h": 1185.0
+  },
+  "agree": true
+ },
+ {
+  "run_id": "efa6e1587bef",
+  "label": "IDM_v0=160.0|obstacle_on=False",
+  "scenario": "ring",
+  "second_channel": {
+   "slider_labels": {
+    "IDM_v0": "160 km/h"
+   },
+   "already_at_request": {
+    "IDM_T": 1.4,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2,
+    "density": 30.0
+   },
+   "no_slider_on_page": [],
+   "objects": [],
+   "reached_s": 102.40000000000092,
+   "detector_files": [
+    "09_efa6e1587bef_Detector0_road1_x99_tstart0_tend102.txt",
+    "09_efa6e1587bef_Detector1_road1_x297_tstart0_tend102.txt",
+    "09_efa6e1587bef_Detector2_road1_x495_tstart0_tend102.txt",
+    "09_efa6e1587bef_Detector3_road1_x693_tstart0_tend102.txt"
+   ],
+   "flow_per_detector": [
+    4320.0,
+    4080.0,
+    4260.0,
+    4140.0
+   ],
+   "flow_veh_per_h": 4200.0
+  },
+  "record": {
+   "flow_veh_per_h": 4200.0
+  },
+  "agree": true
+ }
+]

@@ -1,0 +1,14 @@
+# Overrides for baseline S0_sandbox (building data, merged by sim_framework.adapters.madaster.generate).
+# Reviewed with the user on 2026-10-19. Choices are matched by key or by a word of the product name,
+# so the overrides survive a regeneration.
+include:
+  # lifespan drivers that the share ranking left out
+  - {template: lifespan, product: "Building-integrated photovoltaic cell"}
+  - {template: lifespan, product: "Glued laminated timber (Glulam)"}
+levers:
+  swap__gravel:
+    drop_choices: [GLAPOR, cellular glass]          # lightweight insulating fill, not an equivalent gravel
+  swap__cross_laminated_timber_clt:
+    keep_choices: [Glued laminated timber]          # the other choices were only other CLT datasets
+  life__bituminous_sheeting: {enabled: false}       # single layer; replaced by the PV / glulam lifespans
+  life__gravel: {enabled: false}

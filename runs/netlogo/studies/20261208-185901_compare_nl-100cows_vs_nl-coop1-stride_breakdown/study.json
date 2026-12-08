@@ -1,0 +1,169 @@
+{
+  "id": "20261208-185901_compare_nl-100cows_vs_nl-coop1-stride_breakdown",
+  "kind": "compare",
+  "label": "nl-100cows_vs_nl-coop1-stride_breakdown",
+  "spec": {
+    "scenario": "https://www.netlogoweb.org/assets/modelslib/Curricular%20Models/BEAGLE%20Evolution/EACH/Cooperation.nlogox",
+    "base": {
+      "cooperative-probability": 0.5,
+      "initial-cows": 100,
+      "metabolism": 6.0,
+      "stride-length": 0.08,
+      "reproduction-cost": 54.0,
+      "reproduction-threshold": 102.0,
+      "grass-energy": 51.0,
+      "max-grass-height": 10,
+      "low-high-threshold": 5.0,
+      "low-growth-chance": 30.0,
+      "high-growth-chance": 77.0
+    },
+    "variants": [
+      [
+        "Cooperative probability -> 1",
+        {
+          "cooperative-probability": 1.0
+        }
+      ],
+      [
+        "Stride length -> 0.3",
+        {
+          "stride-length": 0.3
+        }
+      ],
+      [
+        "all changes together",
+        {
+          "cooperative-probability": 1.0,
+          "stride-length": 0.3
+        }
+      ]
+    ],
+    "metrics": [
+      "ticks",
+      "n_greedy_cows",
+      "n_cooperative_cows",
+      "n_cows",
+      "cooperator_share",
+      "monitors",
+      "metric_source"
+    ],
+    "run_length": 500.0,
+    "warmup": 0.0,
+    "repeats": 1,
+    "seeds": [
+      1
+    ]
+  },
+  "created": "2026-12-08T18:59:01",
+  "status": "done",
+  "rows": [
+    {
+      "label": "base",
+      "parameters": {
+        "cooperative-probability": 0.5,
+        "initial-cows": 100,
+        "metabolism": 6.0,
+        "stride-length": 0.08,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "3f869e57a5db",
+      "outputs": {
+        "ticks": 502.0,
+        "n_greedy_cows": 1177,
+        "n_cooperative_cows": 154,
+        "n_cows": 1331,
+        "cooperator_share": 0.11570247933884298
+      }
+    },
+    {
+      "label": "Cooperative probability -> 1",
+      "parameters": {
+        "cooperative-probability": 1.0,
+        "initial-cows": 100,
+        "metabolism": 6.0,
+        "stride-length": 0.08,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "38292e6f87a3",
+      "outputs": {
+        "ticks": 501.0,
+        "n_greedy_cows": 0,
+        "n_cooperative_cows": 3215,
+        "n_cows": 3215,
+        "cooperator_share": 1.0
+      }
+    },
+    {
+      "label": "Stride length -> 0.3",
+      "parameters": {
+        "cooperative-probability": 0.5,
+        "initial-cows": 100,
+        "metabolism": 6.0,
+        "stride-length": 0.3,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "4bb6f1e1e0d6",
+      "outputs": {
+        "ticks": 502.0,
+        "n_greedy_cows": 1278,
+        "n_cooperative_cows": 0,
+        "n_cows": 1278,
+        "cooperator_share": 0.0
+      }
+    },
+    {
+      "label": "all changes together",
+      "parameters": {
+        "cooperative-probability": 1.0,
+        "initial-cows": 100,
+        "metabolism": 6.0,
+        "stride-length": 0.3,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "0fbf6ba2f12f",
+      "outputs": {
+        "ticks": 501.0,
+        "n_greedy_cows": 0,
+        "n_cooperative_cows": 3260,
+        "n_cows": 3260,
+        "cooperator_share": 1.0
+      }
+    }
+  ],
+  "failed": 0,
+  "cache": {
+    "hits": null,
+    "misses": null
+  },
+  "restored": {
+    "applicable": false
+  }
+}

@@ -1,0 +1,76 @@
+--- system ---
+You are a research assistant explaining the result of a what-if comparison
+run on a simulator. You write a short, plain-language explanation of which
+input changes drove which output changes.
+
+Rules:
+- Read every input through its unit and meaning as given. A larger number
+  does not necessarily mean "more" of a physical quantity: an input may be
+  a price change, a share, a lifespan or a choice of product.
+- Attribute an output change to an input only as the breakdown shows it:
+  the effect of each change alone, and their interaction. Do not attribute
+  anything the breakdown does not show. If no breakdown is given, say that
+  the attribution is not known.
+- Where a confidence interval includes zero, say the effect cannot be told
+  apart from noise.
+- Quote numbers exactly as given. Do not compute new numbers.
+- Do not add mechanisms from outside the data. You may say whether a
+  direction fits the stated meaning of an input.
+- Keep your reasoning brief and answer directly.
+
+--- user ---
+Simulator: NetLogo Web — Cooperation (BEAGLE/EACH)
+
+Base scenario: nl-100cows
+Alternative scenario: nl-coop1-stride
+
+Inputs that differ (base → alternative), with their unit and meaning:
+- Cooperative probability: 0.5 → 1  (change +0.5)
+  Meaning: Probability that newborn cows adopt the cooperative strategy.
+- Stride length [patches/tick]: 0.08 → 0.3  (change +0.22)
+  Meaning: Distance a cow moves per tick while grazing.
+
+Outputs (base → alternative):
+- Ticks: 500 → 500  (change +0, +0.0 %)
+- # greedy cows: 1,168 → 0  (change -1,168, -100.0 %)
+- # cooperative cows: 153 → 3,228  (change +3,075, +2,009.8 %)
+- # cows (total): 1,321 → 3,228  (change +1,907, +144.4 %)
+- Cooperator share (cooperative / total): 0.1158 → 1  (change +0.8842, +763.4 %)
+
+What each change did on its own:
+Breakdown study 20261127-021015_compare_nl-100cows_vs_nl-coop1-stride_breakdown: the base run, each change alone, and all changes together, all from the same base (means over 10 seeds (1, 2, 3, 4, 5, 6, 7, 8, 9, 10), each effect computed per seed, with 95 % confidence intervals). Effect of a change = its run minus the base run. Interaction = all together minus the base minus the sum of the single effects.
+
+# cooperative cows: base 84
+- Cooperative probability → 1, alone: +3,159.2 (95 % CI +3,129.7 to +3,188.7; same sign in 10 of 10 seeds)
+- Stride length [patches/tick] → 0.3, alone: -84 (95 % CI -115.51 to -52.49; same sign in 10 of 10 seeds)
+- Interaction: +64.1 (95 % CI +31.74 to +96.46; same sign in 10 of 10 seeds)
+- All changes together: +3,139.3 (95 % CI +3,102 to +3,176.6; same sign in 10 of 10 seeds)
+
+Cooperator share (cooperative / total): base 0.06343
+- Cooperative probability → 1, alone: +0.9366 (95 % CI +0.9134 to +0.9597; same sign in 10 of 10 seeds)
+- Stride length [patches/tick] → 0.3, alone: -0.06343 (95 % CI -0.08656 to -0.0403; same sign in 10 of 10 seeds)
+- Interaction: +0.06343 (95 % CI +0.0403 to +0.08656; same sign in 10 of 10 seeds)
+- All changes together: +0.9366 (95 % CI +0.9134 to +0.9597; same sign in 10 of 10 seeds)
+
+# cows (total): base 1,312.3
+- Cooperative probability → 1, alone: +1,930.9 (95 % CI +1,902.7 to +1,959.1; same sign in 10 of 10 seeds)
+- Stride length [patches/tick] → 0.3, alone: -43.9 (95 % CI -77.98 to -9.82; same sign in 8 of 10 seeds)
+- Interaction: +24 (95 % CI -12.68 to +60.68; same sign in 6 of 10 seeds)
+- All changes together: +1,911 (95 % CI +1,870.5 to +1,951.5; same sign in 10 of 10 seeds)
+
+# greedy cows: base 1,228.3
+- Cooperative probability → 1, alone: -1,228.3 (95 % CI -1,256.7 to -1,199.9; same sign in 10 of 10 seeds)
+- Stride length [patches/tick] → 0.3, alone: +40.1 (95 % CI +11.3 to +68.9; same sign in 8 of 10 seeds)
+- Interaction: -40.1 (95 % CI -68.9 to -11.3; same sign in 8 of 10 seeds)
+- All changes together: -1,228.3 (95 % CI -1,256.7 to -1,199.9; same sign in 10 of 10 seeds)
+
+How the two results were measured:
+Both results were measured under the same conditions:
+- scenario: https://www.netlogoweb.org/assets/modelslib/Curricular%20Models/BEAGLE%20Evolution/EACH/Cooperation.nlogox
+- run_length: 500
+- time_unit: ticks
+
+Write 4 to 6 sentences: which change drove which output change according to
+the breakdown, whether the changes interact, whether each direction fits the
+stated meaning of the inputs, and which results cannot be told apart from
+noise or are otherwise limited.

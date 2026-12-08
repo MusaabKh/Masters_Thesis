@@ -1,0 +1,11 @@
+# Scenarios of traffic-simulation.de: one page each (<id>.html). Loaded into SCENARIOS by the adapter.
+- id: ring
+  description: Ring road (closed loop, uses `density`)
+- id: onramp
+  description: Freeway with on-ramp (uses `qIn` inflow)
+- id: offramp
+  description: Freeway with off-ramp (uses `qIn`)
+- id: roadworks
+  description: Roadworks / lane closure (uses `qIn`)
+- id: roundabout
+  description: Roundabout (uses `qIn`)

@@ -1,0 +1,210 @@
+{
+  "id": "20261127-003158_sweep1d_E2-off_S1-N",
+  "kind": "sweep1d",
+  "label": "E2-off S1-N",
+  "spec": {
+    "scenario": "https://www.netlogoweb.org/assets/modelslib/Curricular%20Models/BEAGLE%20Evolution/EACH/Cooperation.nlogox",
+    "base": {
+      "cooperative-probability": 0.5,
+      "initial-cows": 20,
+      "metabolism": 6.0,
+      "stride-length": 0.08,
+      "reproduction-cost": 54.0,
+      "reproduction-threshold": 102.0,
+      "grass-energy": 51.0,
+      "max-grass-height": 10,
+      "low-high-threshold": 5.0,
+      "low-growth-chance": 30.0,
+      "high-growth-chance": 77.0
+    },
+    "axes": [
+      [
+        "cooperative-probability",
+        [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ]
+      ]
+    ],
+    "metrics": [
+      "ticks",
+      "n_greedy_cows",
+      "n_cooperative_cows",
+      "n_cows",
+      "cooperator_share",
+      "monitors",
+      "metric_source"
+    ],
+    "run_length": 500.0,
+    "repeats": 1,
+    "seeds": [
+      1
+    ],
+    "choice_labels": {}
+  },
+  "created": "2026-11-27T00:31:58",
+  "status": "done",
+  "rows": [
+    {
+      "label": "base",
+      "parameters": {
+        "cooperative-probability": 0.5,
+        "initial-cows": 20,
+        "metabolism": 6.0,
+        "stride-length": 0.08,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "a78291b5ecd1",
+      "outputs": {
+        "ticks": 502.0,
+        "n_greedy_cows": 970,
+        "n_cooperative_cows": 735,
+        "n_cows": 1705,
+        "cooperator_share": 0.4310850439882698
+      }
+    },
+    {
+      "label": "cooperative-probability=0.0",
+      "parameters": {
+        "cooperative-probability": 0.0,
+        "initial-cows": 20,
+        "metabolism": 6.0,
+        "stride-length": 0.08,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "5d35463d9050",
+      "outputs": {
+        "ticks": 501.0,
+        "n_greedy_cows": 1172,
+        "n_cooperative_cows": 0,
+        "n_cows": 1172,
+        "cooperator_share": 0.0
+      }
+    },
+    {
+      "label": "cooperative-probability=0.25",
+      "parameters": {
+        "cooperative-probability": 0.25,
+        "initial-cows": 20,
+        "metabolism": 6.0,
+        "stride-length": 0.08,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "ec18e44eb5de",
+      "outputs": {
+        "ticks": 500.0,
+        "n_greedy_cows": 1037,
+        "n_cooperative_cows": 289,
+        "n_cows": 1326,
+        "cooperator_share": 0.21794871794871795
+      }
+    },
+    {
+      "label": "cooperative-probability=0.5",
+      "parameters": {
+        "cooperative-probability": 0.5,
+        "initial-cows": 20,
+        "metabolism": 6.0,
+        "stride-length": 0.08,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "75500237d41f",
+      "outputs": {
+        "ticks": 502.0,
+        "n_greedy_cows": 970,
+        "n_cooperative_cows": 735,
+        "n_cows": 1705,
+        "cooperator_share": 0.4310850439882698
+      }
+    },
+    {
+      "label": "cooperative-probability=0.75",
+      "parameters": {
+        "cooperative-probability": 0.75,
+        "initial-cows": 20,
+        "metabolism": 6.0,
+        "stride-length": 0.08,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "d8d0e11ce51f",
+      "outputs": {
+        "ticks": 502.0,
+        "n_greedy_cows": 532,
+        "n_cooperative_cows": 1895,
+        "n_cows": 2427,
+        "cooperator_share": 0.780799340749897
+      }
+    },
+    {
+      "label": "cooperative-probability=1.0",
+      "parameters": {
+        "cooperative-probability": 1.0,
+        "initial-cows": 20,
+        "metabolism": 6.0,
+        "stride-length": 0.08,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "9dd6019f12de",
+      "outputs": {
+        "ticks": 502.0,
+        "n_greedy_cows": 0,
+        "n_cooperative_cows": 3210,
+        "n_cows": 3210,
+        "cooperator_share": 1.0
+      }
+    }
+  ],
+  "failed": 0,
+  "cache": {
+    "hits": null,
+    "misses": null
+  },
+  "restored": {
+    "applicable": false
+  }
+}

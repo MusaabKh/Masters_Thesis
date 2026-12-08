@@ -1,0 +1,112 @@
+# Parameter schema for the NetLogo Web "Cooperation" model.
+#
+# Source of truth: Cooperation.nlogox XML (slider widgets block). Bounds,
+# steps and defaults mirror the slider definitions in that file:
+#   https://www.netlogoweb.org/assets/modelslib/Curricular%20Models/
+#   BEAGLE%20Evolution/EACH/Cooperation.nlogox
+# Labels are the slider `display` text as it appears in the live NetLogo
+# Web GUI (which equals the global variable name for this model).
+
+parameters:
+  - name: cooperative-probability
+    label: Cooperative probability
+    dtype: float
+    unit: ""
+    minimum: 0.0
+    maximum: 1.0
+    default: 0.5
+    tolerance: 0.001
+    description: >
+      Probability that newborn cows adopt the cooperative strategy.
+  - name: initial-cows
+    label: Initial cows
+    dtype: int
+    unit: ""
+    minimum: 0
+    maximum: 100
+    default: 20
+    tolerance: 0.5
+    description: Number of cows seeded at setup.
+  - name: metabolism
+    label: Metabolism
+    dtype: float
+    unit: energy/tick
+    minimum: 0.0
+    maximum: 99.0
+    default: 6.0
+    tolerance: 0.5
+    description: Energy a cow burns per tick simply by existing.
+  - name: stride-length
+    label: Stride length
+    dtype: float
+    unit: patches/tick
+    minimum: 0.0
+    maximum: 0.3
+    default: 0.08
+    tolerance: 0.001
+    description: Distance a cow moves per tick while grazing.
+  - name: reproduction-cost
+    label: Reproduction cost
+    dtype: float
+    unit: energy
+    minimum: 0.0
+    maximum: 99.0
+    default: 54.0
+    tolerance: 0.5
+    description: Energy a parent cow spends to spawn a child.
+  - name: reproduction-threshold
+    label: Reproduction threshold
+    dtype: float
+    unit: energy
+    minimum: 0.0
+    maximum: 200.0
+    default: 102.0
+    tolerance: 0.5
+    description: Energy level above which a cow may reproduce.
+  - name: grass-energy
+    label: Grass energy
+    dtype: float
+    unit: energy
+    minimum: 0.0
+    maximum: 200.0
+    default: 51.0
+    tolerance: 0.5
+    description: Energy a cow gains per unit of grass eaten.
+  - name: max-grass-height
+    label: Max grass height
+    dtype: int
+    unit: ""
+    minimum: 1
+    maximum: 40
+    default: 10
+    tolerance: 0.5
+    description: Upper bound on how tall grass can grow on a patch.
+  - name: low-high-threshold
+    label: Low/high threshold
+    dtype: float
+    unit: ""
+    minimum: 0.0
+    maximum: 99.0
+    default: 5.0
+    tolerance: 0.5
+    description: >
+      Grass-height cutoff that separates "low" from "high" growth zones
+      used by the per-patch growth rule.
+  - name: low-growth-chance
+    label: Low growth chance
+    dtype: float
+    unit: "%"
+    minimum: 0.0
+    maximum: 99.0
+    default: 30.0
+    tolerance: 0.5
+    description: Percent chance a short-grass patch grows this tick.
+  - name: high-growth-chance
+    label: High growth chance
+    dtype: float
+    unit: "%"
+    minimum: 0.0
+    maximum: 99.0
+    default: 77.0
+    tolerance: 0.5
+    description: Percent chance a tall-grass patch grows this tick.

@@ -1,0 +1,5 @@
+﻿label,status,run_id,natural-gas,new-zero-carbon,temp_2100_c,temp_2100_c_abs,temp_2100_c_rel,temp_2100_f,temp_2100_f_abs,temp_2100_f_rel,metric_source
+base,OK,5014a3508318,-30,0,3.1,0.0,0.0,5.5,0.0,0.0,en-roads-headline
+Natural Gas → 200,OK,131e1719c3da,200,0,3.0,-0.10000000000000009,-0.03225806451612906,5.3,-0.20000000000000018,-0.0363636363636364,en-roads-headline
+New Zero-Carbon → 2,OK,fcd9f5f57f5f,-30,2,2.9,-0.20000000000000018,-0.06451612903225812,5.3,-0.20000000000000018,-0.0363636363636364,en-roads-headline
+all changes together,OK,33cc5fa3cafe,200,2,2.8,-0.30000000000000027,-0.09677419354838718,5.1,-0.40000000000000036,-0.0727272727272728,en-roads-headline

@@ -1,0 +1,70 @@
+{
+ "read": "2026-10-19T11:35:50",
+ "enums": {
+  "accessibility": {
+   "Unknown": 0,
+   "NotAccessible": 10,
+   "PartialWithDamage": 40,
+   "PartialWithRepairableDamage": 60,
+   "PartialNoDamage": 80,
+   "Accessible": 100
+  },
+  "unit_type": {
+   "Material": 0,
+   "Volume": 20,
+   "Quantity": 30,
+   "Area": 40,
+   "Length": 50,
+   "OtherUnitQuantity": 60,
+   "Energy": 70,
+   "Weight": 80
+  },
+  "connection_type": {
+   "Unknown": 0,
+   "HardChemicalConnection": 10,
+   "SoftChemicalConnection": 20,
+   "DirectConnection": 60,
+   "AddedConnectionConnection": 80,
+   "DryConnection": 100
+  },
+  "connection_detail": {
+   "Unknown": 0,
+   "BoltAndNut": 805,
+   "Spring": 806,
+   "Corner": 807,
+   "Screw": 808,
+   "None": 1001,
+   "Click": 1002,
+   "Velcro": 1003,
+   "Magnetic": 1004,
+   "Glue": 1014,
+   "Dump": 1015,
+   "Weld": 1016,
+   "Concrete": 1017,
+   "ChemicalAnchor": 1018,
+   "Sealant": 2012,
+   "Foam": 2013,
+   "Peg": 6010,
+   "Nail": 6011
+  },
+  "product_edge": {
+   "Unknown": 0,
+   "Closed": 10,
+   "Overlapping": 40,
+   "Open": 100
+  },
+  "intersection": {
+   "Unknown": 0,
+   "Score10": 10,
+   "Score40": 40,
+   "Score100": 100
+  }
+ },
+ "fields": {
+  "connection_type": "detachabilityConnectionType",
+  "connection_detail": "detachabilityConnectionTypeDetail",
+  "accessibility": "detachabilityAccessibility",
+  "intersection": "detachabilityIntersection",
+  "product_edge": "detachabilityProductEdge"
+ }
+}

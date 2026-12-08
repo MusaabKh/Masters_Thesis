@@ -1,0 +1,326 @@
+parameters:
+- name: swap__carpet
+  label: 'Carpet: product'
+  dtype: enum
+  choices:
+  - baseline
+  - linoleum
+  - parquet_solid_wood
+  - flooring_rubber_natural
+  default: baseline
+  choice_labels:
+    linoleum: Linoleum
+    parquet_solid_wood: Parquet - Solid wood
+    flooring_rubber_natural: Flooring - Rubber (Natural)
+  description: 'Relink Carpet (layers in IFC: 7, 42.5 % of the building''s area products) to a validated alternative (active,
+    EN 15804+A2, same unit type).'
+- name: swap__solid_structural_timber__element
+  label: 'Solid structural timber: product'
+  dtype: enum
+  choices:
+  - baseline
+  - structural_finger_jointed_soli
+  - tilly_solid_wood_panel
+  - structural_finger_jointed_soli_
+  default: baseline
+  choice_labels:
+    structural_finger_jointed_soli: Structural finger jointed solid timber
+    tilly_solid_wood_panel: TILLY solid wood panel
+    structural_finger_jointed_soli_: Structural finger jointed solid timber & GLT® – Girder Longitudinally Tensiletested
+  description: 'Relink Solid structural timber (elements in IFC: 252, 38.1 % of the building''s volume products) to a validated
+    alternative (active, EN 15804+A2, same unit type).'
+- name: swap__window_aluminium
+  label: 'Window - Aluminium: product'
+  dtype: enum
+  choices:
+  - baseline
+  - window_wood_aluminium
+  - window_wood
+  - window_pvc
+  default: baseline
+  choice_labels:
+    window_wood_aluminium: Window - Wood/Aluminium
+    window_wood: Window - Wood
+    window_pvc: Window - PVC
+  description: 'Relink Window - Aluminium (elements in IFC: 145, 29.0 % of the building''s area products) to a validated alternative
+    (active, EN 15804+A2, same unit type).'
+- name: swap__cross_laminated_timber_clt
+  label: 'Cross-laminated timber (CLT): product'
+  dtype: enum
+  choices:
+  - baseline
+  - hasslacher_cross_laminated_tim
+  - glued_laminated_timber_glulam
+  - cross_laminated_timber
+  default: baseline
+  choice_labels:
+    hasslacher_cross_laminated_tim: HASSLACHER CROSS LAMINATED TIMBER
+    glued_laminated_timber_glulam: Glued laminated timber (Glulam)
+    cross_laminated_timber: Cross laminated timber
+  description: 'Relink Cross-laminated timber (CLT) (elements in IFC: 36, 12.9 % of the building''s volume products) to a
+    validated alternative (active, EN 15804+A2, same unit type).'
+- name: swap__bituminous_sheeting
+  label: 'Bituminous sheeting: product'
+  dtype: enum
+  choices:
+  - baseline
+  - waterproofing_systems_with_bit
+  - bituminous_sheeting
+  - tkb_220_weather_durable_self_a
+  default: baseline
+  choice_labels:
+    waterproofing_systems_with_bit: Waterproofing systems with bituminous sheet
+    bituminous_sheeting: Bituminous sheeting
+    tkb_220_weather_durable_self_a: TKB-220 Weather-durable Self-adhering Bituminous Waterproof sheet
+  description: 'Relink Bituminous sheeting (layers in IFC: 1, 9.3 % of the building''s area products) to a validated alternative
+    (active, EN 15804+A2, same unit type).'
+- name: swap__insulation_eps
+  label: 'Insulation - EPS: product'
+  dtype: enum
+  choices:
+  - baseline
+  - pavatex_dry_process_wood_fibre
+  - insulation_mineral_wool_roof
+  - insulation_cellulose_fibre
+  default: baseline
+  choice_labels:
+    pavatex_dry_process_wood_fibre: PAVATEX Dry process wood fibre insulation 110-200 kg/m³ (for Soprema North European countries)
+      - wood fibre insulation board
+    insulation_mineral_wool_roof: Insulation - Mineral wool (Roof)
+    insulation_cellulose_fibre: Insulation - Cellulose fibre
+  description: 'Relink Insulation - EPS (layers in IFC: 8, 9.3 % of the building''s volume products) to a validated alternative
+    (active, EN 15804+A2, same unit type).'
+- name: qty__carpet
+  label: 'Carpet: area factor'
+  dtype: float
+  minimum: 0.8
+  maximum: 1.2
+  default: 1.0
+  tolerance: 0.001
+  unit: ×
+  description: 'Scale the area of Carpet (layers in IFC: 7, 42.5 % of the building''s area products); 1 = as built (7269.5
+    in total).'
+- name: qty__solid_structural_timber__element
+  label: 'Solid structural timber: volume factor'
+  dtype: float
+  minimum: 0.8
+  maximum: 1.2
+  default: 1.0
+  tolerance: 0.001
+  unit: ×
+  description: 'Scale the volume of Solid structural timber (elements in IFC: 252, 38.1 % of the building''s volume products);
+    1 = as built (3205.3 in total).'
+- name: qty__window_aluminium
+  label: 'Window - Aluminium: area factor'
+  dtype: float
+  minimum: 0.8
+  maximum: 1.2
+  default: 1.0
+  tolerance: 0.001
+  unit: ×
+  description: 'Scale the area of Window - Aluminium (elements in IFC: 145, 29.0 % of the building''s area products); 1 =
+    as built (4958.9 in total).'
+- name: qty__cross_laminated_timber_clt
+  label: 'Cross-laminated timber (CLT): volume factor'
+  dtype: float
+  minimum: 0.8
+  maximum: 1.2
+  default: 1.0
+  tolerance: 0.001
+  unit: ×
+  description: 'Scale the volume of Cross-laminated timber (CLT) (elements in IFC: 36, 12.9 % of the building''s volume products);
+    1 = as built (1087.5 in total).'
+- name: qty__bituminous_sheeting
+  label: 'Bituminous sheeting: area factor'
+  dtype: float
+  minimum: 0.8
+  maximum: 1.2
+  default: 1.0
+  tolerance: 0.001
+  unit: ×
+  description: 'Scale the area of Bituminous sheeting (layers in IFC: 1, 9.3 % of the building''s area products); 1 = as built
+    (1598.2 in total).'
+- name: remove__building_integrated_photovoltaic_cell
+  label: 'Leave out: Building-integrated photovoltaic cell'
+  dtype: bool
+  default: false
+  description: 'Exclude Building-integrated photovoltaic cell (elements in IFC: 260, 3.8 % of the building''s area products)
+    from the calculation.'
+- name: remove__vacuum_solar_tube
+  label: 'Leave out: Vacuum solar tube'
+  dtype: bool
+  default: false
+  description: 'Exclude Vacuum solar tube (elements in IFC: 96, 1.9 % of the building''s area products) from the calculation.'
+- name: reuse_in__solid_structural_timber__element
+  label: 'Solid structural timber: reused share (input)'
+  dtype: float
+  minimum: 0
+  maximum: 100
+  default: 0.0
+  tolerance: 0.01
+  unit: '%'
+  description: 'Reused share (input) on Solid structural timber (elements in IFC: 252, 38.1 % of the building''s volume products),
+    in % as in Madaster''s Edit dialog. 0 = as built (field empty).'
+- name: reuse_in__window_aluminium
+  label: 'Window - Aluminium: reused share (input)'
+  dtype: float
+  minimum: 0
+  maximum: 100
+  default: 0.0
+  tolerance: 0.01
+  unit: '%'
+  description: 'Reused share (input) on Window - Aluminium (elements in IFC: 145, 29.0 % of the building''s area products),
+    in % as in Madaster''s Edit dialog. 0 = as built (field empty).'
+- name: reuse_in__cross_laminated_timber_clt
+  label: 'Cross-laminated timber (CLT): reused share (input)'
+  dtype: float
+  minimum: 0
+  maximum: 100
+  default: 0.0
+  tolerance: 0.01
+  unit: '%'
+  description: 'Reused share (input) on Cross-laminated timber (CLT) (elements in IFC: 36, 12.9 % of the building''s volume
+    products), in % as in Madaster''s Edit dialog. 0 = as built (field empty).'
+- name: reuse_in__glued_laminated_timber_glulam
+  label: 'Glued laminated timber (Glulam): reused share (input)'
+  dtype: float
+  minimum: 0
+  maximum: 100
+  default: 0.0
+  tolerance: 0.01
+  unit: '%'
+  description: 'Reused share (input) on Glued laminated timber (Glulam) (elements in IFC: 656, 5.8 % of the building''s volume
+    products), in % as in Madaster''s Edit dialog. 0 = as built (field empty).'
+- name: reuse_eol__solid_structural_timber__element
+  label: 'Solid structural timber: available for reuse (end of life)'
+  dtype: float
+  minimum: 0
+  maximum: 100
+  default: 0.0
+  tolerance: 0.01
+  unit: '%'
+  description: 'Available for reuse (end of life) on Solid structural timber (elements in IFC: 252, 38.1 % of the building''s
+    volume products), in % as in Madaster''s Edit dialog. 0 = as built (field empty).'
+- name: reuse_eol__window_aluminium
+  label: 'Window - Aluminium: available for reuse (end of life)'
+  dtype: float
+  minimum: 0
+  maximum: 100
+  default: 0.0
+  tolerance: 0.01
+  unit: '%'
+  description: 'Available for reuse (end of life) on Window - Aluminium (elements in IFC: 145, 29.0 % of the building''s area
+    products), in % as in Madaster''s Edit dialog. 0 = as built (field empty).'
+- name: reuse_eol__cross_laminated_timber_clt
+  label: 'Cross-laminated timber (CLT): available for reuse (end of life)'
+  dtype: float
+  minimum: 0
+  maximum: 100
+  default: 0.0
+  tolerance: 0.01
+  unit: '%'
+  description: 'Available for reuse (end of life) on Cross-laminated timber (CLT) (elements in IFC: 36, 12.9 % of the building''s
+    volume products), in % as in Madaster''s Edit dialog. 0 = as built (field empty).'
+- name: reuse_eol__glued_laminated_timber_glulam
+  label: 'Glued laminated timber (Glulam): available for reuse (end of life)'
+  dtype: float
+  minimum: 0
+  maximum: 100
+  default: 0.0
+  tolerance: 0.01
+  unit: '%'
+  description: 'Available for reuse (end of life) on Glued laminated timber (Glulam) (elements in IFC: 656, 5.8 % of the building''s
+    volume products), in % as in Madaster''s Edit dialog. 0 = as built (field empty).'
+- name: life__carpet
+  label: 'Carpet: lifespan'
+  dtype: int
+  minimum: 5
+  maximum: 20
+  default: 10
+  tolerance: 0.5
+  unit: a
+  description: 'Element lifespan of Carpet (layers in IFC: 7, 42.5 % of the building''s area products). 10 = as built (the
+    product''s own lifespan; field empty).'
+- name: life__window_aluminium
+  label: 'Window - Aluminium: lifespan'
+  dtype: int
+  minimum: 18
+  maximum: 70
+  default: 35
+  tolerance: 0.5
+  unit: a
+  description: 'Element lifespan of Window - Aluminium (elements in IFC: 145, 29.0 % of the building''s area products). 35
+    = as built (the product''s own lifespan; field empty).'
+- name: life__cross_laminated_timber_clt
+  label: 'Cross-laminated timber (CLT): lifespan'
+  dtype: int
+  minimum: 25
+  maximum: 80
+  default: 50
+  tolerance: 0.5
+  unit: a
+  description: 'Element lifespan of Cross-laminated timber (CLT) (elements in IFC: 36, 12.9 % of the building''s volume products).
+    50 = as built (the product''s own lifespan; field empty).'
+- name: life__bituminous_sheeting
+  label: 'Bituminous sheeting: lifespan'
+  dtype: int
+  minimum: 10
+  maximum: 40
+  default: 20
+  tolerance: 0.5
+  unit: a
+  description: 'Element lifespan of Bituminous sheeting (layers in IFC: 1, 9.3 % of the building''s area products). 20 = as
+    built (the product''s own lifespan; field empty).'
+- name: life__insulation_eps
+  label: 'Insulation - EPS: lifespan'
+  dtype: int
+  minimum: 20
+  maximum: 80
+  default: 40
+  tolerance: 0.5
+  unit: a
+  description: 'Element lifespan of Insulation - EPS (layers in IFC: 8, 9.3 % of the building''s volume products). 40 = as
+    built (the product''s own lifespan; field empty).'
+- name: life__gravel
+  label: 'Gravel: lifespan'
+  dtype: int
+  minimum: 8
+  maximum: 30
+  default: 15
+  tolerance: 0.5
+  unit: a
+  description: 'Element lifespan of Gravel (layers in IFC: 7, 8.2 % of the building''s volume products). 15 = as built (the
+    product''s own lifespan; field empty).'
+- name: detach__solid_structural_timber__element
+  label: 'Solid structural timber: detachability'
+  dtype: enum
+  choices:
+  - baseline
+  - dry_accessible_open
+  - bolted_partly_accessible
+  - glued_closed
+  default: baseline
+  description: 'Detachability ratings of Solid structural timber (elements in IFC: 252, 38.1 % of the building''s volume products)
+    set to one pattern for all.'
+- name: detach__window_aluminium
+  label: 'Window - Aluminium: detachability'
+  dtype: enum
+  choices:
+  - baseline
+  - dry_accessible_open
+  - bolted_partly_accessible
+  - glued_closed
+  default: baseline
+  description: 'Detachability ratings of Window - Aluminium (elements in IFC: 145, 29.0 % of the building''s area products)
+    set to one pattern for all.'
+- name: detach__cross_laminated_timber_clt
+  label: 'Cross-laminated timber (CLT): detachability'
+  dtype: enum
+  choices:
+  - baseline
+  - dry_accessible_open
+  - bolted_partly_accessible
+  - glued_closed
+  default: baseline
+  description: 'Detachability ratings of Cross-laminated timber (CLT) (elements in IFC: 36, 12.9 % of the building''s volume
+    products) set to one pattern for all.'

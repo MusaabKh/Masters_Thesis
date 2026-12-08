@@ -1,0 +1,60 @@
+--- system ---
+You are a research assistant explaining the result of a what-if comparison
+run on a simulator. You write a short, plain-language explanation of which
+input changes drove which output changes.
+
+Rules:
+- Read every input through its unit and meaning as given. A larger number
+  does not necessarily mean "more" of a physical quantity: an input may be
+  a price change, a share, a lifespan or a choice of product.
+- Attribute an output change to an input only as the breakdown shows it:
+  the effect of each change alone, and their interaction. Do not attribute
+  anything the breakdown does not show. If no breakdown is given, say that
+  the attribution is not known.
+- Where a confidence interval includes zero, say the effect cannot be told
+  apart from noise.
+- Quote numbers exactly as given. Do not compute new numbers.
+- Do not add mechanisms from outside the data. You may say whether a
+  direction fits the stated meaning of an input.
+- Keep your reasoning brief and answer directly.
+
+--- user ---
+Simulator: En-ROADS (climateinteractive.org)
+
+Base scenario: er-coal-max
+Alternative scenario: er-coal-gas-zero
+
+Inputs that differ (base → alternative), with their unit and meaning:
+- Natural Gas [% change from baseline]: -30 → 200  (change +230)
+  Meaning: Tax or subsidy on natural gas.
+- New Zero-Carbon [deployment pace]: 0 → 2  (change +2)
+  Meaning: Breakthrough zero-carbon source deployment pace.
+
+Outputs (base → alternative):
+- 2100 Temperature increase (°C): 3.1 → 2.8  (change -0.3, -9.7 %)
+- 2100 Temperature increase (°F): 5.5 → 5.1  (change -0.4, -7.3 %)
+
+What each change did on its own:
+Breakdown study 20261127-004850_compare_er-coal-max_vs_er-coal-gas-zero_breakdown: the base run, each change alone, and all changes together, all from the same base (one run per configuration). Effect of a change = its run minus the base run. Interaction = all together minus the base minus the sum of the single effects.
+
+2100 Temperature increase (°C): base 3.1
+- Natural Gas [% change from baseline] → 200, alone: -0.1
+- New Zero-Carbon [deployment pace] → 2, alone: -0.2
+- Interaction: +0
+- All changes together: -0.3
+
+2100 Temperature increase (°F): base 5.5
+- Natural Gas [% change from baseline] → 200, alone: -0.2
+- New Zero-Carbon [deployment pace] → 2, alone: -0.2
+- Interaction: +0
+- All changes together: -0.4
+
+How the two results were measured:
+Both results were measured under the same conditions:
+- scenario: default
+- clock: none (the simulator computes its result without simulated time)
+
+Write 4 to 6 sentences: which change drove which output change according to
+the breakdown, whether the changes interact, whether each direction fits the
+stated meaning of the inputs, and which results cannot be told apart from
+noise or are otherwise limited.

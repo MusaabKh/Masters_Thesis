@@ -1,0 +1,45 @@
+{
+  "name": "S1_holz_variante",
+  "created": "2026-12-08T16:24:04",
+  "object": {
+    "id": "af10c1c8-d173-4c3b-b84b-574a643ad4ea",
+    "name": "Holz Gemischt-Bauweise | Variante",
+    "lineage": {
+      "parentBuildingId": "aad14b19-02e6-40c3-8985-987fb0d22c38",
+      "versionCreatedDate": null
+    }
+  },
+  "protected": [
+    "aad14b19-02e6-40c3-8985-987fb0d22c38"
+  ],
+  "files": {
+    "IFC": "8199f1fe-46b9-4c48-8b30-cd89aaff0b71",
+    "TGA": "386ca006-ca01-4af2-83de-a9a4abd4cb3c"
+  },
+  "building_settings": {
+    "materialClassificationType": "BBSR",
+    "buildingUsageName": "Education (Education)",
+    "grossFloorArea": 7767.0,
+    "calculationArea": 7767.0,
+    "expectedLifespanBuilding": 80,
+    "detachabilitySystem": null
+  },
+  "fingerprint_sha256": "f57223699e7bb7121a1b810d096c2123fe992349e2c54e4b208c772d2df115c1",
+  "n_elements": 2862,
+  "n_layers": 729,
+  "reference_kpis": {
+    "mass_t": 5798.889369585137,
+    "mci_pct": 34.721688975414644,
+    "detachability_pct": 66.02668479052205,
+    "input_secondary_kg_m2": 51.55704794631629,
+    "gwp_A1A3_t": -1646.9491862616474,
+    "gwp_A4A5_t": 80.2694055436237,
+    "gwp_B1B5_t": 7375.957668420376,
+    "gwp_C1C4_t": 4296.221816633388,
+    "gwp_D_t": -4825.454187459267,
+    "gwp_AD_t": 5288.924377268786,
+    "gwp_AC_module_sum_t": 10105.49970433574,
+    "npv_eur": -497000.0
+  },
+  "metric_source": "madaster-api:af10c1c8-d173-4c3b-b84b-574a643ad4ea:EN 15978 A2"
+}

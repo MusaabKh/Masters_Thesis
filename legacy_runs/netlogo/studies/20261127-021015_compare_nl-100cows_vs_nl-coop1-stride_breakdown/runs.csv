@@ -1,0 +1,41 @@
+﻿label,status,seed,run_id,cooperative-probability,stride-length,ticks,monitors,metric_source,n_greedy_cows,n_cooperative_cows,n_cows,cooperator_share,rep
+base,OK,1,9fffe2d7eeab,0.5,0.08,500.0,"{'# greedy cows': 1168, '# cooperative cows': 153}",netlogo-monitor-dom,1168,153,1321,0.11582134746404239,0
+base,OK,2,455118cc2bae,0.5,0.08,500.0,"{'# greedy cows': 1194, '# cooperative cows': 157}",netlogo-monitor-dom,1194,157,1351,0.11621021465581051,1
+base,OK,3,b17a1bca4367,0.5,0.08,500.0,"{'# greedy cows': 1260, '# cooperative cows': 56}",netlogo-monitor-dom,1260,56,1316,0.0425531914893617,2
+base,OK,4,8ec5bbb8bc5c,0.5,0.08,500.0,"{'# greedy cows': 1241, '# cooperative cows': 59}",netlogo-monitor-dom,1241,59,1300,0.045384615384615384,3
+base,OK,5,9d0490d3c095,0.5,0.08,500.0,"{'# greedy cows': 1267, '# cooperative cows': 54}",netlogo-monitor-dom,1267,54,1321,0.0408781226343679,4
+base,OK,6,03dbf71f1a02,0.5,0.08,500.0,"{'# greedy cows': 1178, '# cooperative cows': 31}",netlogo-monitor-dom,1178,31,1209,0.02564102564102564,5
+base,OK,7,cca2fddcd09d,0.5,0.08,500.0,"{'# greedy cows': 1228, '# cooperative cows': 112}",netlogo-monitor-dom,1228,112,1340,0.08358208955223881,6
+base,OK,8,dd77d446c48d,0.5,0.08,500.0,"{'# greedy cows': 1213, '# cooperative cows': 83}",netlogo-monitor-dom,1213,83,1296,0.06404320987654322,7
+base,OK,9,d7d6a9e5fc3c,0.5,0.08,500.0,"{'# greedy cows': 1289, '# cooperative cows': 89}",netlogo-monitor-dom,1289,89,1378,0.06458635703918723,8
+base,OK,10,a360fc46b914,0.5,0.08,500.0,"{'# greedy cows': 1245, '# cooperative cows': 46}",netlogo-monitor-dom,1245,46,1291,0.03563129357087529,9
+Cooperative probability → 1,OK,1,331a493e86ad,1.0,0.08,500.0,"{'# greedy cows': 0, '# cooperative cows': 3226}",netlogo-monitor-dom,0,3226,3226,1.0,0
+Cooperative probability → 1,OK,2,f3f60d5171ce,1.0,0.08,500.0,"{'# greedy cows': 0, '# cooperative cows': 3256}",netlogo-monitor-dom,0,3256,3256,1.0,1
+Cooperative probability → 1,OK,3,555e55958a27,1.0,0.08,500.0,"{'# greedy cows': 0, '# cooperative cows': 3244}",netlogo-monitor-dom,0,3244,3244,1.0,2
+Cooperative probability → 1,OK,4,9544ab1d92aa,1.0,0.08,500.0,"{'# greedy cows': 0, '# cooperative cows': 3241}",netlogo-monitor-dom,0,3241,3241,1.0,3
+Cooperative probability → 1,OK,5,01bd46090f6d,1.0,0.08,500.0,"{'# greedy cows': 0, '# cooperative cows': 3250}",netlogo-monitor-dom,0,3250,3250,1.0,4
+Cooperative probability → 1,OK,6,dcebc179d650,1.0,0.08,500.0,"{'# greedy cows': 0, '# cooperative cows': 3217}",netlogo-monitor-dom,0,3217,3217,1.0,5
+Cooperative probability → 1,OK,7,8e9bb2795914,1.0,0.08,500.0,"{'# greedy cows': 0, '# cooperative cows': 3277}",netlogo-monitor-dom,0,3277,3277,1.0,6
+Cooperative probability → 1,OK,8,7e48fcbc81a4,1.0,0.08,500.0,"{'# greedy cows': 0, '# cooperative cows': 3267}",netlogo-monitor-dom,0,3267,3267,1.0,7
+Cooperative probability → 1,OK,9,f53dd264cfcc,1.0,0.08,500.0,"{'# greedy cows': 0, '# cooperative cows': 3239}",netlogo-monitor-dom,0,3239,3239,1.0,8
+Cooperative probability → 1,OK,10,b9578fd41cbb,1.0,0.08,500.0,"{'# greedy cows': 0, '# cooperative cows': 3215}",netlogo-monitor-dom,0,3215,3215,1.0,9
+Stride length → 0.3,OK,1,e5fa0ffaa128,0.5,0.3,500.0,"{'# greedy cows': 1273, '# cooperative cows': 0}",netlogo-monitor-dom,1273,0,1273,0.0,0
+Stride length → 0.3,OK,2,2bd94fbc2b62,0.5,0.3,500.0,"{'# greedy cows': 1251, '# cooperative cows': 0}",netlogo-monitor-dom,1251,0,1251,0.0,1
+Stride length → 0.3,OK,3,0bc97c08132b,0.5,0.3,500.0,"{'# greedy cows': 1239, '# cooperative cows': 0}",netlogo-monitor-dom,1239,0,1239,0.0,2
+Stride length → 0.3,OK,4,f7a121e1199c,0.5,0.3,500.0,"{'# greedy cows': 1282, '# cooperative cows': 0}",netlogo-monitor-dom,1282,0,1282,0.0,3
+Stride length → 0.3,OK,5,7687c2f8c2b6,0.5,0.3,500.0,"{'# greedy cows': 1342, '# cooperative cows': 0}",netlogo-monitor-dom,1342,0,1342,0.0,4
+Stride length → 0.3,OK,6,5a2eb14c3578,0.5,0.3,500.0,"{'# greedy cows': 1216, '# cooperative cows': 0}",netlogo-monitor-dom,1216,0,1216,0.0,5
+Stride length → 0.3,OK,7,6c1b474def9f,0.5,0.3,500.0,"{'# greedy cows': 1256, '# cooperative cows': 0}",netlogo-monitor-dom,1256,0,1256,0.0,6
+Stride length → 0.3,OK,8,d61c20011681,0.5,0.3,500.0,"{'# greedy cows': 1278, '# cooperative cows': 0}",netlogo-monitor-dom,1278,0,1278,0.0,7
+Stride length → 0.3,OK,9,299beedbfdce,0.5,0.3,500.0,"{'# greedy cows': 1263, '# cooperative cows': 0}",netlogo-monitor-dom,1263,0,1263,0.0,8
+Stride length → 0.3,OK,10,bdf9c7f9141c,0.5,0.3,500.0,"{'# greedy cows': 1284, '# cooperative cows': 0}",netlogo-monitor-dom,1284,0,1284,0.0,9
+all changes together,OK,1,88ff8221de42,1.0,0.3,500.0,"{'# greedy cows': 0, '# cooperative cows': 3228}",netlogo-monitor-dom,0,3228,3228,1.0,0
+all changes together,OK,2,035b8fdcdbde,1.0,0.3,500.0,"{'# greedy cows': 0, '# cooperative cows': 3221}",netlogo-monitor-dom,0,3221,3221,1.0,1
+all changes together,OK,3,9aec8e1a9875,1.0,0.3,500.0,"{'# greedy cows': 0, '# cooperative cows': 3250}",netlogo-monitor-dom,0,3250,3250,1.0,2
+all changes together,OK,4,049bffe808e7,1.0,0.3,500.0,"{'# greedy cows': 0, '# cooperative cows': 3204}",netlogo-monitor-dom,0,3204,3204,1.0,3
+all changes together,OK,5,694ddf658bef,1.0,0.3,500.0,"{'# greedy cows': 0, '# cooperative cows': 3232}",netlogo-monitor-dom,0,3232,3232,1.0,4
+all changes together,OK,6,c0a5098d736e,1.0,0.3,500.0,"{'# greedy cows': 0, '# cooperative cows': 3264}",netlogo-monitor-dom,0,3264,3264,1.0,5
+all changes together,OK,7,563dca94d04a,1.0,0.3,500.0,"{'# greedy cows': 0, '# cooperative cows': 3218}",netlogo-monitor-dom,0,3218,3218,1.0,6
+all changes together,OK,8,b34af4f01592,1.0,0.3,500.0,"{'# greedy cows': 0, '# cooperative cows': 3210}",netlogo-monitor-dom,0,3210,3210,1.0,7
+all changes together,OK,9,c1acb5b146dc,1.0,0.3,500.0,"{'# greedy cows': 0, '# cooperative cows': 3222}",netlogo-monitor-dom,0,3222,3222,1.0,8
+all changes together,OK,10,83940554e256,1.0,0.3,500.0,"{'# greedy cows': 0, '# cooperative cows': 3184}",netlogo-monitor-dom,0,3184,3184,1.0,9

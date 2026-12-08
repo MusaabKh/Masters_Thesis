@@ -1,0 +1,110 @@
+{
+  "run_id": "bb5d440caa32",
+  "adapter_name": "traffic-simulation.de",
+  "adapter_version": "0.2.0",
+  "scenario": "ring",
+  "seed": 3,
+  "requested_parameters": {
+    "IDM_v0": 20.0,
+    "IDM_T": 1.4,
+    "IDM_s0": 2.0,
+    "IDM_a": 0.3,
+    "IDM_b": 3.0,
+    "density": 30.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2,
+    "obstacle_on": false,
+    "obstacle_u_m": 400.0,
+    "speed_limit_on": false,
+    "speed_limit_u_m": 200.0,
+    "speed_limit_kmh": 60.0,
+    "perturb_on": false,
+    "perturb_at_s": 50.0,
+    "perturb_u_m": 300.0,
+    "perturb_lane": 0,
+    "perturb_factor": 0.5
+  },
+  "observed_parameters": {
+    "IDM_v0": 20.0,
+    "IDM_T": 1.4,
+    "IDM_s0": 2,
+    "IDM_a": 0.3,
+    "IDM_b": 3,
+    "density": 30.0,
+    "fracTruck": 0.1,
+    "MOBIL_p": 0.1,
+    "MOBIL_bThr": 0.2,
+    "MOBIL_bBiasRight_car": 0.05,
+    "MOBIL_bBiasRight_truck": 0.2
+  },
+  "outputs": {
+    "n_vehicles": 71,
+    "n_lanes": 3,
+    "road_length_m": 791.6813487046279,
+    "sim_time_s": 100.00000000000088,
+    "flow_veh_per_h": 1800.0,
+    "mean_density_veh_per_km": 96.52438399255871,
+    "mean_speed_kmh": 18.62020850180534,
+    "metric_source": "detectors: 3 interval(s) of 20 s in the window 40-100 s",
+    "n_detectors": 4,
+    "detectors": [
+      {
+        "index": 0,
+        "u_m": 98.96016858807849,
+        "intervals": 3,
+        "flow_veh_per_h": 1560.0,
+        "speed_kmh": 17.92154277899314,
+        "density_veh_per_km": 87.0460774073851
+      },
+      {
+        "index": 1,
+        "u_m": 296.88050576423547,
+        "intervals": 3,
+        "flow_veh_per_h": 1860.0000000000002,
+        "speed_kmh": 19.470693586270222,
+        "density_veh_per_km": 95.52818402481466
+      },
+      {
+        "index": 2,
+        "u_m": 494.80084294039244,
+        "intervals": 3,
+        "flow_veh_per_h": 2040.0,
+        "speed_kmh": 19.40128272316017,
+        "density_veh_per_km": 105.14768683643591
+      },
+      {
+        "index": 3,
+        "u_m": 692.7211801165495,
+        "intervals": 3,
+        "flow_veh_per_h": 1740.0000000000002,
+        "speed_kmh": 17.687314918797835,
+        "density_veh_per_km": 98.37558770159919
+      }
+    ],
+    "spatial_flow_veh_per_h_per_lane": 557.9963517122396,
+    "spatial_density_veh_per_km_per_lane": 29.89418243260468,
+    "spatial_speed_kmh": 18.665717082921454
+  },
+  "started_at": "2026-11-26T22:14:25+00:00",
+  "finished_at": "2026-11-26T22:14:42+00:00",
+  "duration_s": 16.52378749998752,
+  "status": "OK",
+  "notes": [],
+  "run_length": 60.0,
+  "warmup": 40.0,
+  "run_info": {
+    "url": "https://traffic-simulation.de/ring.html",
+    "browser": "156.0.8078.4",
+    "headless": true,
+    "timewarp": 6,
+    "dt_s": 0.2,
+    "placed_objects": [],
+    "perturbation": null
+  },
+  "framework_version": "0.2.0",
+  "cache_hit": false,
+  "source_run_id": null
+}

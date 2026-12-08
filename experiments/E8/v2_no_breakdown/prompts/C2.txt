@@ -1,0 +1,73 @@
+--- system ---
+You are a research assistant explaining the result of a what-if comparison
+run on a simulator. You write a short, plain-language explanation of which
+input changes drove which output changes.
+
+Rules:
+- Read every input through its unit and meaning as given. A larger number
+  does not necessarily mean "more" of a physical quantity: an input may be
+  a price change, a share, a lifespan or a choice of product.
+- Quote numbers exactly as given. Do not compute new numbers beyond the
+  changes already listed.
+- Do not claim mechanisms the data cannot support. If an effect cannot be
+  attributed to one input because several changed at once, say so.
+- Call a result surprising only if it contradicts the stated meaning of
+  the inputs.
+- Keep your reasoning brief and answer directly.
+
+--- user ---
+Simulator: traffic-simulation.de (onramp)
+
+Base scenario: onramp-no-ramp
+Alternative scenario: onramp-full-sign-T3
+
+Inputs that differ (base → alternative), with their unit and meaning:
+- Safe time gap [s]: 1.4 → 3  (change +1.6)
+  Meaning: Headway in seconds a driver keeps to the vehicle ahead.
+- On-ramp inflow [veh/h]: 0 → 2,000  (change +2,000)
+  Meaning: Inflow from the on-ramp (onramp scenario).
+- Speed-limit sign: no → yes
+  Meaning: Places one speed-limit sign from the page's depot; the limit holds downstream of it.
+
+Outputs (base → alternative):
+- Vehicles on road: 35 → 59  (change +24, +68.6 %)
+- Flow Q (veh/h, cross-section mean): 3,480 → 2,140  (change -1,340, -38.5 %)
+- Density ρ (veh/km, cross-section mean): 46.08 → 54.65  (change +8.58, +18.6 %)
+- Mean speed v̄ (km/h, cross-section mean): 75.8 → 45.88  (change -29.92, -39.5 %)
+- Spatial flow (veh/h · lane): 1,279.4 → 596.94  (change -682.44, -53.3 %)
+- Spatial density (veh/km · lane): 16.87 → 28.44  (change +11.57, +68.6 %)
+- Spatial mean speed (km/h): 75.83 → 20.99  (change -54.84, -72.3 %)
+
+How the two results were measured:
+Both results were measured under the same conditions:
+- run_length: 60
+- time_unit: sim_s
+
+All input settings of the base scenario, for context:
+- Desired speed [km/h]: 108
+- Safe time gap [s]: 1.4
+- Minimum spacing [m]: 2
+- Max acceleration [m/s²]: 0.3
+- Comfort deceleration [m/s²]: 3
+- Main inflow [veh/h]: 4,500
+- On-ramp inflow [veh/h]: 0
+- Truck share [fraction]: 0.1
+- Lane-change politeness: 0.1
+- Lane-change threshold [m/s²]: 0.2
+- Right-lane bias (cars) [m/s²]: 0.05
+- Right-lane bias (trucks) [m/s²]: 0.2
+- Obstacle on the road: no
+- Obstacle position [m]: 400
+- Speed-limit sign: no
+- Speed-limit position [m]: 200
+- Speed limit [km/h]: 60
+- Perturb a vehicle: no
+- Perturbation time [s]: 50
+- Perturbation position [m]: 300
+- Perturbation lane: 0
+- Perturbation speed factor: 0.5
+
+Write 4 to 6 sentences: which input changes plausibly drove which output
+changes, whether each direction fits the stated meaning of the inputs, and
+anything that limits the comparison (several inputs changed at once,
+different measurement conditions, effects too small to read).

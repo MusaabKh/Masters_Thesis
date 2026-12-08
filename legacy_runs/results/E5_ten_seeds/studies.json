@@ -1,0 +1,9 @@
+[
+ {"case": "netlogo", "study": "N1", "kind": "sweep", "title": "cooperative share sweep 0-1 (20 cows; Table A.7)", "id": "20261127-015826_sweep1d_E5_N1_share_sweep", "metrics": ["n_cows", "n_cooperative_cows"]},
+ {"case": "netlogo", "study": "N2", "kind": "breakdown", "title": "stride example: share -> 1, stride -> 0.3 (100 cows; Section 1.3.4)", "id": "20261127-021015_compare_nl-100cows_vs_nl-coop1-stride_breakdown", "metrics": ["n_cows", "n_cooperative_cows"]},
+ {"case": "netlogo", "study": "N3", "kind": "sweep", "title": "share x starting cows grid (Table 1.7)", "id": "20261127-021821_sweep2d_E5_N3_share_x_cows", "metrics": ["n_cows", "n_cooperative_cows"]},
+ {"case": "netlogo", "study": "N4", "kind": "sweep", "title": "stride x share grid (100 cows; new)", "id": "20261127-023853_sweep2d_E5_N4_stride_x_share", "metrics": ["n_cows", "n_cooperative_cows"]},
+ {"case": "traffic_sim", "study": "T1", "kind": "breakdown", "title": "on-ramp breakdown: time gap, ramp inflow, sign (Tables 1.7, 1.9)", "id": "20261127-022552_compare_onramp-no-ramp_vs_onramp-full-sign-T3_breakdown", "metrics": ["flow_veh_per_h", "mean_speed_kmh"]},
+ {"case": "traffic_sim", "study": "T2", "kind": "sweep", "title": "ring road desired speed 20/90/160 km/h (Table 1.7)", "id": "20261127-015913_sweep1d_E5_T2_speed_sweep", "metrics": ["flow_veh_per_h", "mean_speed_kmh"]},
+ {"case": "traffic_sim", "study": "T3", "kind": "sweep", "title": "ring road desired speed x obstacle (A.5)", "id": "20261127-021107_sweep2d_E5_T3_speed_x_obstacle", "metrics": ["flow_veh_per_h", "mean_speed_kmh"]}
+]

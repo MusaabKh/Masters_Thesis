@@ -1,0 +1,107 @@
+{
+  "id": "20261208-152250_compare_nl-100cows_vs_nl-coop1-stride",
+  "kind": "compare",
+  "label": "nl-100cows_vs_nl-coop1-stride",
+  "spec": {
+    "scenario": "https://www.netlogoweb.org/assets/modelslib/Curricular%20Models/BEAGLE%20Evolution/EACH/Cooperation.nlogox",
+    "base": {
+      "cooperative-probability": 0.5,
+      "initial-cows": 100,
+      "metabolism": 6.0,
+      "stride-length": 0.08,
+      "reproduction-cost": 54.0,
+      "reproduction-threshold": 102.0,
+      "grass-energy": 51.0,
+      "max-grass-height": 10,
+      "low-high-threshold": 5.0,
+      "low-growth-chance": 30.0,
+      "high-growth-chance": 77.0
+    },
+    "variants": [
+      [
+        "nl-coop1-stride",
+        {
+          "cooperative-probability": 1.0,
+          "stride-length": 0.3
+        }
+      ]
+    ],
+    "metrics": [
+      "ticks",
+      "n_greedy_cows",
+      "n_cooperative_cows",
+      "n_cows",
+      "cooperator_share",
+      "monitors",
+      "metric_source"
+    ],
+    "run_length": 500.0,
+    "warmup": 0.0,
+    "repeats": 1,
+    "seeds": [
+      1
+    ]
+  },
+  "created": "2026-12-08T15:22:50",
+  "status": "done",
+  "rows": [
+    {
+      "label": "base",
+      "parameters": {
+        "cooperative-probability": 0.5,
+        "initial-cows": 100,
+        "metabolism": 6.0,
+        "stride-length": 0.08,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "4a3a596fd1ae",
+      "outputs": {
+        "ticks": 500.0,
+        "n_greedy_cows": 1168,
+        "n_cooperative_cows": 153,
+        "n_cows": 1321,
+        "cooperator_share": 0.11582134746404239
+      }
+    },
+    {
+      "label": "nl-coop1-stride",
+      "parameters": {
+        "cooperative-probability": 1.0,
+        "initial-cows": 100,
+        "metabolism": 6.0,
+        "stride-length": 0.3,
+        "reproduction-cost": 54.0,
+        "reproduction-threshold": 102.0,
+        "grass-energy": 51.0,
+        "max-grass-height": 10,
+        "low-high-threshold": 5.0,
+        "low-growth-chance": 30.0,
+        "high-growth-chance": 77.0
+      },
+      "status": "OK",
+      "run_id": "ef5fdccbbad0",
+      "outputs": {
+        "ticks": 500.0,
+        "n_greedy_cows": 0,
+        "n_cooperative_cows": 3228,
+        "n_cows": 3228,
+        "cooperator_share": 1.0
+      }
+    }
+  ],
+  "failed": 0,
+  "cache": {
+    "hits": null,
+    "misses": null
+  },
+  "restored": {
+    "applicable": false
+  }
+}

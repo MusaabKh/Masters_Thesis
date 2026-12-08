@@ -1,0 +1,84 @@
+--- system ---
+You are a research assistant explaining the result of a what-if comparison
+run on a simulator. You write a short, plain-language explanation of which
+input changes drove which output changes.
+
+Rules:
+- Read every input through its unit and meaning as given. A larger number
+  does not necessarily mean "more" of a physical quantity: an input may be
+  a price change, a share, a lifespan or a choice of product.
+- Quote numbers exactly as given. Do not compute new numbers beyond the
+  changes already listed.
+- Do not claim mechanisms the data cannot support. If an effect cannot be
+  attributed to one input because several changed at once, say so.
+- Call a result surprising only if it contradicts the stated meaning of
+  the inputs.
+- Keep your reasoning brief and answer directly.
+
+--- user ---
+Simulator: Madaster (platform.madaster.com)
+
+Base scenario: mad-window-pvc
+Alternative scenario: mad-pvc-cellulose-clt80
+
+Inputs that differ (base → alternative), with their unit and meaning:
+- Cross-laminated timber (CLT): lifespan [a]: 50 → 80  (change +30)
+  Meaning: Element lifespan of Cross-laminated timber (CLT) (elements in IFC: 36, 13.1 % of the building's volume products). 50 = as built (the product's own lifespan; field empty).
+- Insulation - EPS: product: Baseline → Insulation - Cellulose fibre
+  Meaning: Relink Insulation - EPS (layers in IFC: 8, 9.4 % of the building's volume products) to a validated alternative (active, EN 15804+A2, same unit type).
+
+Outputs (base → alternative):
+- Mass (t): 13,124.3 → 13,151.7  (change +27.32, +0.2 %)
+- Circularity, MCI (%): 50.91 → 50.94  (change +0.03492, +0.1 %)
+- Detachability (%): 56.63 → 56.63  (change +0, +0.0 %)
+- GWP-total A1-A3 (t CO2e): 1,451.5 → 1,358  (change -93.44, -6.4 %)
+- GWP-total A4-A5 (t CO2e): 59.58 → 59.12  (change -0.4613, -0.8 %)
+- GWP-total B1-B5 (t CO2e): 5,234 → 5,014.6  (change -219.4, -4.2 %)
+- GWP-total C1-C4 (t CO2e): 1,654.1 → 1,680.5  (change +26.44, +1.6 %)
+- GWP-total A-C, platform (t CO2e): 8,414.1 → 8,126.8  (change -287.33, -3.4 %)
+- GWP-total D (t CO2e): -2,342.7 → -1,902.2  (change +440.49, +18.8 %)
+- GWP-total A-D (t CO2e): 6,071.4 → 6,224.6  (change +153.16, +2.5 %)
+- GWP-total A-C, sum of modules (t CO2e): 8,399.1 → 8,112.2  (change -286.87, -3.4 %)
+- NPV end of life (€, screen value, rounded): -202,000 → -180,000  (change +22,000, +10.9 %)
+
+How the two results were measured:
+Both results were measured under the same conditions:
+- scenario: S0_sandbox
+- clock: none (the simulator computes its result without simulated time)
+
+All input settings of the base scenario, for context:
+- Reinforced Concrete (C25/30, 2% Reinforcement): product: Baseline
+- Carpet: product: Baseline
+- Window - Aluminium: product: Window - PVC
+- Cross-laminated timber (CLT): product: Baseline
+- Insulation - EPS: product: Baseline
+- Gravel: product: Baseline
+- Reinforced Concrete (C25/30, 2% Reinforcement): volume factor [×]: 1
+- Carpet: area factor [×]: 1
+- Window - Aluminium: area factor [×]: 1
+- Cross-laminated timber (CLT): volume factor [×]: 1
+- Insulation - EPS: volume factor [×]: 1
+- Leave out: Building-integrated photovoltaic cell: no
+- Leave out: Vacuum solar tube: no
+- Reinforced Concrete (C25/30, 2% Reinforcement): reused share (input) [%]: 0
+- Window - Aluminium: reused share (input) [%]: 0
+- Cross-laminated timber (CLT): reused share (input) [%]: 0
+- Glued laminated timber (Glulam): reused share (input) [%]: 0
+- Reinforced Concrete (C25/30, 2% Reinforcement): available for reuse (end of life) [%]: 0
+- Window - Aluminium: available for reuse (end of life) [%]: 0
+- Cross-laminated timber (CLT): available for reuse (end of life) [%]: 0
+- Glued laminated timber (Glulam): available for reuse (end of life) [%]: 0
+- Carpet: lifespan [a]: 10
+- Window - Aluminium: lifespan [a]: 35
+- Cross-laminated timber (CLT): lifespan [a]: 50
+- Insulation - EPS: lifespan [a]: 40
+- Building-integrated photovoltaic cell: lifespan [a]: 20
+- Glued laminated timber (Glulam): lifespan [a]: 30
+- Reinforced Concrete (C25/30, 2% Reinforcement): detachability: Baseline
+- Window - Aluminium: detachability: Baseline
+- Cross-laminated timber (CLT): detachability: Baseline
+
+Write 4 to 6 sentences: which input changes plausibly drove which output
+changes, whether each direction fits the stated meaning of the inputs, and
+anything that limits the comparison (several inputs changed at once,
+different measurement conditions, effects too small to read).

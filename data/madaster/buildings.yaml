@@ -1,0 +1,14 @@
+baselines:
+  S0_sandbox:
+    sandbox: 98466ba9-b976-46ed-a0d2-f3d07347d639
+    protected:
+    - bc1744f4-ce1f-466c-ba60-eecba16664d9
+    description: Neubau (ECO CAMPUS RUHR) copy, validated as S0_full; GWP deviation
+      D-1 kept
+  S1_holz_variante:
+    sandbox: af10c1c8-d173-4c3b-b84b-574a643ad4ea
+    protected:
+    - aad14b19-02e6-40c3-8985-987fb0d22c38
+    description: Holz Gemischt-Bauweise | Variante (Madaster Germany); sandbox for
+      runs
+default: S0_sandbox

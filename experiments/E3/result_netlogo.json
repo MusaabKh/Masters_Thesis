@@ -1,0 +1,162 @@
+[
+ {
+  "run_id": "926fc5730711",
+  "label": "base",
+  "study": "20261127-002243_compare_nl-100cows_vs_nl-coop1-stride_breakdown",
+  "second_channel": {
+   "ticks": 500.0,
+   "n_greedy_cows": 1168,
+   "n_cooperative_cows": 153
+  },
+  "record": {
+   "ticks": 500.0,
+   "n_greedy_cows": 1168,
+   "n_cooperative_cows": 153
+  },
+  "agree": true
+ },
+ {
+  "run_id": "522b0f129cfa",
+  "label": "Cooperative probability \u2192 1",
+  "study": "20261127-002243_compare_nl-100cows_vs_nl-coop1-stride_breakdown",
+  "second_channel": {
+   "ticks": 500.0,
+   "n_greedy_cows": 0,
+   "n_cooperative_cows": 3226
+  },
+  "record": {
+   "ticks": 500.0,
+   "n_greedy_cows": 0,
+   "n_cooperative_cows": 3226
+  },
+  "agree": true
+ },
+ {
+  "run_id": "1e11c7ecc1f4",
+  "label": "Stride length \u2192 0.3",
+  "study": "20261127-002243_compare_nl-100cows_vs_nl-coop1-stride_breakdown",
+  "second_channel": {
+   "ticks": 500.0,
+   "n_greedy_cows": 1273,
+   "n_cooperative_cows": 0
+  },
+  "record": {
+   "ticks": 500.0,
+   "n_greedy_cows": 1273,
+   "n_cooperative_cows": 0
+  },
+  "agree": true
+ },
+ {
+  "run_id": "f5d28fb62c39",
+  "label": "all changes together",
+  "study": "20261127-002243_compare_nl-100cows_vs_nl-coop1-stride_breakdown",
+  "second_channel": {
+   "ticks": 500.0,
+   "n_greedy_cows": 0,
+   "n_cooperative_cows": 3228
+  },
+  "record": {
+   "ticks": 500.0,
+   "n_greedy_cows": 0,
+   "n_cooperative_cows": 3228
+  },
+  "agree": true
+ },
+ {
+  "run_id": "1a9664279690",
+  "label": "cooperative-probability=0.0",
+  "study": "20261127-002415_sweep1d_E2-on_S1-N",
+  "second_channel": {
+   "ticks": 500.0,
+   "n_greedy_cows": 1166,
+   "n_cooperative_cows": 0
+  },
+  "record": {
+   "ticks": 500.0,
+   "n_greedy_cows": 1166,
+   "n_cooperative_cows": 0
+  },
+  "agree": true
+ },
+ {
+  "run_id": "cb22d31ca864",
+  "label": "cooperative-probability=0.25",
+  "study": "20261127-002415_sweep1d_E2-on_S1-N",
+  "second_channel": {
+   "ticks": 500.0,
+   "n_greedy_cows": 1037,
+   "n_cooperative_cows": 289
+  },
+  "record": {
+   "ticks": 500.0,
+   "n_greedy_cows": 1037,
+   "n_cooperative_cows": 289
+  },
+  "agree": true
+ },
+ {
+  "run_id": "2076d4794203",
+  "label": "cooperative-probability=0.75",
+  "study": "20261127-002415_sweep1d_E2-on_S1-N",
+  "second_channel": {
+   "ticks": 500.0,
+   "n_greedy_cows": 531,
+   "n_cooperative_cows": 1854
+  },
+  "record": {
+   "ticks": 500.0,
+   "n_greedy_cows": 531,
+   "n_cooperative_cows": 1854
+  },
+  "agree": true
+ },
+ {
+  "run_id": "7cdade68dc22",
+  "label": "cooperative-probability=1.0",
+  "study": "20261127-002415_sweep1d_E2-on_S1-N",
+  "second_channel": {
+   "ticks": 500.0,
+   "n_greedy_cows": 0,
+   "n_cooperative_cows": 3198
+  },
+  "record": {
+   "ticks": 500.0,
+   "n_greedy_cows": 0,
+   "n_cooperative_cows": 3198
+  },
+  "agree": true
+ },
+ {
+  "run_id": "b1d93afa2b73",
+  "label": "cooperative-probability=0.5|initial-cows=50",
+  "study": "20261127-002536_sweep2d_E2-on_S2-N",
+  "second_channel": {
+   "ticks": 500.0,
+   "n_greedy_cows": 1192,
+   "n_cooperative_cows": 252
+  },
+  "record": {
+   "ticks": 500.0,
+   "n_greedy_cows": 1192,
+   "n_cooperative_cows": 252
+  },
+  "agree": true
+ },
+ {
+  "run_id": "b70cffaecf7a",
+  "label": "cooperative-probability=1.0|initial-cows=50",
+  "study": "20261127-002536_sweep2d_E2-on_S2-N",
+  "second_channel": {
+   "ticks": 500.0,
+   "n_greedy_cows": 0,
+   "n_cooperative_cows": 3181
+  },
+  "record": {
+   "ticks": 500.0,
+   "n_greedy_cows": 0,
+   "n_cooperative_cows": 3181
+  },
+  "agree": true
+ }
+]

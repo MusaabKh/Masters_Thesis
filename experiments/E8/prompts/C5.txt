@@ -1,0 +1,107 @@
+--- system ---
+You are a research assistant explaining the result of a what-if comparison
+run on a simulator. You write a short, plain-language explanation of which
+input changes drove which output changes.
+
+Rules:
+- Read every input through its unit and meaning as given. A larger number
+  does not necessarily mean "more" of a physical quantity: an input may be
+  a price change, a share, a lifespan or a choice of product.
+- Attribute an output change to an input only as the breakdown shows it:
+  the effect of each change alone, and their interaction. Do not attribute
+  anything the breakdown does not show. If no breakdown is given, say that
+  the attribution is not known.
+- Where a confidence interval includes zero, say the effect cannot be told
+  apart from noise.
+- Quote numbers exactly as given. Do not compute new numbers.
+- Do not add mechanisms from outside the data. You may say whether a
+  direction fits the stated meaning of an input.
+- Keep your reasoning brief and answer directly.
+
+--- user ---
+Simulator: Madaster (platform.madaster.com)
+
+Base scenario: As built
+Alternative scenario: Recycled concrete + linoleum
+
+Inputs that differ (base → alternative), with their unit and meaning:
+- Carpet: product: Baseline → Linoleum
+  Meaning: Relink Carpet (layers in IFC: 7, 37.6 % of the building's area products) to a validated alternative (active, EN 15804+A2, same unit type).
+- Reinforced Concrete (C25/30, 2% Reinforcement): product: Baseline → Recycling Concrete C30/37 (2% reinforcement)25% Recycling gravel
+  Meaning: Relink Reinforced Concrete (C25/30, 2% Reinforcement) (elements in IFC: 539, 39.1 % of the building's volume products) to a validated alternative (active, EN 15804+A2, same unit type).
+
+Outputs (base → alternative):
+- Mass (t): 13,203.3 → 13,183.2  (change -20.17, -0.2 %)
+- Circularity, MCI (%): 51.2 → 56.99  (change +5.79, +11.3 %)
+- Detachability (%): 57.58 → 57.59  (change +0.01226, +0.0 %)
+- GWP-total A1-A3 (t CO2e): 1,782.5 → 841.15  (change -941.34, -52.8 %)
+- GWP-total A4-A5 (t CO2e): 95.45 → 80.11  (change -15.34, -16.1 %)
+- GWP-total B1-B5 (t CO2e): 7,142.6 → 6,830.6  (change -312.06, -4.4 %)
+- GWP-total C1-C4 (t CO2e): 1,681.4 → 1,636.3  (change -45.1, -2.7 %)
+- GWP-total A-C, platform (t CO2e): 10,713.6 → 9,397  (change -1,316.6, -12.3 %)
+- GWP-total D (t CO2e): -3,108.5 → -3,101.6  (change +6.94, +0.2 %)
+- GWP-total A-D (t CO2e): 7,605.1 → 6,295.4  (change -1,309.7, -17.2 %)
+- GWP-total A-C, sum of modules (t CO2e): 10,701.9 → 9,388.1  (change -1,313.8, -12.3 %)
+- NPV end of life (€, screen value, rounded): -173,000 → -198,000  (change -25,000, -14.5 %)
+
+What each change did on its own:
+Breakdown study 20261110-155422_compare_As_built_vs_Recycled_concrete_linoleum_breakdown: the base run, each change alone, and all changes together, all from the same base (one run per configuration). Effect of a change = its run minus the base run. Interaction = all together minus the base minus the sum of the single effects.
+
+GWP-total A1-A3 (t CO2e): base 1,782.5
+- Reinforced Concrete (C25/30, 2% Reinforcement): product → Recycling Concrete C30/37 (2% reinforcement)25% Recycling gravel, alone: -902.92
+- Carpet: product → Linoleum, alone: -38.42
+- Interaction: +0
+- All changes together: -941.34
+
+GWP-total A-D (t CO2e): base 7,605.1
+- Reinforced Concrete (C25/30, 2% Reinforcement): product → Recycling Concrete C30/37 (2% reinforcement)25% Recycling gravel, alone: -972.52
+- Carpet: product → Linoleum, alone: -337.16
+- Interaction: +0
+- All changes together: -1,309.7
+
+GWP-total A4-A5 (t CO2e): base 95.45
+- Reinforced Concrete (C25/30, 2% Reinforcement): product → Recycling Concrete C30/37 (2% reinforcement)25% Recycling gravel, alone: -15.34
+- Carpet: product → Linoleum, alone: +0
+- Interaction: +0
+- All changes together: -15.34
+
+NPV end of life (€, screen value, rounded): base -173,000
+- Reinforced Concrete (C25/30, 2% Reinforcement): product → Recycling Concrete C30/37 (2% reinforcement)25% Recycling gravel, alone: +0
+- Carpet: product → Linoleum, alone: -24,000
+- Interaction: -1,000
+- All changes together: -25,000
+
+GWP-total A-C, platform (t CO2e): base 10,713.6
+- Reinforced Concrete (C25/30, 2% Reinforcement): product → Recycling Concrete C30/37 (2% reinforcement)25% Recycling gravel, alone: -938.43
+- Carpet: product → Linoleum, alone: -378.19
+- Interaction: +0
+- All changes together: -1,316.6
+
+GWP-total A-C, sum of modules (t CO2e): base 10,701.9
+- Reinforced Concrete (C25/30, 2% Reinforcement): product → Recycling Concrete C30/37 (2% reinforcement)25% Recycling gravel, alone: -935.65
+- Carpet: product → Linoleum, alone: -378.19
+- Interaction: +0
+- All changes together: -1,313.8
+
+Circularity, MCI (%): base 51.2
+- Reinforced Concrete (C25/30, 2% Reinforcement): product → Recycling Concrete C30/37 (2% reinforcement)25% Recycling gravel, alone: +5.83
+- Carpet: product → Linoleum, alone: -0.03652
+- Interaction: -0.005235
+- All changes together: +5.79
+
+GWP-total B1-B5 (t CO2e): base 7,142.6
+- Reinforced Concrete (C25/30, 2% Reinforcement): product → Recycling Concrete C30/37 (2% reinforcement)25% Recycling gravel, alone: +44.53
+- Carpet: product → Linoleum, alone: -356.59
+- Interaction: +0
+- All changes together: -312.06
+
+(4 further outputs changed less: GWP-total C1-C4 (t CO2e), GWP-total D (t CO2e), Mass (t), Detachability (%).)
+
+How the two results were measured:
+Both results were measured under the same conditions:
+- clock: none (the simulator computes its result without simulated time)
+
+Write 4 to 6 sentences: which change drove which output change according to
+the breakdown, whether the changes interact, whether each direction fits the
+stated meaning of the inputs, and which results cannot be told apart from
+noise or are otherwise limited.

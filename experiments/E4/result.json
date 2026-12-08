@@ -1,0 +1,11 @@
+{
+  "volume_m3": 1087.542147801,
+  "gwp_D_per_m3_kg": -410.268804847289,
+  "gwp_batch_A_C_per_m3_kg": 139.69568246780125,
+  "expected_D_credit_per_replacement_t": 446.18461719937005,
+  "measured_D_step_t": 446.18,
+  "D_diff_t": -0.004617199370045455,
+  "expected_B1B5_step_per_replacement_t": 151.9249425495591,
+  "measured_B1B5_step_t": 151.92,
+  "B_diff_t": -0.004942549559103782
+}

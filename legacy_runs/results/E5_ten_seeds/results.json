@@ -1,0 +1,1182 @@
+[
+ {
+  "case": "netlogo",
+  "study": "N1",
+  "kind": "sweep",
+  "title": "cooperative share sweep 0-1 (20 cows; Table A.7)",
+  "id": "20261127-015826_sweep1d_E5_N1_share_sweep",
+  "metrics": [
+   "n_cows",
+   "n_cooperative_cows"
+  ],
+  "failed_runs": 0,
+  "configs": {
+   "n_cows": {
+    "base": {
+     "n": 10,
+     "mean": 1951.2,
+     "sd": 187.89346863463763,
+     "lo": 1816.79844778813,
+     "hi": 2085.60155221187
+    },
+    "cooperative-probability=0.0": {
+     "n": 10,
+     "mean": 1151.3,
+     "sd": 51.36806184564274,
+     "lo": 1114.5560551660549,
+     "hi": 1188.043944833945
+    },
+    "cooperative-probability=0.25": {
+     "n": 10,
+     "mean": 1486.5,
+     "sd": 143.63089268445466,
+     "lo": 1383.7597873537338,
+     "hi": 1589.2402126462662
+    },
+    "cooperative-probability=0.5": {
+     "n": 10,
+     "mean": 1951.2,
+     "sd": 187.89346863463763,
+     "lo": 1816.79844778813,
+     "hi": 2085.60155221187
+    },
+    "cooperative-probability=0.75": {
+     "n": 10,
+     "mean": 2566.4,
+     "sd": 210.00910033191948,
+     "lo": 2416.178977053676,
+     "hi": 2716.621022946324
+    },
+    "cooperative-probability=1.0": {
+     "n": 10,
+     "mean": 3223.6,
+     "sd": 22.657841419203592,
+     "lo": 3207.3926827438963,
+     "hi": 3239.8073172561035
+    }
+   },
+   "n_cooperative_cows": {
+    "base": {
+     "n": 10,
+     "mean": 1118.5,
+     "sd": 321.5999067164044,
+     "lo": 888.4572690420321,
+     "hi": 1348.542730957968
+    },
+    "cooperative-probability=0.0": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cooperative-probability=0.25": {
+     "n": 10,
+     "mean": 428.6,
+     "sd": 215.53561190671022,
+     "lo": 274.425823496151,
+     "hi": 582.774176503849
+    },
+    "cooperative-probability=0.5": {
+     "n": 10,
+     "mean": 1118.5,
+     "sd": 321.5999067164044,
+     "lo": 888.4572690420321,
+     "hi": 1348.542730957968
+    },
+    "cooperative-probability=0.75": {
+     "n": 10,
+     "mean": 2122.5,
+     "sd": 328.04886153674664,
+     "lo": 1887.8442851831646,
+     "hi": 2357.1557148168354
+    },
+    "cooperative-probability=1.0": {
+     "n": 10,
+     "mean": 3223.6,
+     "sd": 22.657841419203592,
+     "lo": 3207.3926827438963,
+     "hi": 3239.8073172561035
+    }
+   }
+  },
+  "analysis": {
+   "n_cows": {
+    "points": [
+     "cooperative-probability=0.0",
+     "cooperative-probability=0.25",
+     "cooperative-probability=0.5",
+     "cooperative-probability=0.75",
+     "cooperative-probability=1.0"
+    ],
+    "steps_between_means": [
+     "+",
+     "+",
+     "+",
+     "+"
+    ],
+    "ci_overlap_neighbours": [
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "n_cooperative_cows": {
+    "points": [
+     "cooperative-probability=0.0",
+     "cooperative-probability=0.25",
+     "cooperative-probability=0.5",
+     "cooperative-probability=0.75",
+     "cooperative-probability=1.0"
+    ],
+    "steps_between_means": [
+     "+",
+     "+",
+     "+",
+     "+"
+    ],
+    "ci_overlap_neighbours": [
+     false,
+     false,
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "netlogo",
+  "study": "N2",
+  "kind": "breakdown",
+  "title": "stride example: share -> 1, stride -> 0.3 (100 cows; Section 1.3.4)",
+  "id": "20261127-021015_compare_nl-100cows_vs_nl-coop1-stride_breakdown",
+  "metrics": [
+   "n_cows",
+   "n_cooperative_cows"
+  ],
+  "failed_runs": 0,
+  "configs": {
+   "n_cows": {
+    "base": {
+     "n": 10,
+     "mean": 1312.3,
+     "sd": 45.07783392212974,
+     "lo": 1280.0555005317185,
+     "hi": 1344.5444994682814
+    },
+    "Cooperative probability \u2192 1": {
+     "n": 10,
+     "mean": 3243.2,
+     "sd": 20.329507836858443,
+     "lo": 3228.6581565350193,
+     "hi": 3257.7418434649803
+    },
+    "Stride length \u2192 0.3": {
+     "n": 10,
+     "mean": 1268.4,
+     "sd": 33.42387702759145,
+     "lo": 1244.4916598853038,
+     "hi": 1292.3083401146964
+    },
+    "all changes together": {
+     "n": 10,
+     "mean": 3223.3,
+     "sd": 22.598180851072456,
+     "lo": 3207.1353583782384,
+     "hi": 3239.464641621762
+    }
+   },
+   "n_cooperative_cows": {
+    "base": {
+     "n": 10,
+     "mean": 84.0,
+     "sd": 44.04795366668266,
+     "lo": 52.49218130050892,
+     "hi": 115.50781869949108
+    },
+    "Cooperative probability \u2192 1": {
+     "n": 10,
+     "mean": 3243.2,
+     "sd": 20.329507836858443,
+     "lo": 3228.6581565350193,
+     "hi": 3257.7418434649803
+    },
+    "Stride length \u2192 0.3": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "all changes together": {
+     "n": 10,
+     "mean": 3223.3,
+     "sd": 22.598180851072456,
+     "lo": 3207.1353583782384,
+     "hi": 3239.464641621762
+    }
+   }
+  },
+  "analysis": {
+   "n_cows": {
+    "first_order": {
+     "Cooperative probability \u2192 1": {
+      "n": 10,
+      "mean": 1930.9,
+      "sd": 39.41079942238055,
+      "lo": 1902.7091711501773,
+      "hi": 1959.0908288498229
+     },
+     "Stride length \u2192 0.3": {
+      "n": 10,
+      "mean": -43.9,
+      "sd": 47.64323433372023,
+      "lo": -77.9795488708404,
+      "hi": -9.820451129159586
+     }
+    },
+    "interaction": {
+     "n": 10,
+     "mean": 24.0,
+     "sd": 51.27485846992765,
+     "lo": -12.677275787604508,
+     "hi": 60.67727578760451
+    },
+    "interaction_per_seed": [
+     50.0,
+     65.0,
+     83.0,
+     -19.0,
+     -39.0,
+     40.0,
+     25.0,
+     -39.0,
+     98.0,
+     -24.0
+    ],
+    "same_sign": {
+     "Cooperative probability \u2192 1": 10,
+     "Stride length \u2192 0.3": 8,
+     "interaction": 6
+    }
+   },
+   "n_cooperative_cows": {
+    "first_order": {
+     "Cooperative probability \u2192 1": {
+      "n": 10,
+      "mean": 3159.2,
+      "sd": 41.2386011186391,
+      "lo": 3129.70173142437,
+      "hi": 3188.6982685756298
+     },
+     "Stride length \u2192 0.3": {
+      "n": 10,
+      "mean": -84.0,
+      "sd": 44.04795366668266,
+      "lo": -115.50781869949108,
+      "hi": -52.49218130050892
+     }
+    },
+    "interaction": {
+     "n": 10,
+     "mean": 64.1,
+     "sd": 45.24366131171182,
+     "lo": 31.736883004877292,
+     "hi": 96.4631169951227
+    },
+    "interaction_per_seed": [
+     155.0,
+     122.0,
+     62.0,
+     22.0,
+     36.0,
+     78.0,
+     53.0,
+     26.0,
+     72.0,
+     15.0
+    ],
+    "same_sign": {
+     "Cooperative probability \u2192 1": 10,
+     "Stride length \u2192 0.3": 10,
+     "interaction": 10
+    }
+   }
+  }
+ },
+ {
+  "case": "netlogo",
+  "study": "N3",
+  "kind": "sweep",
+  "title": "share x starting cows grid (Table 1.7)",
+  "id": "20261127-021821_sweep2d_E5_N3_share_x_cows",
+  "metrics": [
+   "n_cows",
+   "n_cooperative_cows"
+  ],
+  "failed_runs": 0,
+  "configs": {
+   "n_cows": {
+    "base": {
+     "n": 10,
+     "mean": 1951.2,
+     "sd": 187.89346863463763,
+     "lo": 1816.79844778813,
+     "hi": 2085.60155221187
+    },
+    "cooperative-probability=0.0|initial-cows=0": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cooperative-probability=0.0|initial-cows=50": {
+     "n": 10,
+     "mean": 1220.9,
+     "sd": 62.83037128296757,
+     "lo": 1175.9569826197662,
+     "hi": 1265.843017380234
+    },
+    "cooperative-probability=0.0|initial-cows=100": {
+     "n": 10,
+     "mean": 1243.5,
+     "sd": 53.18155486423632,
+     "lo": 1205.4588505405002,
+     "hi": 1281.5411494594998
+    },
+    "cooperative-probability=0.5|initial-cows=100": {
+     "n": 10,
+     "mean": 1312.3,
+     "sd": 45.07783392212974,
+     "lo": 1280.0555005317185,
+     "hi": 1344.5444994682814
+    },
+    "cooperative-probability=0.5|initial-cows=50": {
+     "n": 10,
+     "mean": 1506.6,
+     "sd": 99.73431372067155,
+     "lo": 1435.2593266373242,
+     "hi": 1577.9406733626756
+    },
+    "cooperative-probability=0.5|initial-cows=0": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cooperative-probability=1.0|initial-cows=0": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cooperative-probability=1.0|initial-cows=50": {
+     "n": 10,
+     "mean": 3238.1,
+     "sd": 41.605154595180736,
+     "lo": 3208.3395330809476,
+     "hi": 3267.860466919052
+    },
+    "cooperative-probability=1.0|initial-cows=100": {
+     "n": 10,
+     "mean": 3243.2,
+     "sd": 20.329507836858443,
+     "lo": 3228.6581565350193,
+     "hi": 3257.7418434649803
+    }
+   },
+   "n_cooperative_cows": {
+    "base": {
+     "n": 10,
+     "mean": 1118.5,
+     "sd": 321.5999067164044,
+     "lo": 888.4572690420321,
+     "hi": 1348.542730957968
+    },
+    "cooperative-probability=0.0|initial-cows=0": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cooperative-probability=0.0|initial-cows=50": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cooperative-probability=0.0|initial-cows=100": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cooperative-probability=0.5|initial-cows=100": {
+     "n": 10,
+     "mean": 84.0,
+     "sd": 44.04795366668266,
+     "lo": 52.49218130050892,
+     "hi": 115.50781869949108
+    },
+    "cooperative-probability=0.5|initial-cows=50": {
+     "n": 10,
+     "mean": 399.4,
+     "sd": 130.56730916359663,
+     "lo": 306.0042627919239,
+     "hi": 492.79573720807605
+    },
+    "cooperative-probability=0.5|initial-cows=0": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cooperative-probability=1.0|initial-cows=0": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cooperative-probability=1.0|initial-cows=50": {
+     "n": 10,
+     "mean": 3238.1,
+     "sd": 41.605154595180736,
+     "lo": 3208.3395330809476,
+     "hi": 3267.860466919052
+    },
+    "cooperative-probability=1.0|initial-cows=100": {
+     "n": 10,
+     "mean": 3243.2,
+     "sd": 20.329507836858443,
+     "lo": 3228.6581565350193,
+     "hi": 3257.7418434649803
+    }
+   }
+  },
+  "analysis": {
+   "n_cows": {
+    "points": [
+     "cooperative-probability=0.0|initial-cows=0",
+     "cooperative-probability=0.0|initial-cows=50",
+     "cooperative-probability=0.0|initial-cows=100",
+     "cooperative-probability=0.5|initial-cows=100",
+     "cooperative-probability=0.5|initial-cows=50",
+     "cooperative-probability=0.5|initial-cows=0",
+     "cooperative-probability=1.0|initial-cows=0",
+     "cooperative-probability=1.0|initial-cows=50",
+     "cooperative-probability=1.0|initial-cows=100"
+    ],
+    "steps_between_means": [
+     "+",
+     "+",
+     "+",
+     "+",
+     "-",
+     "0",
+     "+",
+     "+"
+    ],
+    "ci_overlap_neighbours": [
+     false,
+     true,
+     true,
+     false,
+     false,
+     true,
+     false,
+     true
+    ]
+   },
+   "n_cooperative_cows": {
+    "points": [
+     "cooperative-probability=0.0|initial-cows=0",
+     "cooperative-probability=0.0|initial-cows=50",
+     "cooperative-probability=0.0|initial-cows=100",
+     "cooperative-probability=0.5|initial-cows=100",
+     "cooperative-probability=0.5|initial-cows=50",
+     "cooperative-probability=0.5|initial-cows=0",
+     "cooperative-probability=1.0|initial-cows=0",
+     "cooperative-probability=1.0|initial-cows=50",
+     "cooperative-probability=1.0|initial-cows=100"
+    ],
+    "steps_between_means": [
+     "0",
+     "0",
+     "+",
+     "+",
+     "-",
+     "0",
+     "+",
+     "+"
+    ],
+    "ci_overlap_neighbours": [
+     true,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "netlogo",
+  "study": "N4",
+  "kind": "sweep",
+  "title": "stride x share grid (100 cows; new)",
+  "id": "20261127-023853_sweep2d_E5_N4_stride_x_share",
+  "metrics": [
+   "n_cows",
+   "n_cooperative_cows"
+  ],
+  "failed_runs": 0,
+  "configs": {
+   "n_cows": {
+    "base": {
+     "n": 10,
+     "mean": 3243.2,
+     "sd": 20.329507836858443,
+     "lo": 3228.6581565350193,
+     "hi": 3257.7418434649803
+    },
+    "stride-length=0.08|cooperative-probability=0.25": {
+     "n": 10,
+     "mean": 1273.0,
+     "sd": 58.65719620529664,
+     "lo": 1231.0420848277706,
+     "hi": 1314.9579151722294
+    },
+    "stride-length=0.08|cooperative-probability=0.5": {
+     "n": 10,
+     "mean": 1312.3,
+     "sd": 45.07783392212974,
+     "lo": 1280.0555005317185,
+     "hi": 1344.5444994682814
+    },
+    "stride-length=0.08|cooperative-probability=0.75": {
+     "n": 10,
+     "mean": 1520.7,
+     "sd": 117.84552035044297,
+     "lo": 1436.404250012471,
+     "hi": 1604.995749987529
+    },
+    "stride-length=0.19|cooperative-probability=0.75": {
+     "n": 10,
+     "mean": 1284.2,
+     "sd": 40.48538831068151,
+     "lo": 1255.2405099741036,
+     "hi": 1313.1594900258965
+    },
+    "stride-length=0.19|cooperative-probability=0.5": {
+     "n": 10,
+     "mean": 1255.3,
+     "sd": 28.68623363217974,
+     "lo": 1234.7805303489588,
+     "hi": 1275.8194696510411
+    },
+    "stride-length=0.19|cooperative-probability=0.25": {
+     "n": 10,
+     "mean": 1265.5,
+     "sd": 18.686001890898616,
+     "lo": 1252.1337681824682,
+     "hi": 1278.8662318175318
+    },
+    "stride-length=0.3|cooperative-probability=0.25": {
+     "n": 10,
+     "mean": 1271.5,
+     "sd": 36.22537477760275,
+     "lo": 1245.5877283550824,
+     "hi": 1297.4122716449176
+    },
+    "stride-length=0.3|cooperative-probability=0.5": {
+     "n": 10,
+     "mean": 1268.4,
+     "sd": 33.42387702759145,
+     "lo": 1244.4916598853038,
+     "hi": 1292.3083401146964
+    },
+    "stride-length=0.3|cooperative-probability=0.75": {
+     "n": 10,
+     "mean": 1255.3,
+     "sd": 37.40781261240016,
+     "lo": 1228.5419220503416,
+     "hi": 1282.0580779496584
+    }
+   },
+   "n_cooperative_cows": {
+    "base": {
+     "n": 10,
+     "mean": 3243.2,
+     "sd": 20.329507836858443,
+     "lo": 3228.6581565350193,
+     "hi": 3257.7418434649803
+    },
+    "stride-length=0.08|cooperative-probability=0.25": {
+     "n": 10,
+     "mean": 21.8,
+     "sd": 18.23184028012532,
+     "lo": 8.758633255674466,
+     "hi": 34.84136674432553
+    },
+    "stride-length=0.08|cooperative-probability=0.5": {
+     "n": 10,
+     "mean": 84.0,
+     "sd": 44.04795366668266,
+     "lo": 52.49218130050892,
+     "hi": 115.50781869949108
+    },
+    "stride-length=0.08|cooperative-probability=0.75": {
+     "n": 10,
+     "mean": 404.4,
+     "sd": 194.80371887848776,
+     "lo": 265.0554959883957,
+     "hi": 543.7445040116042
+    },
+    "stride-length=0.19|cooperative-probability=0.75": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "stride-length=0.19|cooperative-probability=0.5": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "stride-length=0.19|cooperative-probability=0.25": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "stride-length=0.3|cooperative-probability=0.25": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "stride-length=0.3|cooperative-probability=0.5": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "stride-length=0.3|cooperative-probability=0.75": {
+     "n": 10,
+     "mean": 0.0,
+     "sd": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  },
+  "analysis": {
+   "n_cows": {
+    "points": [
+     "stride-length=0.08|cooperative-probability=0.25",
+     "stride-length=0.08|cooperative-probability=0.5",
+     "stride-length=0.08|cooperative-probability=0.75",
+     "stride-length=0.19|cooperative-probability=0.75",
+     "stride-length=0.19|cooperative-probability=0.5",
+     "stride-length=0.19|cooperative-probability=0.25",
+     "stride-length=0.3|cooperative-probability=0.25",
+     "stride-length=0.3|cooperative-probability=0.5",
+     "stride-length=0.3|cooperative-probability=0.75"
+    ],
+    "steps_between_means": [
+     "+",
+     "+",
+     "-",
+     "-",
+     "+",
+     "+",
+     "-",
+     "-"
+    ],
+    "ci_overlap_neighbours": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "n_cooperative_cows": {
+    "points": [
+     "stride-length=0.08|cooperative-probability=0.25",
+     "stride-length=0.08|cooperative-probability=0.5",
+     "stride-length=0.08|cooperative-probability=0.75",
+     "stride-length=0.19|cooperative-probability=0.75",
+     "stride-length=0.19|cooperative-probability=0.5",
+     "stride-length=0.19|cooperative-probability=0.25",
+     "stride-length=0.3|cooperative-probability=0.25",
+     "stride-length=0.3|cooperative-probability=0.5",
+     "stride-length=0.3|cooperative-probability=0.75"
+    ],
+    "steps_between_means": [
+     "+",
+     "+",
+     "-",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "ci_overlap_neighbours": [
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "traffic_sim",
+  "study": "T1",
+  "kind": "breakdown",
+  "title": "on-ramp breakdown: time gap, ramp inflow, sign (Tables 1.7, 1.9)",
+  "id": "20261127-022552_compare_onramp-no-ramp_vs_onramp-full-sign-T3_breakdown",
+  "metrics": [
+   "flow_veh_per_h",
+   "mean_speed_kmh"
+  ],
+  "failed_runs": 0,
+  "configs": {
+   "flow_veh_per_h": {
+    "base": {
+     "n": 10,
+     "mean": 3550.0,
+     "sd": 107.18623460542351,
+     "lo": 3473.328913924479,
+     "hi": 3626.671086075521
+    },
+    "Safe time gap \u2192 3": {
+     "n": 10,
+     "mean": 2532.0,
+     "sd": 116.31375193367674,
+     "lo": 2448.7999350000255,
+     "hi": 2615.2000649999745
+    },
+    "On-ramp inflow \u2192 2000": {
+     "n": 10,
+     "mean": 2592.0,
+     "sd": 233.08558275639632,
+     "lo": 2425.2722028694675,
+     "hi": 2758.7277971305325
+    },
+    "Speed-limit sign \u2192 True": {
+     "n": 10,
+     "mean": 3500.0,
+     "sd": 100.66445913694334,
+     "lo": 3427.993986917758,
+     "hi": 3572.006013082242
+    },
+    "all changes together": {
+     "n": 10,
+     "mean": 2218.0,
+     "sd": 168.5098084847157,
+     "lo": 2097.463719586176,
+     "hi": 2338.536280413824
+    }
+   },
+   "mean_speed_kmh": {
+    "base": {
+     "n": 10,
+     "mean": 76.39496741714115,
+     "sd": 0.8424264542469408,
+     "lo": 75.79237370327823,
+     "hi": 76.99756113100406
+    },
+    "Safe time gap \u2192 3": {
+     "n": 10,
+     "mean": 69.72500634861144,
+     "sd": 3.4161126780189357,
+     "lo": 67.28143633102248,
+     "hi": 72.16857636620041
+    },
+    "On-ramp inflow \u2192 2000": {
+     "n": 10,
+     "mean": 47.52074578819169,
+     "sd": 5.741924201194486,
+     "lo": 43.41350602657937,
+     "hi": 51.62798554980401
+    },
+    "Speed-limit sign \u2192 True": {
+     "n": 10,
+     "mean": 65.91996968949323,
+     "sd": 0.3081841086813469,
+     "lo": 65.69952337555377,
+     "hi": 66.14041600343269
+    },
+    "all changes together": {
+     "n": 10,
+     "mean": 46.172641561161036,
+     "sd": 1.85001031460033,
+     "lo": 44.84931585060242,
+     "hi": 47.49596727171965
+    }
+   }
+  },
+  "analysis": {
+   "flow_veh_per_h": {
+    "first_order": {
+     "Safe time gap \u2192 3": {
+      "n": 10,
+      "mean": -1018.0,
+      "sd": 111.33532932342527,
+      "lo": -1097.6389634287136,
+      "hi": -938.3610365712863
+     },
+     "On-ramp inflow \u2192 2000": {
+      "n": 10,
+      "mean": -957.9999999999999,
+      "sd": 266.5749842393735,
+      "lo": -1148.6830073603833,
+      "hi": -767.3169926396165
+     },
+     "Speed-limit sign \u2192 True": {
+      "n": 10,
+      "mean": -50.0,
+      "sd": 158.67506980549206,
+      "lo": -163.50142096026815,
+      "hi": 63.50142096026815
+     }
+    },
+    "interaction": {
+     "n": 10,
+     "mean": 694.0,
+     "sd": 311.7049887313325,
+     "lo": 471.0351751867572,
+     "hi": 916.9648248132428
+    },
+    "interaction_per_seed": [
+     599.9999999999995,
+     600.0000000000005,
+     680.0,
+     1200.0000000000005,
+     239.99999999999955,
+     300.0,
+     639.9999999999995,
+     1080.0,
+     980.0,
+     620.0
+    ],
+    "same_sign": {
+     "Safe time gap \u2192 3": 10,
+     "On-ramp inflow \u2192 2000": 10,
+     "Speed-limit sign \u2192 True": 7,
+     "interaction": 10
+    }
+   },
+   "mean_speed_kmh": {
+    "first_order": {
+     "Safe time gap \u2192 3": {
+      "n": 10,
+      "mean": -6.669961068529692,
+      "sd": 3.6589589054306444,
+      "lo": -9.287240742713465,
+      "hi": -4.052681394345919
+     },
+     "On-ramp inflow \u2192 2000": {
+      "n": 10,
+      "mean": -28.874221628949453,
+      "sd": 6.034361291442738,
+      "lo": -33.19064374873152,
+      "hi": -24.557799509167385
+     },
+     "Speed-limit sign \u2192 True": {
+      "n": 10,
+      "mean": -10.474997727647919,
+      "sd": 0.8864389443363317,
+      "lo": -11.109073892857907,
+      "hi": -9.84092156243793
+     }
+    },
+    "interaction": {
+     "n": 10,
+     "mean": 15.79685456914696,
+     "sd": 8.510777491536235,
+     "lo": 9.709034094574877,
+     "hi": 21.884675043719042
+    },
+    "interaction_per_seed": [
+     7.779586100153018,
+     22.005707659548847,
+     19.543449578139523,
+     30.579373943482786,
+     19.497615096155464,
+     2.8420563407153026,
+     4.468548514879636,
+     16.465399834461756,
+     18.14035121993897,
+     16.646457403994297
+    ],
+    "same_sign": {
+     "Safe time gap \u2192 3": 10,
+     "On-ramp inflow \u2192 2000": 10,
+     "Speed-limit sign \u2192 True": 10,
+     "interaction": 10
+    }
+   }
+  }
+ },
+ {
+  "case": "traffic_sim",
+  "study": "T2",
+  "kind": "sweep",
+  "title": "ring road desired speed 20/90/160 km/h (Table 1.7)",
+  "id": "20261127-015913_sweep1d_E5_T2_speed_sweep",
+  "metrics": [
+   "flow_veh_per_h",
+   "mean_speed_kmh"
+  ],
+  "failed_runs": 0,
+  "configs": {
+   "flow_veh_per_h": {
+    "base": {
+     "n": 10,
+     "mean": 4434.0,
+     "sd": 376.64306710730784,
+     "lo": 4164.584499733219,
+     "hi": 4703.415500266781
+    },
+    "IDM_v0=20.0": {
+     "n": 10,
+     "mean": 1738.5,
+     "sd": 75.6472074831583,
+     "lo": 1684.3890073182906,
+     "hi": 1792.6109926817094
+    },
+    "IDM_v0=90.0": {
+     "n": 10,
+     "mean": 4273.5,
+     "sd": 532.2335013882534,
+     "lo": 3892.7895407937945,
+     "hi": 4654.210459206206
+    },
+    "IDM_v0=160.0": {
+     "n": 10,
+     "mean": 4342.5,
+     "sd": 487.40383666934747,
+     "lo": 3993.856523042521,
+     "hi": 4691.143476957479
+    }
+   },
+   "mean_speed_kmh": {
+    "base": {
+     "n": 10,
+     "mean": 53.09377250731864,
+     "sd": 3.4946733418377467,
+     "lo": 50.59400748073458,
+     "hi": 55.5935375339027
+    },
+    "IDM_v0=20.0": {
+     "n": 10,
+     "mean": 18.54391743526076,
+     "sd": 0.4707100704612593,
+     "lo": 18.207215129579392,
+     "hi": 18.880619740942127
+    },
+    "IDM_v0=90.0": {
+     "n": 10,
+     "mean": 51.80816759714301,
+     "sd": 4.707639387642497,
+     "lo": 48.44075921647592,
+     "hi": 55.175575977810105
+    },
+    "IDM_v0=160.0": {
+     "n": 10,
+     "mean": 52.833180940781766,
+     "sd": 3.8757559484657174,
+     "lo": 50.06082477931723,
+     "hi": 55.6055371022463
+    }
+   }
+  },
+  "analysis": {
+   "flow_veh_per_h": {
+    "points": [
+     "IDM_v0=20.0",
+     "IDM_v0=90.0",
+     "IDM_v0=160.0"
+    ],
+    "steps_between_means": [
+     "+",
+     "+"
+    ],
+    "ci_overlap_neighbours": [
+     false,
+     true
+    ]
+   },
+   "mean_speed_kmh": {
+    "points": [
+     "IDM_v0=20.0",
+     "IDM_v0=90.0",
+     "IDM_v0=160.0"
+    ],
+    "steps_between_means": [
+     "+",
+     "+"
+    ],
+    "ci_overlap_neighbours": [
+     false,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "traffic_sim",
+  "study": "T3",
+  "kind": "sweep",
+  "title": "ring road desired speed x obstacle (A.5)",
+  "id": "20261127-021107_sweep2d_E5_T3_speed_x_obstacle",
+  "metrics": [
+   "flow_veh_per_h",
+   "mean_speed_kmh"
+  ],
+  "failed_runs": 0,
+  "configs": {
+   "flow_veh_per_h": {
+    "base": {
+     "n": 10,
+     "mean": 4434.0,
+     "sd": 376.64306710730784,
+     "lo": 4164.584499733219,
+     "hi": 4703.415500266781
+    },
+    "IDM_v0=20.0|obstacle_on=False": {
+     "n": 10,
+     "mean": 1738.5,
+     "sd": 75.6472074831583,
+     "lo": 1684.3890073182906,
+     "hi": 1792.6109926817094
+    },
+    "IDM_v0=20.0|obstacle_on=True": {
+     "n": 10,
+     "mean": 1558.5,
+     "sd": 112.79406012729572,
+     "lo": 1477.8175959145985,
+     "hi": 1639.1824040854015
+    },
+    "IDM_v0=160.0|obstacle_on=True": {
+     "n": 10,
+     "mean": 1182.0,
+     "sd": 164.8939052845799,
+     "lo": 1064.0502012040715,
+     "hi": 1299.9497987959285
+    },
+    "IDM_v0=160.0|obstacle_on=False": {
+     "n": 10,
+     "mean": 4342.5,
+     "sd": 487.40383666934747,
+     "lo": 3993.856523042521,
+     "hi": 4691.143476957479
+    }
+   },
+   "mean_speed_kmh": {
+    "base": {
+     "n": 10,
+     "mean": 53.09377250731864,
+     "sd": 3.4946733418377467,
+     "lo": 50.59400748073458,
+     "hi": 55.5935375339027
+    },
+    "IDM_v0=20.0|obstacle_on=False": {
+     "n": 10,
+     "mean": 18.54391743526076,
+     "sd": 0.4707100704612593,
+     "lo": 18.207215129579392,
+     "hi": 18.880619740942127
+    },
+    "IDM_v0=20.0|obstacle_on=True": {
+     "n": 10,
+     "mean": 17.67258541099282,
+     "sd": 0.7497597864798192,
+     "lo": 17.136276832407393,
+     "hi": 18.208893989578247
+    },
+    "IDM_v0=160.0|obstacle_on=True": {
+     "n": 10,
+     "mean": 30.706404758944508,
+     "sd": 2.0178758561086134,
+     "lo": 29.263003616783372,
+     "hi": 32.149805901105644
+    },
+    "IDM_v0=160.0|obstacle_on=False": {
+     "n": 10,
+     "mean": 52.833180940781766,
+     "sd": 3.8757559484657174,
+     "lo": 50.06082477931723,
+     "hi": 55.6055371022463
+    }
+   }
+  },
+  "analysis": {
+   "flow_veh_per_h": {
+    "points": [
+     "IDM_v0=20.0|obstacle_on=False",
+     "IDM_v0=20.0|obstacle_on=True",
+     "IDM_v0=160.0|obstacle_on=True",
+     "IDM_v0=160.0|obstacle_on=False"
+    ],
+    "steps_between_means": [
+     "-",
+     "-",
+     "+"
+    ],
+    "ci_overlap_neighbours": [
+     false,
+     false,
+     false
+    ]
+   },
+   "mean_speed_kmh": {
+    "points": [
+     "IDM_v0=20.0|obstacle_on=False",
+     "IDM_v0=20.0|obstacle_on=True",
+     "IDM_v0=160.0|obstacle_on=True",
+     "IDM_v0=160.0|obstacle_on=False"
+    ],
+    "steps_between_means": [
+     "-",
+     "+",
+     "+"
+    ],
+    "ci_overlap_neighbours": [
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ }
+]

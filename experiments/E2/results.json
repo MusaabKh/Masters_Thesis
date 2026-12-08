@@ -1,0 +1,2130 @@
+{
+ "studies": [
+  {
+   "case": "netlogo",
+   "study": "B-N",
+   "on": "20261208-152346_compare_nl-100cows_vs_nl-coop1-stride_breakdown",
+   "off": "20261208-185901_compare_nl-100cows_vs_nl-coop1-stride_breakdown",
+   "runs": [
+    {
+     "label": "base",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 15.722341499989852,
+     "dur_off": 24.169510199979413,
+     "output_diffs": {
+      "cooperator_share": [
+       0.11582134746404239,
+       0.11570247933884298,
+       -0.00011886812519941448
+      ],
+      "n_cooperative_cows": [
+       153,
+       154,
+       1
+      ],
+      "n_cows": [
+       1321,
+       1331,
+       10
+      ],
+      "n_greedy_cows": [
+       1168,
+       1177,
+       9
+      ],
+      "ticks": [
+       500.0,
+       502.0,
+       2.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "Cooperative probability -> 1",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 18.858180099981837,
+     "dur_off": 37.361820699996315,
+     "output_diffs": {
+      "n_cooperative_cows": [
+       3226,
+       3215,
+       -11
+      ],
+      "n_cows": [
+       3226,
+       3215,
+       -11
+      ],
+      "ticks": [
+       500.0,
+       501.0,
+       1.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "Stride length -> 0.3",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 15.841542200010736,
+     "dur_off": 21.23260680004023,
+     "output_diffs": {
+      "n_cows": [
+       1273,
+       1278,
+       5
+      ],
+      "n_greedy_cows": [
+       1273,
+       1278,
+       5
+      ],
+      "ticks": [
+       500.0,
+       502.0,
+       2.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "all changes together",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 20.523810699989554,
+     "dur_off": 40.09333990002051,
+     "output_diffs": {
+      "n_cooperative_cows": [
+       3228,
+       3260,
+       32
+      ],
+      "n_cows": [
+       3228,
+       3260,
+       32
+      ],
+      "ticks": [
+       500.0,
+       501.0,
+       1.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    }
+   ],
+   "conclusion": {
+    "n_cows": {
+     "on": {
+      "base": 1321,
+      "first_order": {
+       "Cooperative probability -> 1": 1905,
+       "Stride length -> 0.3": -48
+      },
+      "combined": 1907,
+      "interaction": 50
+     },
+     "off": {
+      "base": 1331,
+      "first_order": {
+       "Cooperative probability -> 1": 1884,
+       "Stride length -> 0.3": -53
+      },
+      "combined": 1929,
+      "interaction": 98
+     }
+    },
+    "n_cooperative_cows": {
+     "on": {
+      "base": 153,
+      "first_order": {
+       "Cooperative probability -> 1": 3073,
+       "Stride length -> 0.3": -153
+      },
+      "combined": 3075,
+      "interaction": 155
+     },
+     "off": {
+      "base": 154,
+      "first_order": {
+       "Cooperative probability -> 1": 3061,
+       "Stride length -> 0.3": -154
+      },
+      "combined": 3106,
+      "interaction": 199
+     }
+    },
+    "ticks": {
+     "on": {
+      "base": 500.0,
+      "first_order": {
+       "Cooperative probability -> 1": 0.0,
+       "Stride length -> 0.3": 0.0
+      },
+      "combined": 0.0,
+      "interaction": 0.0
+     },
+     "off": {
+      "base": 502.0,
+      "first_order": {
+       "Cooperative probability -> 1": -1.0,
+       "Stride length -> 0.3": 0.0
+      },
+      "combined": -1.0,
+      "interaction": 0.0
+     }
+    }
+   }
+  },
+  {
+   "case": "netlogo",
+   "study": "S1-N",
+   "on": "20261208-151415_sweep1d_cooperative-probability",
+   "off": "20261208-185133_sweep1d_E2-off_S1-N",
+   "runs": [
+    {
+     "label": "base",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 12.045550099981483,
+     "dur_off": 24.096607500046957,
+     "output_diffs": {
+      "cooperator_share": [
+       0.4405311778290993,
+       0.4310850439882698,
+       -0.009446133840829485
+      ],
+      "n_cooperative_cows": [
+       763,
+       735,
+       -28
+      ],
+      "n_cows": [
+       1732,
+       1705,
+       -27
+      ],
+      "n_greedy_cows": [
+       969,
+       970,
+       1
+      ],
+      "ticks": [
+       500.0,
+       502.0,
+       2.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=0.0",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 12.15127269999357,
+     "dur_off": 20.648913700017147,
+     "output_diffs": {
+      "n_cows": [
+       1166,
+       1172,
+       6
+      ],
+      "n_greedy_cows": [
+       1166,
+       1172,
+       6
+      ],
+      "ticks": [
+       500.0,
+       501.0,
+       1.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=0.25",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 13.484450899995863,
+     "dur_off": 21.14295349997701,
+     "output_diffs": {
+      "cooperator_share": [
+       0.21794871794871795,
+       0.20753323485967504,
+       -0.010415483089042915
+      ],
+      "n_cooperative_cows": [
+       289,
+       281,
+       -8
+      ],
+      "n_cows": [
+       1326,
+       1354,
+       28
+      ],
+      "n_greedy_cows": [
+       1037,
+       1073,
+       36
+      ],
+      "ticks": [
+       500.0,
+       502.0,
+       2.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=0.5",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 13.589104000013322,
+     "dur_off": 23.16880540002603,
+     "output_diffs": {
+      "cooperator_share": [
+       0.4405311778290993,
+       0.4368761009982384,
+       -0.0036550768308608594
+      ],
+      "n_cooperative_cows": [
+       763,
+       744,
+       -19
+      ],
+      "n_cows": [
+       1732,
+       1703,
+       -29
+      ],
+      "n_greedy_cows": [
+       969,
+       959,
+       -10
+      ],
+      "ticks": [
+       500.0,
+       503.0,
+       3.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=0.75",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 17.08340030000545,
+     "dur_off": 22.5364521999727,
+     "output_diffs": {
+      "cooperator_share": [
+       0.7773584905660378,
+       0.7825729551993423,
+       0.00521446463330455
+      ],
+      "n_cooperative_cows": [
+       1854,
+       1904,
+       50
+      ],
+      "n_cows": [
+       2385,
+       2433,
+       48
+      ],
+      "n_greedy_cows": [
+       531,
+       529,
+       -2
+      ],
+      "ticks": [
+       500.0,
+       503.0,
+       3.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=1.0",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 17.40987919998588,
+     "dur_off": 20.127996399998665,
+     "output_diffs": {
+      "n_cooperative_cows": [
+       3198,
+       3230,
+       32
+      ],
+      "n_cows": [
+       3198,
+       3230,
+       32
+      ],
+      "ticks": [
+       500.0,
+       503.0,
+       3.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    }
+   ],
+   "conclusion": {
+    "n_cows": {
+     "on": {
+      "values": [
+       1166,
+       1326,
+       1732,
+       2385,
+       3198
+      ],
+      "steps": [
+       "+",
+       "+",
+       "+",
+       "+"
+      ]
+     },
+     "off": {
+      "values": [
+       1172,
+       1354,
+       1703,
+       2433,
+       3230
+      ],
+      "steps": [
+       "+",
+       "+",
+       "+",
+       "+"
+      ]
+     }
+    },
+    "n_cooperative_cows": {
+     "on": {
+      "values": [
+       0,
+       289,
+       763,
+       1854,
+       3198
+      ],
+      "steps": [
+       "+",
+       "+",
+       "+",
+       "+"
+      ]
+     },
+     "off": {
+      "values": [
+       0,
+       281,
+       744,
+       1904,
+       3230
+      ],
+      "steps": [
+       "+",
+       "+",
+       "+",
+       "+"
+      ]
+     }
+    },
+    "ticks": {
+     "on": {
+      "values": [
+       500.0,
+       500.0,
+       500.0,
+       500.0,
+       500.0
+      ],
+      "steps": [
+       "0",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     "off": {
+      "values": [
+       501.0,
+       502.0,
+       503.0,
+       503.0,
+       503.0
+      ],
+      "steps": [
+       "+",
+       "+",
+       "0",
+       "0"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "case": "netlogo",
+   "study": "S2-N",
+   "on": "20261208-151633_sweep2d_cooperative-probability_x_initial-cows",
+   "off": "20261208-185442_sweep2d_E2-off_S2-N",
+   "runs": [
+    {
+     "label": "base",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 13.60460870002862,
+     "dur_off": 21.765609099995345,
+     "output_diffs": {
+      "cooperator_share": [
+       0.4405311778290993,
+       0.4310850439882698,
+       -0.009446133840829485
+      ],
+      "n_cooperative_cows": [
+       763,
+       735,
+       -28
+      ],
+      "n_cows": [
+       1732,
+       1705,
+       -27
+      ],
+      "n_greedy_cows": [
+       969,
+       970,
+       1
+      ],
+      "ticks": [
+       500.0,
+       502.0,
+       2.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=0.0|initial-cows=0",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 10.324878800020088,
+     "dur_off": 18.271596499951556,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=0.0|initial-cows=50",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 13.086585899989586,
+     "dur_off": 21.96281390002696,
+     "output_diffs": {
+      "n_cows": [
+       1152,
+       1168,
+       16
+      ],
+      "n_greedy_cows": [
+       1152,
+       1168,
+       16
+      ],
+      "ticks": [
+       500.0,
+       502.0,
+       2.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=0.0|initial-cows=100",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 14.514667299983557,
+     "dur_off": 21.638219000014942,
+     "output_diffs": {
+      "n_cows": [
+       1200,
+       1238,
+       38
+      ],
+      "n_greedy_cows": [
+       1200,
+       1238,
+       38
+      ],
+      "ticks": [
+       500.0,
+       503.0,
+       3.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=0.5|initial-cows=100",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.0035566999577,
+     "dur_off": 24.05214210000122,
+     "output_diffs": {
+      "cooperator_share": [
+       0.11582134746404239,
+       0.11570247933884298,
+       -0.00011886812519941448
+      ],
+      "n_cooperative_cows": [
+       153,
+       154,
+       1
+      ],
+      "n_cows": [
+       1321,
+       1331,
+       10
+      ],
+      "n_greedy_cows": [
+       1168,
+       1177,
+       9
+      ],
+      "ticks": [
+       500.0,
+       502.0,
+       2.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=0.5|initial-cows=50",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 15.04905679996591,
+     "dur_off": 24.655637700052466,
+     "output_diffs": {
+      "cooperator_share": [
+       0.1745152354570637,
+       0.1716101694915254,
+       -0.0029050659655383004
+      ],
+      "n_cooperative_cows": [
+       252,
+       243,
+       -9
+      ],
+      "n_cows": [
+       1444,
+       1416,
+       -28
+      ],
+      "n_greedy_cows": [
+       1192,
+       1173,
+       -19
+      ],
+      "ticks": [
+       500.0,
+       502.0,
+       2.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=0.5|initial-cows=0",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 10.417549000005238,
+     "dur_off": 18.173142999992706,
+     "output_diffs": {
+      "ticks": [
+       500.0,
+       501.0,
+       1.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=1.0|initial-cows=0",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 10.259441300004255,
+     "dur_off": 18.27526869997382,
+     "output_diffs": {
+      "ticks": [
+       500.0,
+       502.0,
+       2.0
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=1.0|initial-cows=50",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 19.144581999978982,
+     "dur_off": 37.59285909996834,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "cooperative-probability=1.0|initial-cows=100",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 18.493124599976,
+     "dur_off": 38.43043000000762,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    }
+   ],
+   "conclusion": {
+    "n_cows": {
+     "on": {
+      "values": [
+       0,
+       1152,
+       1200,
+       1321,
+       1444,
+       0,
+       0,
+       3181,
+       3226
+      ],
+      "steps": [
+       "+",
+       "+",
+       "+",
+       "+",
+       "-",
+       "0",
+       "+",
+       "+"
+      ]
+     },
+     "off": {
+      "values": [
+       0,
+       1168,
+       1238,
+       1331,
+       1416,
+       0,
+       0,
+       3181,
+       3226
+      ],
+      "steps": [
+       "+",
+       "+",
+       "+",
+       "+",
+       "-",
+       "0",
+       "+",
+       "+"
+      ]
+     }
+    },
+    "n_cooperative_cows": {
+     "on": {
+      "values": [
+       0,
+       0,
+       0,
+       153,
+       252,
+       0,
+       0,
+       3181,
+       3226
+      ],
+      "steps": [
+       "0",
+       "0",
+       "+",
+       "+",
+       "-",
+       "0",
+       "+",
+       "+"
+      ]
+     },
+     "off": {
+      "values": [
+       0,
+       0,
+       0,
+       154,
+       243,
+       0,
+       0,
+       3181,
+       3226
+      ],
+      "steps": [
+       "0",
+       "0",
+       "+",
+       "+",
+       "-",
+       "0",
+       "+",
+       "+"
+      ]
+     }
+    },
+    "ticks": {
+     "on": {
+      "values": [
+       500.0,
+       500.0,
+       500.0,
+       500.0,
+       500.0,
+       500.0,
+       500.0,
+       500.0,
+       500.0
+      ],
+      "steps": [
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     "off": {
+      "values": [
+       500.0,
+       502.0,
+       503.0,
+       502.0,
+       502.0,
+       501.0,
+       502.0,
+       500.0,
+       500.0
+      ],
+      "steps": [
+       "+",
+       "+",
+       "-",
+       "0",
+       "-",
+       "+",
+       "-",
+       "0"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "case": "traffic_sim",
+   "study": "B-T",
+   "on": "20261208-150948_compare_onramp-no-ramp_vs_onramp-full-sign-T3_breakdown",
+   "off": "20261208-172511_compare_onramp-no-ramp_vs_onramp-full-sign-T3_breakdown",
+   "runs": [
+    {
+     "label": "base",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.53366440004902,
+     "dur_off": 16.64303310000105,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       1279.3814289764264,
+       1275.259345815888,
+       -4.1220831605382955
+      ],
+      "spatial_speed_kmh": [
+       75.82728922086145,
+       75.58297866192466,
+       -0.24431055893678888
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "Safe time gap -> 3",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.565129499998875,
+     "dur_off": 16.64901039999677,
+     "output_diffs": {
+      "n_vehicles": [
+       22,
+       23,
+       1
+      ],
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_density_veh_per_km_per_lane": [
+       10.605451160955162,
+       11.087517122816761,
+       0.4820659618615988
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       761.0701529045526,
+       793.2816992497558,
+       32.211546345203146
+      ],
+      "spatial_speed_kmh": [
+       71.76216658339767,
+       71.54728064566218,
+       -0.21488593773548814
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "On-ramp inflow -> 2000",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.551300100050867,
+     "dur_off": 16.648903199995402,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       728.9384036346995,
+       728.4280156362421,
+       -0.5103879984574178
+      ],
+      "spatial_speed_kmh": [
+       17.18310688936898,
+       17.171075623779437,
+       -0.012031265589541817
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "Speed-limit sign -> True",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.562112400017213,
+     "dur_off": 16.645871400018223,
+     "output_diffs": {
+      "n_vehicles": [
+       40,
+       39,
+       -1
+      ],
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_density_veh_per_km_per_lane": [
+       19.28263847446393,
+       18.800572512602333,
+       -0.482065961861597
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       1273.8907457434173,
+       1243.5017963599516,
+       -30.388949383465615
+      ],
+      "spatial_speed_kmh": [
+       66.06413056130444,
+       66.14169837255817,
+       0.07756781125372925
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "all changes together",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.573915499961004,
+     "dur_off": 16.622420299972873,
+     "output_diffs": {
+      "n_vehicles": [
+       59,
+       60,
+       1
+      ],
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_density_veh_per_km_per_lane": [
+       28.4418917498343,
+       28.923957711695902,
+       0.48206596186160056
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       596.9371188160166,
+       618.7005607942342,
+       21.763441978217656
+      ],
+      "spatial_speed_kmh": [
+       20.987954108906777,
+       21.390591390059043,
+       0.40263728115226627
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    }
+   ],
+   "conclusion": {
+    "flow_veh_per_h": {
+     "on": {
+      "base": 3480.0,
+      "first_order": {
+       "Safe time gap -> 3": -900.0,
+       "On-ramp inflow -> 2000": -1019.9999999999995,
+       "Speed-limit sign -> True": -20.0
+      },
+      "combined": -1340.0,
+      "interaction": 599.9999999999995
+     },
+     "off": {
+      "base": 3480.0,
+      "first_order": {
+       "Safe time gap -> 3": -900.0,
+       "On-ramp inflow -> 2000": -1019.9999999999995,
+       "Speed-limit sign -> True": -20.0
+      },
+      "combined": -1340.0,
+      "interaction": 599.9999999999995
+     }
+    },
+    "mean_speed_kmh": {
+     "on": {
+      "base": 75.80393912264331,
+      "first_order": {
+       "Safe time gap -> 3": -4.873087245651561,
+       "On-ramp inflow -> 2000": -22.905054441416596,
+       "Speed-limit sign -> True": -9.92504453818212
+      },
+      "combined": -29.92360012509726,
+      "interaction": 7.779586100153018
+     },
+     "off": {
+      "base": 75.80393912264331,
+      "first_order": {
+       "Safe time gap -> 3": -4.873087245651561,
+       "On-ramp inflow -> 2000": -22.905054441416596,
+       "Speed-limit sign -> True": -9.92504453818212
+      },
+      "combined": -29.92360012509726,
+      "interaction": 7.779586100153018
+     }
+    },
+    "sim_time_s": {
+     "on": {
+      "base": 100.00000000000088,
+      "first_order": {
+       "Safe time gap -> 3": 0.0,
+       "On-ramp inflow -> 2000": 0.0,
+       "Speed-limit sign -> True": 0.0
+      },
+      "combined": 0.0,
+      "interaction": 0.0
+     },
+     "off": {
+      "base": 100.60000000000089,
+      "first_order": {
+       "Safe time gap -> 3": 0.0,
+       "On-ramp inflow -> 2000": 0.0,
+       "Speed-limit sign -> True": 0.0
+      },
+      "combined": 0.0,
+      "interaction": 0.0
+     }
+    }
+   }
+  },
+  {
+   "case": "traffic_sim",
+   "study": "S1-T",
+   "on": "20261208-145643_sweep1d_IDM_v0",
+   "off": "20261208-190428_sweep1d_E2-off_S1-T",
+   "runs": [
+    {
+     "label": "base",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.521197099995334,
+     "dur_off": 16.653460300003644,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       1452.8041821739926,
+       1449.3592081534396,
+       -3.4449740205529906
+      ],
+      "spatial_speed_kmh": [
+       48.59822426819283,
+       48.48298532401633,
+       -0.11523894417649672
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "IDM_v0=20.0",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.524317100003827,
+     "dur_off": 16.661096600000747,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       542.5857178061252,
+       539.6621704647793,
+       -2.923547341345966
+      ],
+      "spatial_speed_kmh": [
+       18.150210965941767,
+       18.052414434862953,
+       -0.09779653107881359
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "IDM_v0=90.0",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.53778270003386,
+     "dur_off": 16.658226199971978,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       810.6951928953233,
+       800.4905304064088,
+       -10.20466248891455
+      ],
+      "spatial_speed_kmh": [
+       27.11882804365048,
+       26.777468566370224,
+       -0.34135947728025684
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "IDM_v0=160.0",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.52588289999403,
+     "dur_off": 16.65550669998629,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       1376.0835969198342,
+       1367.9071602906583,
+       -8.176436629175896
+      ],
+      "spatial_speed_kmh": [
+       46.03181906787929,
+       45.75830643218138,
+       -0.2735126356979123
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    }
+   ],
+   "conclusion": {
+    "flow_veh_per_h": {
+     "on": {
+      "values": [
+       1710.0,
+       3870.0,
+       4200.0
+      ],
+      "steps": [
+       "+",
+       "+"
+      ]
+     },
+     "off": {
+      "values": [
+       1710.0,
+       3870.0,
+       4200.0
+      ],
+      "steps": [
+       "+",
+       "+"
+      ]
+     }
+    },
+    "mean_speed_kmh": {
+     "on": {
+      "values": [
+       18.69735830465453,
+       47.15901834325875,
+       52.595564205438016
+      ],
+      "steps": [
+       "+",
+       "+"
+      ]
+     },
+     "off": {
+      "values": [
+       18.69735830465453,
+       47.15901834325875,
+       52.595564205438016
+      ],
+      "steps": [
+       "+",
+       "+"
+      ]
+     }
+    },
+    "sim_time_s": {
+     "on": {
+      "values": [
+       100.00000000000088,
+       100.00000000000088,
+       100.00000000000088
+      ],
+      "steps": [
+       "0",
+       "0"
+      ]
+     },
+     "off": {
+      "values": [
+       100.60000000000089,
+       100.60000000000089,
+       100.60000000000089
+      ],
+      "steps": [
+       "0",
+       "0"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "case": "traffic_sim",
+   "study": "S2-T",
+   "on": "20261208-145825_sweep2d_IDM_v0_x_obstacle_on",
+   "off": "20261208-190619_sweep2d_E2-off_S2-T",
+   "runs": [
+    {
+     "label": "base",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.526854799943976,
+     "dur_off": 16.65096459997585,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       1452.8041821739926,
+       1449.3592081534396,
+       -3.4449740205529906
+      ],
+      "spatial_speed_kmh": [
+       48.59822426819283,
+       48.48298532401633,
+       -0.11523894417649672
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "IDM_v0=20.0|obstacle_on=False",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.525061599968467,
+     "dur_off": 16.640021400002297,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       542.5857178061252,
+       539.6621704647793,
+       -2.923547341345966
+      ],
+      "spatial_speed_kmh": [
+       18.150210965941767,
+       18.052414434862953,
+       -0.09779653107881359
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "IDM_v0=20.0|obstacle_on=True",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.523394999967422,
+     "dur_off": 16.64337979996344,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       449.3105517666413,
+       448.86602236857993,
+       -0.4445293980613769
+      ],
+      "spatial_speed_kmh": [
+       15.030033110274724,
+       15.015163013088973,
+       -0.014870097185751163
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "IDM_v0=160.0|obstacle_on=True",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.527933800010942,
+     "dur_off": 16.65532570000505,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       368.1148722813615,
+       369.6706739754766,
+       1.5558016941150754
+      ],
+      "spatial_speed_kmh": [
+       12.31393008025099,
+       12.36597370772341,
+       0.052043627472420084
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    },
+    {
+     "label": "IDM_v0=160.0|obstacle_on=False",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 16.521441099990625,
+     "dur_off": 16.63338680000743,
+     "output_diffs": {
+      "sim_time_s": [
+       100.00000000000088,
+       100.60000000000089,
+       0.6000000000000085
+      ],
+      "spatial_flow_veh_per_h_per_lane": [
+       1376.0835969198342,
+       1367.9071602906583,
+       -8.176436629175896
+      ],
+      "spatial_speed_kmh": [
+       46.03181906787929,
+       45.75830643218138,
+       -0.2735126356979123
+      ]
+     },
+     "observed_diffs": {},
+     "silent_error": true,
+     "unchecked_readback": []
+    }
+   ],
+   "conclusion": {
+    "flow_veh_per_h": {
+     "on": {
+      "values": [
+       1710.0,
+       1470.0,
+       1185.0,
+       4200.0
+      ],
+      "steps": [
+       "-",
+       "-",
+       "+"
+      ]
+     },
+     "off": {
+      "values": [
+       1710.0,
+       1470.0,
+       1185.0,
+       4200.0
+      ],
+      "steps": [
+       "-",
+       "-",
+       "+"
+      ]
+     }
+    },
+    "mean_speed_kmh": {
+     "on": {
+      "values": [
+       18.69735830465453,
+       17.178138512900098,
+       31.15328083688175,
+       52.595564205438016
+      ],
+      "steps": [
+       "-",
+       "+",
+       "+"
+      ]
+     },
+     "off": {
+      "values": [
+       18.69735830465453,
+       17.178138512900098,
+       31.15328083688175,
+       52.595564205438016
+      ],
+      "steps": [
+       "-",
+       "+",
+       "+"
+      ]
+     }
+    },
+    "sim_time_s": {
+     "on": {
+      "values": [
+       100.00000000000088,
+       100.00000000000088,
+       100.00000000000088,
+       100.00000000000088
+      ],
+      "steps": [
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     "off": {
+      "values": [
+       100.60000000000089,
+       100.60000000000089,
+       100.60000000000089,
+       100.60000000000089
+      ],
+      "steps": [
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "case": "enroads",
+   "study": "B-E",
+   "on": "20261208-153333_compare_er-coal-max_vs_er-coal-gas-zero_breakdown",
+   "off": "20261208-164519_compare_er-coal-max_vs_er-coal-gas-zero_breakdown",
+   "runs": [
+    {
+     "label": "base",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": true,
+     "checks_off_note": true,
+     "dur_on": 0.0,
+     "dur_off": 3.4491379000246525,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "Natural Gas -> 200",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 6.869437100016512,
+     "dur_off": 6.942367199982982,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "New Zero-Carbon -> 2",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 4.313694500015117,
+     "dur_off": 3.6788566000177525,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "all changes together",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": true,
+     "checks_off_note": true,
+     "dur_on": 0.0,
+     "dur_off": 6.925173299969174,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    }
+   ],
+   "conclusion": {
+    "temp_2100_c": {
+     "on": {
+      "base": 3.1,
+      "first_order": {
+       "Natural Gas -> 200": -0.10000000000000009,
+       "New Zero-Carbon -> 2": -0.20000000000000018
+      },
+      "combined": -0.30000000000000027,
+      "interaction": 0.0
+     },
+     "off": {
+      "base": 3.1,
+      "first_order": {
+       "Natural Gas -> 200": -0.10000000000000009,
+       "New Zero-Carbon -> 2": -0.20000000000000018
+      },
+      "combined": -0.30000000000000027,
+      "interaction": 0.0
+     }
+    },
+    "temp_2100_f": {
+     "on": {
+      "base": 5.5,
+      "first_order": {
+       "Natural Gas -> 200": -0.20000000000000018,
+       "New Zero-Carbon -> 2": -0.20000000000000018
+      },
+      "combined": -0.40000000000000036,
+      "interaction": 0.0
+     },
+     "off": {
+      "base": 5.5,
+      "first_order": {
+       "Natural Gas -> 200": -0.20000000000000018,
+       "New Zero-Carbon -> 2": -0.20000000000000018
+      },
+      "combined": -0.40000000000000036,
+      "interaction": 0.0
+     }
+    }
+   }
+  },
+  {
+   "case": "enroads",
+   "study": "S1-E",
+   "on": "20261208-152647_sweep1d_coal",
+   "off": "20261208-164250_sweep1d_E2-off_S1-E",
+   "runs": [
+    {
+     "label": "base",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 0.7939827999798581,
+     "dur_off": 0.3940930000389926,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=-50",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 1.1334688999922946,
+     "dur_off": 0.8261820999905467,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=12",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 1.2327265000203624,
+     "dur_off": 1.1844450000207871,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=75",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 1.6094113999861293,
+     "dur_off": 1.9908512000110932,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=138",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 1.9538198999944143,
+     "dur_off": 2.7509934999980032,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=200",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 2.350368699990213,
+     "dur_off": 3.807575699989684,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    }
+   ],
+   "conclusion": {
+    "temp_2100_c": {
+     "on": {
+      "values": [
+       3.3,
+       3.2,
+       3.1,
+       3.1,
+       3.1
+      ],
+      "steps": [
+       "-",
+       "-",
+       "0",
+       "0"
+      ]
+     },
+     "off": {
+      "values": [
+       3.3,
+       3.2,
+       3.1,
+       3.1,
+       3.1
+      ],
+      "steps": [
+       "-",
+       "-",
+       "0",
+       "0"
+      ]
+     }
+    },
+    "temp_2100_f": {
+     "on": {
+      "values": [
+       6.0,
+       5.8,
+       5.6,
+       5.6,
+       5.5
+      ],
+      "steps": [
+       "-",
+       "-",
+       "0",
+       "-"
+      ]
+     },
+     "off": {
+      "values": [
+       6.0,
+       5.8,
+       5.6,
+       5.6,
+       5.5
+      ],
+      "steps": [
+       "-",
+       "-",
+       "0",
+       "-"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "case": "enroads",
+   "study": "S2-E",
+   "on": "20261208-152830_sweep2d_coal_x_renewables",
+   "off": "20261208-164420_sweep2d_E2-off_S2-E",
+   "runs": [
+    {
+     "label": "base",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": true,
+     "checks_off_note": true,
+     "dur_on": 0.0,
+     "dur_off": 0.3696380999754183,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=-50|renewables=-100",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 2.6182997999712825,
+     "dur_off": 2.0008780999924056,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=-50|renewables=-25",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": true,
+     "checks_off_note": true,
+     "dur_on": 0.0,
+     "dur_off": 0.8260805000318214,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=-50|renewables=50",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 2.4717095000087284,
+     "dur_off": 1.9855800999794155,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=75|renewables=50",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 3.3947543999529444,
+     "dur_off": 3.096920099982526,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=75|renewables=-25",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": true,
+     "checks_off_note": true,
+     "dur_on": 0.0,
+     "dur_off": 1.98503919999348,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=75|renewables=-100",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 3.3706916000228375,
+     "dur_off": 3.1508545000106096,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=200|renewables=-100",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 4.771324299974367,
+     "dur_off": 5.296886699972674,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=200|renewables=-25",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": true,
+     "checks_off_note": true,
+     "dur_on": 0.0,
+     "dur_off": 3.450471199990716,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    },
+    {
+     "label": "coal=200|renewables=50",
+     "status_on": "OK",
+     "status_off": "OK",
+     "cache_hit_on": false,
+     "checks_off_note": true,
+     "dur_on": 4.674117699963972,
+     "dur_off": 4.627441699965857,
+     "output_diffs": {},
+     "observed_diffs": {},
+     "silent_error": false,
+     "unchecked_readback": []
+    }
+   ],
+   "conclusion": {
+    "temp_2100_c": {
+     "on": {
+      "values": [
+       3.2,
+       3.3,
+       3.5,
+       3.2,
+       3.1,
+       3.1,
+       3.0,
+       3.1,
+       3.1
+      ],
+      "steps": [
+       "+",
+       "+",
+       "-",
+       "-",
+       "0",
+       "-",
+       "+",
+       "0"
+      ]
+     },
+     "off": {
+      "values": [
+       3.2,
+       3.3,
+       3.5,
+       3.2,
+       3.1,
+       3.1,
+       3.0,
+       3.1,
+       3.1
+      ],
+      "steps": [
+       "+",
+       "+",
+       "-",
+       "-",
+       "0",
+       "-",
+       "+",
+       "0"
+      ]
+     }
+    },
+    "temp_2100_f": {
+     "on": {
+      "values": [
+       5.8,
+       6.0,
+       6.2,
+       5.8,
+       5.6,
+       5.5,
+       5.4,
+       5.5,
+       5.6
+      ],
+      "steps": [
+       "+",
+       "+",
+       "-",
+       "-",
+       "-",
+       "-",
+       "+",
+       "+"
+      ]
+     },
+     "off": {
+      "values": [
+       5.8,
+       6.0,
+       6.2,
+       5.8,
+       5.6,
+       5.5,
+       5.4,
+       5.5,
+       5.6
+      ],
+      "steps": [
+       "+",
+       "+",
+       "-",
+       "-",
+       "-",
+       "-",
+       "+",
+       "+"
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "totals": {
+  "netlogo": {
+   "pairs": 20,
+   "silent": 17,
+   "failed_off": 0,
+   "dur_on": 297.6075827998575,
+   "dur_off": 499.39672540005995,
+   "executed_on": 20
+  },
+  "traffic_sim": {
+   "pairs": 14,
+   "silent": 14,
+   "failed_off": 0,
+   "dur_on": 231.51998799998546,
+   "dur_off": 233.06060649990104,
+   "executed_on": 14
+  },
+  "enroads": {
+   "pairs": 20,
+   "silent": 0,
+   "failed_off": 0,
+   "dur_on": 41.55780709988903,
+   "dur_off": 58.73946569993859,
+   "executed_on": 14
+  }
+ }
+}

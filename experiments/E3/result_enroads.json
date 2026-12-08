@@ -1,0 +1,212 @@
+[
+ {
+  "run_id": "5014a3508318",
+  "executed_run": "becabcd465a6",
+  "label": "base",
+  "url": "https://en-roads.climateinteractive.org/scenario.html?v=26.11.0&p516=200&p520=-25&p517=15&p521=-30&p518=-30&p35=0&p519=-15&p39=5&p50=0.5&p373=7&p47=1.2&p375=0&p63=10.2&p235=1.5&p417=0&p67=0&p60=0&p61=0&p57=0",
+  "second_channel": {
+   "temp_2100_c": 3.1,
+   "temp_2100_f": 5.5
+  },
+  "headline_text": [
+   "+3.1\u00baC",
+   "+5.5\u00baF"
+  ],
+  "record": {
+   "temp_2100_c": 3.1,
+   "temp_2100_f": 5.5
+  },
+  "inputs_taken_by_page": true,
+  "inputs_not_taken": [],
+  "agree": true
+ },
+ {
+  "run_id": "131e1719c3da",
+  "executed_run": "bd32d09ad8e5",
+  "label": "Natural Gas \u2192 200",
+  "url": "https://en-roads.climateinteractive.org/scenario.html?v=26.11.0&p516=200&p520=-25&p517=15&p521=-30&p518=200&p35=0&p519=-15&p39=5&p50=0.5&p373=7&p47=1.2&p375=0&p63=10.2&p235=1.5&p417=0&p67=0&p60=0&p61=0&p57=0",
+  "second_channel": {
+   "temp_2100_c": 3.0,
+   "temp_2100_f": 5.3
+  },
+  "headline_text": [
+   "+3.0\u00baC",
+   "+5.3\u00baF"
+  ],
+  "record": {
+   "temp_2100_c": 3.0,
+   "temp_2100_f": 5.3
+  },
+  "inputs_taken_by_page": true,
+  "inputs_not_taken": [],
+  "agree": true
+ },
+ {
+  "run_id": "fcd9f5f57f5f",
+  "executed_run": "a6066f329b46",
+  "label": "New Zero-Carbon \u2192 2",
+  "url": "https://en-roads.climateinteractive.org/scenario.html?v=26.11.0&p516=200&p520=-25&p517=15&p521=-30&p518=-30&p35=2&p519=-15&p39=5&p50=0.5&p373=7&p47=1.2&p375=0&p63=10.2&p235=1.5&p417=0&p67=0&p60=0&p61=0&p57=0",
+  "second_channel": {
+   "temp_2100_c": 2.9,
+   "temp_2100_f": 5.3
+  },
+  "headline_text": [
+   "+2.9\u00baC",
+   "+5.3\u00baF"
+  ],
+  "record": {
+   "temp_2100_c": 2.9,
+   "temp_2100_f": 5.3
+  },
+  "inputs_taken_by_page": true,
+  "inputs_not_taken": [],
+  "agree": true
+ },
+ {
+  "run_id": "33cc5fa3cafe",
+  "executed_run": "8b25038bbdc1",
+  "label": "all changes together",
+  "url": "https://en-roads.climateinteractive.org/scenario.html?v=26.11.0&p516=200&p520=-25&p517=15&p521=-30&p518=200&p35=2&p519=-15&p39=5&p50=0.5&p373=7&p47=1.2&p375=0&p63=10.2&p235=1.5&p417=0&p67=0&p60=0&p61=0&p57=0",
+  "second_channel": {
+   "temp_2100_c": 2.8,
+   "temp_2100_f": 5.1
+  },
+  "headline_text": [
+   "+2.8\u00baC",
+   "+5.1\u00baF"
+  ],
+  "record": {
+   "temp_2100_c": 2.8,
+   "temp_2100_f": 5.1
+  },
+  "inputs_taken_by_page": true,
+  "inputs_not_taken": [],
+  "agree": true
+ },
+ {
+  "run_id": "e13891f1f913",
+  "executed_run": "334d27d6f34c",
+  "label": "coal=-50",
+  "url": "https://en-roads.climateinteractive.org/scenario.html?v=26.11.0&p516=-50&p520=-25&p517=15&p521=-30&p518=-30&p35=0&p519=-15&p39=5&p50=0.5&p373=7&p47=1.2&p375=0&p63=10.2&p235=1.5&p417=0&p67=0&p60=0&p61=0&p57=0",
+  "second_channel": {
+   "temp_2100_c": 3.3,
+   "temp_2100_f": 6.0
+  },
+  "headline_text": [
+   "+3.3\u00baC",
+   "+6.0\u00baF"
+  ],
+  "record": {
+   "temp_2100_c": 3.3,
+   "temp_2100_f": 6.0
+  },
+  "inputs_taken_by_page": true,
+  "inputs_not_taken": [],
+  "agree": true
+ },
+ {
+  "run_id": "afba26fb26e0",
+  "executed_run": "e996f04ad309",
+  "label": "coal=75",
+  "url": "https://en-roads.climateinteractive.org/scenario.html?v=26.11.0&p516=75&p520=-25&p517=15&p521=-30&p518=-30&p35=0&p519=-15&p39=5&p50=0.5&p373=7&p47=1.2&p375=0&p63=10.2&p235=1.5&p417=0&p67=0&p60=0&p61=0&p57=0",
+  "second_channel": {
+   "temp_2100_c": 3.1,
+   "temp_2100_f": 5.6
+  },
+  "headline_text": [
+   "+3.1\u00baC",
+   "+5.6\u00baF"
+  ],
+  "record": {
+   "temp_2100_c": 3.1,
+   "temp_2100_f": 5.6
+  },
+  "inputs_taken_by_page": true,
+  "inputs_not_taken": [],
+  "agree": true
+ },
+ {
+  "run_id": "23bc00da7e86",
+  "executed_run": "becabcd465a6",
+  "label": "coal=200",
+  "url": "https://en-roads.climateinteractive.org/scenario.html?v=26.11.0&p516=200&p520=-25&p517=15&p521=-30&p518=-30&p35=0&p519=-15&p39=5&p50=0.5&p373=7&p47=1.2&p375=0&p63=10.2&p235=1.5&p417=0&p67=0&p60=0&p61=0&p57=0",
+  "second_channel": {
+   "temp_2100_c": 3.1,
+   "temp_2100_f": 5.5
+  },
+  "headline_text": [
+   "+3.1\u00baC",
+   "+5.5\u00baF"
+  ],
+  "record": {
+   "temp_2100_c": 3.1,
+   "temp_2100_f": 5.5
+  },
+  "inputs_taken_by_page": true,
+  "inputs_not_taken": [],
+  "agree": true
+ },
+ {
+  "run_id": "5a5c244f37d5",
+  "executed_run": "a2903753c7cd",
+  "label": "coal=-50|renewables=50",
+  "url": "https://en-roads.climateinteractive.org/scenario.html?v=26.11.0&p516=-50&p520=50&p517=15&p521=-30&p518=-30&p35=0&p519=-15&p39=5&p50=0.5&p373=7&p47=1.2&p375=0&p63=10.2&p235=1.5&p417=0&p67=0&p60=0&p61=0&p57=0",
+  "second_channel": {
+   "temp_2100_c": 3.5,
+   "temp_2100_f": 6.2
+  },
+  "headline_text": [
+   "+3.5\u00baC",
+   "+6.2\u00baF"
+  ],
+  "record": {
+   "temp_2100_c": 3.5,
+   "temp_2100_f": 6.2
+  },
+  "inputs_taken_by_page": true,
+  "inputs_not_taken": [],
+  "agree": true
+ },
+ {
+  "run_id": "ae515ba1fac6",
+  "executed_run": "e996f04ad309",
+  "label": "coal=75|renewables=-25",
+  "url": "https://en-roads.climateinteractive.org/scenario.html?v=26.11.0&p516=75&p520=-25&p517=15&p521=-30&p518=-30&p35=0&p519=-15&p39=5&p50=0.5&p373=7&p47=1.2&p375=0&p63=10.2&p235=1.5&p417=0&p67=0&p60=0&p61=0&p57=0",
+  "second_channel": {
+   "temp_2100_c": 3.1,
+   "temp_2100_f": 5.6
+  },
+  "headline_text": [
+   "+3.1\u00baC",
+   "+5.6\u00baF"
+  ],
+  "record": {
+   "temp_2100_c": 3.1,
+   "temp_2100_f": 5.6
+  },
+  "inputs_taken_by_page": true,
+  "inputs_not_taken": [],
+  "agree": true
+ },
+ {
+  "run_id": "07b4eb3f3a1a",
+  "executed_run": "1c2b352462e0",
+  "label": "coal=200|renewables=-100",
+  "url": "https://en-roads.climateinteractive.org/scenario.html?v=26.11.0&p516=200&p520=-100&p517=15&p521=-30&p518=-30&p35=0&p519=-15&p39=5&p50=0.5&p373=7&p47=1.2&p375=0&p63=10.2&p235=1.5&p417=0&p67=0&p60=0&p61=0&p57=0",
+  "second_channel": {
+   "temp_2100_c": 3.0,
+   "temp_2100_f": 5.4
+  },
+  "headline_text": [
+   "+3.0\u00baC",
+   "+5.4\u00baF"
+  ],
+  "record": {
+   "temp_2100_c": 3.0,
+   "temp_2100_f": 5.4
+  },
+  "inputs_taken_by_page": true,
+  "inputs_not_taken": [],
+  "agree": true
+ }
+]

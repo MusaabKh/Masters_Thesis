@@ -1,0 +1,4 @@
+# NetLogo Web models. The adapter loads model_url via /web?url=<model_url>; the scenario's id is the model URL.
+- id: cooperation
+  model_url: https://www.netlogoweb.org/assets/modelslib/Curricular%20Models/BEAGLE%20Evolution/EACH/Cooperation.nlogox
+  description: Cooperation (BEAGLE / Each) — cows grazing w/ cooperators.

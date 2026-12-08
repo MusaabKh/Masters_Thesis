@@ -1,0 +1,7 @@
+#Detector 0 at road 1 at position x=99 aggregation time [s]=20
+#time[s]	flow[veh/h]	speed[km/h]
+20		5220		55
+40		4860		54
+60		5220		44
+80		3600		23
+100		2160		15

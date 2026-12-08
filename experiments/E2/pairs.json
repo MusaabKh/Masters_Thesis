@@ -1,0 +1,11 @@
+[
+ {"case": "netlogo", "study": "B-N", "on": "20261208-152346_compare_nl-100cows_vs_nl-coop1-stride_breakdown", "off": "20261208-185901_compare_nl-100cows_vs_nl-coop1-stride_breakdown"},
+ {"case": "netlogo", "study": "S1-N", "on": "20261208-151415_sweep1d_cooperative-probability", "off": "20261208-185133_sweep1d_E2-off_S1-N"},
+ {"case": "netlogo", "study": "S2-N", "on": "20261208-151633_sweep2d_cooperative-probability_x_initial-cows", "off": "20261208-185442_sweep2d_E2-off_S2-N"},
+ {"case": "traffic_sim", "study": "B-T", "on": "20261208-150948_compare_onramp-no-ramp_vs_onramp-full-sign-T3_breakdown", "off": "20261208-172511_compare_onramp-no-ramp_vs_onramp-full-sign-T3_breakdown"},
+ {"case": "traffic_sim", "study": "S1-T", "on": "20261208-145643_sweep1d_IDM_v0", "off": "20261208-190428_sweep1d_E2-off_S1-T"},
+ {"case": "traffic_sim", "study": "S2-T", "on": "20261208-145825_sweep2d_IDM_v0_x_obstacle_on", "off": "20261208-190619_sweep2d_E2-off_S2-T"},
+ {"case": "enroads", "study": "B-E", "on": "20261208-153333_compare_er-coal-max_vs_er-coal-gas-zero_breakdown", "off": "20261208-164519_compare_er-coal-max_vs_er-coal-gas-zero_breakdown"},
+ {"case": "enroads", "study": "S1-E", "on": "20261208-152647_sweep1d_coal", "off": "20261208-164250_sweep1d_E2-off_S1-E"},
+ {"case": "enroads", "study": "S2-E", "on": "20261208-152830_sweep2d_coal_x_renewables", "off": "20261208-164420_sweep2d_E2-off_S2-E"}
+]
