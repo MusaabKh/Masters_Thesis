@@ -114,7 +114,7 @@ parameters:
     minimum: 0.0
     maximum: 3.0
     default: 0.5
-    tolerance: 0.05
+    tolerance: 0.1
     description: >
       Energy efficiency of new transport, % improvement per year (vehicles, shipping, air travel,
       transport systems).
@@ -139,7 +139,7 @@ parameters:
     minimum: 0.0
     maximum: 3.0
     default: 1.2
-    tolerance: 0.05
+    tolerance: 0.1
     description: >
       Energy efficiency of new buildings and industry, % improvement per year (buildings,
       appliances, machines).
@@ -164,7 +164,7 @@ parameters:
     minimum: 9.0
     maximum: 11.4
     default: 10.2
-    tolerance: 0.05
+    tolerance: 0.1
     description: Global population in 2100, within the UN scenario range.
 
   - name: economic-growth
@@ -174,7 +174,7 @@ parameters:
     minimum: 0.5
     maximum: 2.5
     default: 1.5
-    tolerance: 0.05
+    tolerance: 0.1
     description: Long-term economic growth, GDP per person, % per year.
 
   # ---- Carbon Dioxide Removal ----------------------------------------
